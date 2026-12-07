@@ -1,0 +1,1084 @@
+{
+ "format": "neurodevices.npm",
+ "format_version": 1,
+ "name": "@netstim/neurodevices",
+ "version": "0.1.1",
+ "neurodevices_version": "0.1.1",
+ "families": {
+  "leads": {
+   "index": "leads/leads.json",
+   "format": "neurodevices.leads",
+   "format_version": 2,
+   "schema_version": 1,
+   "geometry_version": 1,
+   "count": 102,
+   "data_digest": "a6e47d9697555f3ce0c5f8465aa7c7c8ef4ede23ee0d74bd5249a4efb46abc72",
+   "content_hash": "83e5d61b7d5fbddab006ab49ec350f441ad3940b11ba3e6424be1cc96e71c59b",
+   "mesh": {
+    "format": "neurodevices.leadmesh",
+    "version": 1,
+    "resolution": 72,
+    "folder": "leads/meshes/",
+    "count": 102
+   },
+   "fixtures": [
+    "fixtures/leads/placement_cases.json"
+   ]
+  },
+  "grids": {
+   "index": "grids/arrays.json",
+   "format": "neurodevices.arrays",
+   "format_version": 1,
+   "schema_version": 1,
+   "geometry_version": 1,
+   "count": 31,
+   "data_digest": "2c51ed39334eabd448f8ba8a3ecf354f3ce4f440d0857be0816a94fb254ab52a",
+   "content_hash": "a6dd61cc4c16d98670b800c82e0d07dbdb3dd9b4b0260d47b6c56e147c3ee126",
+   "mesh": {
+    "format": "neurodevices.arraymesh",
+    "version": 1,
+    "resolution": 72,
+    "folder": "grids/meshes/",
+    "count": 31
+   },
+   "fixtures": [
+    "fixtures/grids/placement_cases.json"
+   ]
+  },
+  "coils": {
+   "index": "coils/coils.json",
+   "format": "neurodevices.coils",
+   "format_version": 1,
+   "schema_version": 1,
+   "geometry_version": 1,
+   "count": 37,
+   "data_digest": "c40a6d04765058b790e24a17689c00e3f1af469994bc788ca8567a389b6948dc",
+   "content_hash": "c7a787eda529f0b28a2dde9c1ab72a2d30e1dfeef4a44d72a68e8071c8d9815c",
+   "mesh": {
+    "format": "obj",
+    "version": null,
+    "resolution": 96,
+    "folder": "coils/export/obj/",
+    "count": 13
+   },
+   "fixtures": []
+  }
+ },
+ "files_sha256": "8ff583a58563ede4501a397a06325d0968a7ce81f38fa9923ceb9ec3a8249f1e",
+ "files": [
+  {
+   "path": "LICENSE",
+   "sha256": "06d65abc0ce4bbcbc0e1f884341b7590ee51c05704b66a40aaad826561e8c28e",
+   "bytes": 1505,
+   "build": null
+  },
+  {
+   "path": "LICENSE-DATA",
+   "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+   "bytes": 18657,
+   "build": null
+  },
+  {
+   "path": "README.md",
+   "sha256": "1cf1a51455a9fcb6717f50772be385ca9efd624da649f1ec626759df38d815e4",
+   "bytes": 1672,
+   "build": null
+  },
+  {
+   "path": "coils/coils.json",
+   "sha256": "5b893b6c81413da85aeab3b5009eacc3583d0079b4e07f749a81f40591453d1d",
+   "bytes": 284863,
+   "build": "coils/coils.json"
+  },
+  {
+   "path": "coils/export/obj/magventure_c_100.mtl",
+   "sha256": "50e3ea695ed02b53a565beb99f65f0f9961113ce92d40b3d09a714af4fe426b8",
+   "bytes": 258,
+   "build": "coils/export/obj/magventure_c_100.mtl"
+  },
+  {
+   "path": "coils/export/obj/magventure_c_100.obj",
+   "sha256": "6d849d99c86d253d37406069fe8cc54ede6913b33d55cd4f0961ad0246ed1ea9",
+   "bytes": 29700,
+   "build": "coils/export/obj/magventure_c_100.obj"
+  },
+  {
+   "path": "coils/export/obj/magventure_c_b60.mtl",
+   "sha256": "fe3c0067d059cde09120a6e0867846af839a583f1e886624e089f17075111761",
+   "bytes": 258,
+   "build": "coils/export/obj/magventure_c_b60.mtl"
+  },
+  {
+   "path": "coils/export/obj/magventure_c_b60.obj",
+   "sha256": "07107888c3213164e591f99943e9cc48ca642eb82225c2370ae08b71a8c699c4",
+   "bytes": 40257,
+   "build": "coils/export/obj/magventure_c_b60.obj"
+  },
+  {
+   "path": "coils/export/obj/magventure_cool_125.mtl",
+   "sha256": "f037d5291f543631e6c6f9f7cfbbd956fba4409b2f3d55804739ac37f2e59dc1",
+   "bytes": 261,
+   "build": "coils/export/obj/magventure_cool_125.mtl"
+  },
+  {
+   "path": "coils/export/obj/magventure_cool_125.obj",
+   "sha256": "90242456ef92bc6a3a5a2ca5154b749dcdf36f318e03f124137891b61520d3d6",
+   "bytes": 29794,
+   "build": "coils/export/obj/magventure_cool_125.obj"
+  },
+  {
+   "path": "coils/export/obj/magventure_cool_b35.mtl",
+   "sha256": "bf5d2d943ea024b71fc4bf935b94d00e891ab2c1d66ccc96ab668362972768e6",
+   "bytes": 261,
+   "build": "coils/export/obj/magventure_cool_b35.mtl"
+  },
+  {
+   "path": "coils/export/obj/magventure_cool_b35.obj",
+   "sha256": "f529114c3a0fe398d2f1c82965e2e1ae49165c1d5cdff4fa34ffc572dbd25d13",
+   "bytes": 40235,
+   "build": "coils/export/obj/magventure_cool_b35.obj"
+  },
+  {
+   "path": "coils/export/obj/magventure_cool_b65.mtl",
+   "sha256": "908eaed4816a8ba53d6bea230656e429bf4358373f40ce3821548440f5b5af5d",
+   "bytes": 261,
+   "build": "coils/export/obj/magventure_cool_b65.mtl"
+  },
+  {
+   "path": "coils/export/obj/magventure_cool_b65.obj",
+   "sha256": "2790e3f5c3a7321e491533af4b8d64d146a18c4db1a7f89984e0d9f88f6418b3",
+   "bytes": 40231,
+   "build": "coils/export/obj/magventure_cool_b65.obj"
+  },
+  {
+   "path": "coils/export/obj/magventure_cool_d_b80.mtl",
+   "sha256": "c9db62186a3625126342cba1e4fd6f5992530ef98a8dc9698592f9b1a9453cfd",
+   "bytes": 263,
+   "build": "coils/export/obj/magventure_cool_d_b80.mtl"
+  },
+  {
+   "path": "coils/export/obj/magventure_cool_d_b80.obj",
+   "sha256": "a333c72dbd722d0c3e1353ae3b5791541030a5c548a56de51efa0aa76c50def5",
+   "bytes": 69063,
+   "build": "coils/export/obj/magventure_cool_d_b80.obj"
+  },
+  {
+   "path": "coils/export/obj/magventure_mc_125.mtl",
+   "sha256": "c4a83d4d3ffe575d0bcc8830e789868c19e0e9b31851a0a597f3d5360d9fc1bf",
+   "bytes": 259,
+   "build": "coils/export/obj/magventure_mc_125.mtl"
+  },
+  {
+   "path": "coils/export/obj/magventure_mc_125.obj",
+   "sha256": "b7f2b5d46a5e469935b1c9242d1f3977d582b0da892bf73d1b664d9f35a86a79",
+   "bytes": 29802,
+   "build": "coils/export/obj/magventure_mc_125.obj"
+  },
+  {
+   "path": "coils/export/obj/magventure_mc_b35.mtl",
+   "sha256": "179e222e894100d7942950540f0fda0d75a4056fde79b7e76cfde96c04a8bfbb",
+   "bytes": 259,
+   "build": "coils/export/obj/magventure_mc_b35.mtl"
+  },
+  {
+   "path": "coils/export/obj/magventure_mc_b35.obj",
+   "sha256": "365a2f7ebf10f7d3a05c7e9d7c75fcfc4e234f7e87c4969129a8f78c084342ef",
+   "bytes": 39971,
+   "build": "coils/export/obj/magventure_mc_b35.obj"
+  },
+  {
+   "path": "coils/export/obj/magventure_mc_b65_ho.mtl",
+   "sha256": "136eafe8e1f71e97361f8c77f044dee16ed3c515764d04726357e0779599b5e0",
+   "bytes": 262,
+   "build": "coils/export/obj/magventure_mc_b65_ho.mtl"
+  },
+  {
+   "path": "coils/export/obj/magventure_mc_b65_ho.obj",
+   "sha256": "9f8d40c92ece853cf8504e99aee7948bdc0696e385f1d9cddd393537b88e0e12",
+   "bytes": 40249,
+   "build": "coils/export/obj/magventure_mc_b65_ho.obj"
+  },
+  {
+   "path": "coils/export/obj/magventure_mcf_125.mtl",
+   "sha256": "bab2460eedb587a1de05b0db14e7abb0e6c3b32c3cdb241c6882b5708b5e135c",
+   "bytes": 260,
+   "build": "coils/export/obj/magventure_mcf_125.mtl"
+  },
+  {
+   "path": "coils/export/obj/magventure_mcf_125.obj",
+   "sha256": "bcb1c493feb3a5a6d5d360a8cc1e048b3737bfecd5adf8c945a2f56734146206",
+   "bytes": 29850,
+   "build": "coils/export/obj/magventure_mcf_125.obj"
+  },
+  {
+   "path": "coils/export/obj/magventure_mcf_75.mtl",
+   "sha256": "95e347d6e5fdda60f31288bd8643fe18290faba1750546a9779441d3ce3a884a",
+   "bytes": 259,
+   "build": "coils/export/obj/magventure_mcf_75.mtl"
+  },
+  {
+   "path": "coils/export/obj/magventure_mcf_75.obj",
+   "sha256": "e41f5efec8205541f62fbf0b8474d8e8f7d2768e636020b1312f64554348f3e2",
+   "bytes": 30118,
+   "build": "coils/export/obj/magventure_mcf_75.obj"
+  },
+  {
+   "path": "coils/export/obj/magventure_mcf_b65.mtl",
+   "sha256": "a9155189c274b949ff06667671c87271c0e3063fbb1f2b76fbc0e73c2e7a1a6f",
+   "bytes": 260,
+   "build": "coils/export/obj/magventure_mcf_b65.mtl"
+  },
+  {
+   "path": "coils/export/obj/magventure_mcf_b65.obj",
+   "sha256": "28a5e75f6e1213bfc75f6330476c91bb38fdf5e894da1f7ec451c1632ce0395e",
+   "bytes": 40229,
+   "build": "coils/export/obj/magventure_mcf_b65.obj"
+  },
+  {
+   "path": "coils/export/obj/magventure_mri_b91.mtl",
+   "sha256": "4c62b180f54fc76bb2b0ff91354e60741052d089e55b10154029856efbea7f42",
+   "bytes": 164,
+   "build": "coils/export/obj/magventure_mri_b91.mtl"
+  },
+  {
+   "path": "coils/export/obj/magventure_mri_b91.obj",
+   "sha256": "cacb96923f1d66bf6599ef405e058d606003e352e601d6919248984811d2e587",
+   "bytes": 341,
+   "build": "coils/export/obj/magventure_mri_b91.obj"
+  },
+  {
+   "path": "fixtures/grids/placement_cases.json",
+   "sha256": "141bedca17256674c8620fc87856794cbe3c6bd2b0f18374e57267ab22669696",
+   "bytes": 888000,
+   "build": "grids/placement_cases.json"
+  },
+  {
+   "path": "fixtures/leads/placement_cases.json",
+   "sha256": "a7c82ff6434a9896bf18e488d6dbf57aaf4ed2d84f65c123c71b92b6d9b78666",
+   "bytes": 418882,
+   "build": "placement_cases.json"
+  },
+  {
+   "path": "grids/arrays.json",
+   "sha256": "28cfab40ec3594f23d1cddd75b948366a9d65749030d522cfc1c81f0ddf29375",
+   "bytes": 90860,
+   "build": "grids/arrays.json"
+  },
+  {
+   "path": "grids/meshes/adtech_fg08a_sp10x.ndam",
+   "sha256": "029b2f24c308c5cb2d4fa6f7faf84a0143dc43804853339bac8ca0391cf4743c",
+   "bytes": 133944,
+   "build": "grids/meshes/adtech_fg08a_sp10x.ndam"
+  },
+  {
+   "path": "grids/meshes/adtech_fg16a_sp10x.ndam",
+   "sha256": "7b88b1f003cd33bd7d49568c43338916221a9bf62a0135aadf73e7077b949d8d",
+   "bytes": 264040,
+   "build": "grids/meshes/adtech_fg16a_sp10x.ndam"
+  },
+  {
+   "path": "grids/meshes/adtech_fg16b_sp10x.ndam",
+   "sha256": "fb93d6608c95cd099249801b2a3cbf3f38928935e81ac2d123c8c82d3a7b5976",
+   "bytes": 264232,
+   "build": "grids/meshes/adtech_fg16b_sp10x.ndam"
+  },
+  {
+   "path": "grids/meshes/adtech_fg20c_sp10x.ndam",
+   "sha256": "5fcb2dc9b857bb452e72b5596bdf83b91b03358ca685c9a5c8ced750d1eb1540",
+   "bytes": 328036,
+   "build": "grids/meshes/adtech_fg20c_sp10x.ndam"
+  },
+  {
+   "path": "grids/meshes/adtech_fg32c_sp10x.ndam",
+   "sha256": "b590a0798859a5f814a14282bd703f4d3e58e09c86c14f33db9321356d890c40",
+   "bytes": 522328,
+   "build": "grids/meshes/adtech_fg32c_sp10x.ndam"
+  },
+  {
+   "path": "grids/meshes/adtech_fg32d_sp10x.ndam",
+   "sha256": "73f2d9cfe53b2aa1dd5b5129963a6474a239501de232d4c0ca8a4b20beeced52",
+   "bytes": 522712,
+   "build": "grids/meshes/adtech_fg32d_sp10x.ndam"
+  },
+  {
+   "path": "grids/meshes/adtech_fg48g_sp10x.ndam",
+   "sha256": "922c7ba9a87168ca90ae387dc55f518c3765fbf27b11188547f74c09c26f3fc2",
+   "bytes": 779864,
+   "build": "grids/meshes/adtech_fg48g_sp10x.ndam"
+  },
+  {
+   "path": "grids/meshes/adtech_fg64c_sp10x.ndam",
+   "sha256": "ea05901bd9f4ec2d3e7146953df62ffe775abcedd380eaaf6a4063ed54dce2fb",
+   "bytes": 1038168,
+   "build": "grids/meshes/adtech_fg64c_sp10x.ndam"
+  },
+  {
+   "path": "grids/meshes/adtech_fg64d_sp10x.ndam",
+   "sha256": "bb8e1a3cfe08e6d4f2262960dbe7ee4576a030a49c0cd13092fc39ded22518f0",
+   "bytes": 1039704,
+   "build": "grids/meshes/adtech_fg64d_sp10x.ndam"
+  },
+  {
+   "path": "grids/meshes/adtech_ts02r_sp10x.ndam",
+   "sha256": "e37e9c102f0526752a71620590d839738cf00c2925c02fc94ed9c6f8baaaf792",
+   "bytes": 36044,
+   "build": "grids/meshes/adtech_ts02r_sp10x.ndam"
+  },
+  {
+   "path": "grids/meshes/adtech_ts04r_ap10x_0w6.ndam",
+   "sha256": "9e16f6385b393e39cd3995a558d3734404883751dfea0b212610904cb2911277",
+   "bytes": 68956,
+   "build": "grids/meshes/adtech_ts04r_ap10x_0w6.ndam"
+  },
+  {
+   "path": "grids/meshes/adtech_ts04r_sp10x.ndam",
+   "sha256": "a6c1e650ee64b448a732776328457cd24b5ce7b894745e9226d0237c75a954f5",
+   "bytes": 68760,
+   "build": "grids/meshes/adtech_ts04r_sp10x.ndam"
+  },
+  {
+   "path": "grids/meshes/adtech_ts04r_sp15x.ndam",
+   "sha256": "22a5fdfffd523cad4a1824628fc689ab693555d7691306b5d142f34af937cddf",
+   "bytes": 69192,
+   "build": "grids/meshes/adtech_ts04r_sp15x.ndam"
+  },
+  {
+   "path": "grids/meshes/adtech_ts06r_ap10x_0w6.ndam",
+   "sha256": "50adfdab575d95b0f3b3ce31668be43014823283a12b51fd4668507733807968",
+   "bytes": 101860,
+   "build": "grids/meshes/adtech_ts06r_ap10x_0w6.ndam"
+  },
+  {
+   "path": "grids/meshes/adtech_ts06r_sp10x.ndam",
+   "sha256": "1fd6ce95b8f7d728ab238dab0aefdbbad853d8ab94c7eec6fac8682f68e25312",
+   "bytes": 101472,
+   "build": "grids/meshes/adtech_ts06r_sp10x.ndam"
+  },
+  {
+   "path": "grids/meshes/adtech_ts08r_ap10x_0w6.ndam",
+   "sha256": "b5b739bc2b310381e275d4e26f903be9f761004b03438d20428305002664a003",
+   "bytes": 134764,
+   "build": "grids/meshes/adtech_ts08r_ap10x_0w6.ndam"
+  },
+  {
+   "path": "grids/meshes/adtech_ts08r_sp10x.ndam",
+   "sha256": "d83582d8cb7b9c5534234163bf6d2bacb22cf807c4457f31b1341d63c581224c",
+   "bytes": 134184,
+   "build": "grids/meshes/adtech_ts08r_sp10x.ndam"
+  },
+  {
+   "path": "grids/meshes/adtech_ts10r_sp10x.ndam",
+   "sha256": "915a94a2ca82020d0decab308912fd8e6daddabe998f73a28b2e39e08afd7124",
+   "bytes": 166896,
+   "build": "grids/meshes/adtech_ts10r_sp10x.ndam"
+  },
+  {
+   "path": "grids/meshes/adtech_ts12r_sp10x.ndam",
+   "sha256": "9407371649b7d559749a055e918d4a09606a7e2fa8d8f59d6913b7e50ff2c78d",
+   "bytes": 199612,
+   "build": "grids/meshes/adtech_ts12r_sp10x.ndam"
+  },
+  {
+   "path": "grids/meshes/dixi_302652_000.ndam",
+   "sha256": "52be127446294531a23c966f5f76c5a43ef686295685f8257a4266b92172400c",
+   "bytes": 68516,
+   "build": "grids/meshes/dixi_302652_000.ndam"
+  },
+  {
+   "path": "grids/meshes/dixi_302653_000.ndam",
+   "sha256": "a496c90bd1d93b2e57b47932a68f8e91dfadcd9ae1ed7123e0cca1d3f1f5afd8",
+   "bytes": 101132,
+   "build": "grids/meshes/dixi_302653_000.ndam"
+  },
+  {
+   "path": "grids/meshes/dixi_302654_000.ndam",
+   "sha256": "323a81d9bc31c867d6718516743bb45eab574cf390bfdb2e3ab0c2038cc05f44",
+   "bytes": 133748,
+   "build": "grids/meshes/dixi_302654_000.ndam"
+  },
+  {
+   "path": "grids/meshes/neuropace_cortical_strip_lead.ndam",
+   "sha256": "ed2357f6c0b04e9aa089e46c7394ba4e01d3b66e1859354179e57da1435eca98",
+   "bytes": 41312,
+   "build": "grids/meshes/neuropace_cortical_strip_lead.ndam"
+  },
+  {
+   "path": "grids/meshes/pmt_2110_04_032.ndam",
+   "sha256": "8aab5e786dba4d02b0861937ef0d086e469aaee82381bc649f40719078a125fe",
+   "bytes": 41296,
+   "build": "grids/meshes/pmt_2110_04_032.ndam"
+  },
+  {
+   "path": "grids/meshes/pmt_2110_06_032.ndam",
+   "sha256": "7eddf6b37c2bc37cffc85e3ffd0d03b38fe34d4e796f39e0a14776246b0a681e",
+   "bytes": 60376,
+   "build": "grids/meshes/pmt_2110_06_032.ndam"
+  },
+  {
+   "path": "grids/meshes/pmt_2110_08_032.ndam",
+   "sha256": "d7c91537334f068939e5e8dbcd489ab1f84ce432ecd70604fe162ad1525e817a",
+   "bytes": 79456,
+   "build": "grids/meshes/pmt_2110_08_032.ndam"
+  },
+  {
+   "path": "grids/meshes/pmt_2110_12_003.ndam",
+   "sha256": "1b6141d8db09eab86e7a1e9390205d3129fce15b7b0f351e32a04cb185fb439f",
+   "bytes": 92564,
+   "build": "grids/meshes/pmt_2110_12_003.ndam"
+  },
+  {
+   "path": "grids/meshes/pmt_2110tx_16_076.ndam",
+   "sha256": "f10155f1cbb68bd59e2c88cf6829f42bb53ee91f142be2c357baee331da43d94",
+   "bytes": 154208,
+   "build": "grids/meshes/pmt_2110tx_16_076.ndam"
+  },
+  {
+   "path": "grids/meshes/pmt_2110tx_20_063.ndam",
+   "sha256": "fce543fe181bbe7f57d376e9c7aa4674b3c6b0952e7c00b8e9e8e815b08a65c1",
+   "bytes": 190648,
+   "build": "grids/meshes/pmt_2110tx_20_063.ndam"
+  },
+  {
+   "path": "grids/meshes/pmt_2110tx_32_074.ndam",
+   "sha256": "a402d92018b94db9f43248e8113aa8553697e298eff7ade3af9f114b22635513",
+   "bytes": 302276,
+   "build": "grids/meshes/pmt_2110tx_32_074.ndam"
+  },
+  {
+   "path": "grids/meshes/pmt_2110tx_64_051.ndam",
+   "sha256": "9fdcd0d8da3262c548ed76cea9da76f88d6c2754b97185fec0068a47a1992977",
+   "bytes": 598436,
+   "build": "grids/meshes/pmt_2110tx_64_051.ndam"
+  },
+  {
+   "path": "index.d.ts",
+   "sha256": "cc044a8301f5ba6545c3b7d61c75638956cd420e584b66f437c26ff9875210ec",
+   "bytes": 10268,
+   "build": null
+  },
+  {
+   "path": "leads/leads.json",
+   "sha256": "942f06d1c1ddd3ca1730195ada55a00404382359a006f87d9873315e12bc9298",
+   "bytes": 180784,
+   "build": "leads.json"
+  },
+  {
+   "path": "leads/meshes/abbott_activetip_2mm.ndlm",
+   "sha256": "c857926460bf583bc1816d0dc4fd6d9fde7d2ae596a104448629b354169e46a7",
+   "bytes": 38008,
+   "build": "meshes/abbott_activetip_2mm.ndlm"
+  },
+  {
+   "path": "leads/meshes/abbott_activetip_3mm.ndlm",
+   "sha256": "848aac7a34c0737a6053143bc2f8c3c0d1f44f4be47670ca16c442af9741f2f9",
+   "bytes": 38008,
+   "build": "meshes/abbott_activetip_3mm.ndlm"
+  },
+  {
+   "path": "leads/meshes/abbott_directed_05.ndlm",
+   "sha256": "7be42084628b0018e874cbfe70ebe23fc743727d699c9ac28e3fde2ef6fc59f3",
+   "bytes": 59136,
+   "build": "meshes/abbott_directed_05.ndlm"
+  },
+  {
+   "path": "leads/meshes/abbott_directed_15.ndlm",
+   "sha256": "35fc3d307a004ad6f6120bdca83291562ec1af84018283a8388e29f28d2cb3ea",
+   "bytes": 59136,
+   "build": "meshes/abbott_directed_15.ndlm"
+  },
+  {
+   "path": "leads/meshes/adtech_bf08r_sp05x.ndlm",
+   "sha256": "5831f7173eac69fb6f7314f089c4c86fb1c384dc25b35a4c9edb6b994e22b68b",
+   "bytes": 70764,
+   "build": "meshes/adtech_bf08r_sp05x.ndlm"
+  },
+  {
+   "path": "leads/meshes/adtech_bf08r_sp21x.ndlm",
+   "sha256": "c32b0ab8b85f6a6d3458f56b85754228d6e9d5012d87c3ca1594f7d20e8e66d6",
+   "bytes": 70764,
+   "build": "meshes/adtech_bf08r_sp21x.ndlm"
+  },
+  {
+   "path": "leads/meshes/adtech_bf08r_sp61x.ndlm",
+   "sha256": "6d19c51129d90acce9f901a1438c68a4f3140f4377b41ea7c7b9b92adbd83c0f",
+   "bytes": 70764,
+   "build": "meshes/adtech_bf08r_sp61x.ndlm"
+  },
+  {
+   "path": "leads/meshes/adtech_bf09r_sp61x_0bb.ndlm",
+   "sha256": "f9621192fbcda27273fbdd694fe0dbdda705724d5ef0ae35316239d46cd93237",
+   "bytes": 78048,
+   "build": "meshes/adtech_bf09r_sp61x_0bb.ndlm"
+  },
+  {
+   "path": "leads/meshes/adtech_bf10r_sp05x.ndlm",
+   "sha256": "0ecede9e2deadf546ca91d6ca8286270cc391326a094f49c047bd54dbf636174",
+   "bytes": 85328,
+   "build": "meshes/adtech_bf10r_sp05x.ndlm"
+  },
+  {
+   "path": "leads/meshes/adtech_bf10r_sp21x.ndlm",
+   "sha256": "4e849c9798b06179134d6be7f92aa6d7bd3a491fca4ef77ff6a00361117494ea",
+   "bytes": 85328,
+   "build": "meshes/adtech_bf10r_sp21x.ndlm"
+  },
+  {
+   "path": "leads/meshes/adtech_bf12r_sp05x.ndlm",
+   "sha256": "8792141f853f983249101a9c8d706e7c01b39aa14cf612b8df977dffcc7ef74a",
+   "bytes": 99896,
+   "build": "meshes/adtech_bf12r_sp05x.ndlm"
+  },
+  {
+   "path": "leads/meshes/adtech_bf12r_sp21x.ndlm",
+   "sha256": "7fff31821d8ee214c76ff79ddc26a9f56256a95f59efaa6ad2e3d264b0193aff",
+   "bytes": 99896,
+   "build": "meshes/adtech_bf12r_sp21x.ndlm"
+  },
+  {
+   "path": "leads/meshes/adtech_rd06r_sp05x.ndlm",
+   "sha256": "8fad06c506944bd607059d725ca7ff079b9f24f8bda3e7a34f9100ce5c369e85",
+   "bytes": 56204,
+   "build": "meshes/adtech_rd06r_sp05x.ndlm"
+  },
+  {
+   "path": "leads/meshes/adtech_rd08r_sp05x.ndlm",
+   "sha256": "9078c140c37ea704c8de9f0f9b8f77b4211e874f8cd819b2f0c06399153c5198",
+   "bytes": 70764,
+   "build": "meshes/adtech_rd08r_sp05x.ndlm"
+  },
+  {
+   "path": "leads/meshes/adtech_rd10r_sp03x.ndlm",
+   "sha256": "15a2a769556965d66d5dd9c37665b636154ca51ea86f32fb02493ed7feba733f",
+   "bytes": 85328,
+   "build": "meshes/adtech_rd10r_sp03x.ndlm"
+  },
+  {
+   "path": "leads/meshes/adtech_rd10r_sp05x.ndlm",
+   "sha256": "5d224c025a27bf13ef6a2b55b7d343839fcdd02397b57a939982c52f4fc4f84c",
+   "bytes": 85328,
+   "build": "meshes/adtech_rd10r_sp05x.ndlm"
+  },
+  {
+   "path": "leads/meshes/adtech_rd10r_sp06x.ndlm",
+   "sha256": "8050a04ed6da6b83a424e7000c18bc124c326fc9cb2ab5077c43dc6dc81c36ca",
+   "bytes": 85328,
+   "build": "meshes/adtech_rd10r_sp06x.ndlm"
+  },
+  {
+   "path": "leads/meshes/adtech_rd10r_sp07x.ndlm",
+   "sha256": "d832e78832907587081db1ec3260900ee72882356c488b2bdff076a35ef473a1",
+   "bytes": 85328,
+   "build": "meshes/adtech_rd10r_sp07x.ndlm"
+  },
+  {
+   "path": "leads/meshes/adtech_rd10r_sp08x.ndlm",
+   "sha256": "5ca77aff00454e65a98ff54db3bc9658e8b8507abfadd754d7250695ae3f4936",
+   "bytes": 85328,
+   "build": "meshes/adtech_rd10r_sp08x.ndlm"
+  },
+  {
+   "path": "leads/meshes/adtech_sd06r_sp26x.ndlm",
+   "sha256": "0c07a13592707518d9c539ecac3e600b719cde0b156a08038f54c9386059a13d",
+   "bytes": 56204,
+   "build": "meshes/adtech_sd06r_sp26x.ndlm"
+  },
+  {
+   "path": "leads/meshes/adtech_sd08r_sp05x.ndlm",
+   "sha256": "ac08070875b24c0b924c5c6260e36d0118c03814b59fb1db62e1e8d26d25ecdf",
+   "bytes": 70764,
+   "build": "meshes/adtech_sd08r_sp05x.ndlm"
+  },
+  {
+   "path": "leads/meshes/adtech_sd10r_sp05x.ndlm",
+   "sha256": "fc55059076036e24b0fb200cf6fd68c3235da06556fdbdc08c9dfb5dc870e603",
+   "bytes": 85328,
+   "build": "meshes/adtech_sd10r_sp05x.ndlm"
+  },
+  {
+   "path": "leads/meshes/adtech_sd10r_sp05x_choi.ndlm",
+   "sha256": "4cd6d3926335496a643a94fc8bd247a30bf80cc8cb56eebf847519cdaad666d8",
+   "bytes": 85332,
+   "build": "meshes/adtech_sd10r_sp05x_choi.ndlm"
+  },
+  {
+   "path": "leads/meshes/adtech_sd14r_sp05x.ndlm",
+   "sha256": "0790346679e8925e75bb9bf4a70e4e2bac2d62f93b790d023f1588677745f471",
+   "bytes": 114464,
+   "build": "meshes/adtech_sd14r_sp05x.ndlm"
+  },
+  {
+   "path": "leads/meshes/aleva_directstim_directed.ndlm",
+   "sha256": "238228856cea3c26b2e45d5561330b5082597b0f210460c61420e8d2043da24e",
+   "bytes": 50916,
+   "build": "meshes/aleva_directstim_directed.ndlm"
+  },
+  {
+   "path": "leads/meshes/boston_vercise.ndlm",
+   "sha256": "245d2d83e4f80102aab8aff7694061d6327f1c7d6336a3d5696fd471acbc24f9",
+   "bytes": 70760,
+   "build": "meshes/boston_vercise.ndlm"
+  },
+  {
+   "path": "leads/meshes/boston_vercise_cartesia_hx.ndlm",
+   "sha256": "469e5f4dcb91eaf4fdfa393289784f3c090fc5c3b20b457e43b1fd7c7985efd7",
+   "bytes": 90392,
+   "build": "meshes/boston_vercise_cartesia_hx.ndlm"
+  },
+  {
+   "path": "leads/meshes/boston_vercise_cartesia_x.ndlm",
+   "sha256": "02556fa3da4da2aee68f86fbe05f75758f3d96b36becda6d46f215dffce669b1",
+   "bytes": 77020,
+   "build": "meshes/boston_vercise_cartesia_x.ndlm"
+  },
+  {
+   "path": "leads/meshes/boston_vercise_directed.ndlm",
+   "sha256": "af6379750520a36475a6eb06b0d890e353e559bc1333fd5132a5f326e1c218a6",
+   "bytes": 55224,
+   "build": "meshes/boston_vercise_directed.ndlm"
+  },
+  {
+   "path": "leads/meshes/dixi_d08_05am.ndlm",
+   "sha256": "21b25e4fc1be4701116eff7525175a6563ffd87a523e3f4b99148a008496f5dd",
+   "bytes": 45280,
+   "build": "meshes/dixi_d08_05am.ndlm"
+  },
+  {
+   "path": "leads/meshes/dixi_d08_05at.ndlm",
+   "sha256": "ea01247d36b7d1f591c70777a3ee233e0a453b8c3e61f813e7fa907a4b44f16a",
+   "bytes": 45280,
+   "build": "meshes/dixi_d08_05at.ndlm"
+  },
+  {
+   "path": "leads/meshes/dixi_d08_08am.ndlm",
+   "sha256": "42ab17db66908559db64092c84773855bf462d572ddc99982bfb5bb61b1db819",
+   "bytes": 67120,
+   "build": "meshes/dixi_d08_08am.ndlm"
+  },
+  {
+   "path": "leads/meshes/dixi_d08_08at.ndlm",
+   "sha256": "8e94e05e5cd9ad10962b982aefe26e2147ee29fa1f27dd01248bf1493cef67dc",
+   "bytes": 67120,
+   "build": "meshes/dixi_d08_08at.ndlm"
+  },
+  {
+   "path": "leads/meshes/dixi_d08_10am.ndlm",
+   "sha256": "c619033438ac7d265078aecbd941bcc2c615ff1c2914f37593a9451eaca41338",
+   "bytes": 81684,
+   "build": "meshes/dixi_d08_10am.ndlm"
+  },
+  {
+   "path": "leads/meshes/dixi_d08_10at.ndlm",
+   "sha256": "e3c7459f542e7513713d3710a1a0bebce251bffcb11e3a74e1061aab35be0518",
+   "bytes": 81684,
+   "build": "meshes/dixi_d08_10at.ndlm"
+  },
+  {
+   "path": "leads/meshes/dixi_d08_12am.ndlm",
+   "sha256": "bbb0b63f624a0b2577030855f2967a17814fd04876ecb6de8b650bbf835b7886",
+   "bytes": 96252,
+   "build": "meshes/dixi_d08_12am.ndlm"
+  },
+  {
+   "path": "leads/meshes/dixi_d08_12at.ndlm",
+   "sha256": "4ae479608f5536c947d9837cac49427ad145d76d771933363d4310200fc19def",
+   "bytes": 96252,
+   "build": "meshes/dixi_d08_12at.ndlm"
+  },
+  {
+   "path": "leads/meshes/dixi_d08_15am.ndlm",
+   "sha256": "e683add028ab95e6ff8903b815876ae898cf4194b9b5ce852489e3a37e19b3bb",
+   "bytes": 118104,
+   "build": "meshes/dixi_d08_15am.ndlm"
+  },
+  {
+   "path": "leads/meshes/dixi_d08_15at.ndlm",
+   "sha256": "972803c54a63d924f737a83ada758c86267cd2b969950a15531a6c9a0a63ea2d",
+   "bytes": 118104,
+   "build": "meshes/dixi_d08_15at.ndlm"
+  },
+  {
+   "path": "leads/meshes/dixi_d08_15bm.ndlm",
+   "sha256": "bd1efb95c8d24685d6c016cd3f3d093b3b7e2b15377b4d9d703418d9465e1c67",
+   "bytes": 118104,
+   "build": "meshes/dixi_d08_15bm.ndlm"
+  },
+  {
+   "path": "leads/meshes/dixi_d08_15cm.ndlm",
+   "sha256": "27ebbc1073230d8a2d1b753e0105afa6f0b60c8c69625e4107fc290a029a0318",
+   "bytes": 118104,
+   "build": "meshes/dixi_d08_15cm.ndlm"
+  },
+  {
+   "path": "leads/meshes/dixi_d08_18am.ndlm",
+   "sha256": "14f3f9c6022bd78b1a2bb0a3258c9e9e8f8612eaa264ed1ca3a54da308576ee9",
+   "bytes": 139960,
+   "build": "meshes/dixi_d08_18am.ndlm"
+  },
+  {
+   "path": "leads/meshes/dixi_d08_18at.ndlm",
+   "sha256": "9a20cc3584fe38b02bafb60cbc68ff68c094230a842e54f835f0577797a06b8e",
+   "bytes": 139960,
+   "build": "meshes/dixi_d08_18at.ndlm"
+  },
+  {
+   "path": "leads/meshes/dixi_d08_18cm.ndlm",
+   "sha256": "851bf1f7ab6b882801949c5342386353a1cf1a1938649c4a5bdd6f0cad47f1b9",
+   "bytes": 139960,
+   "build": "meshes/dixi_d08_18cm.ndlm"
+  },
+  {
+   "path": "leads/meshes/dixi_mm08_06b33.ndlm",
+   "sha256": "52dbce17e2ef6c36fa36f2c85a37aad62370436265829c092f3062ef74bd41fc",
+   "bytes": 52560,
+   "build": "meshes/dixi_mm08_06b33.ndlm"
+  },
+  {
+   "path": "leads/meshes/dixi_mm08_06b40.ndlm",
+   "sha256": "5dc55e9e4c7071c2c0d77210e6920d8e77d0d3ed91f8c9421a5c4bbf8b1f60b1",
+   "bytes": 52560,
+   "build": "meshes/dixi_mm08_06b40.ndlm"
+  },
+  {
+   "path": "leads/meshes/dixi_mm08_06b51.ndlm",
+   "sha256": "f1959207f8abef8d9870fa64c089df3ce79ea263fe9991620109f0990080087d",
+   "bytes": 52560,
+   "build": "meshes/dixi_mm08_06b51.ndlm"
+  },
+  {
+   "path": "leads/meshes/dixi_mm08_08l27.ndlm",
+   "sha256": "5cecf0a3de4c6bcad4a01da776cb063a146562d46f45643a16f521071e9815cf",
+   "bytes": 67120,
+   "build": "meshes/dixi_mm08_08l27.ndlm"
+  },
+  {
+   "path": "leads/meshes/dixi_mm08_09a33.ndlm",
+   "sha256": "94a7ac9be56877aced2ab9218ab7f3598ec4ac236b023da44c43a6fe7230e8db",
+   "bytes": 74400,
+   "build": "meshes/dixi_mm08_09a33.ndlm"
+  },
+  {
+   "path": "leads/meshes/dixi_mm08_09a40.ndlm",
+   "sha256": "5e4967ad3ce880945454dda992922020cdae1a7a6e07a14a582efa029227fe4f",
+   "bytes": 74400,
+   "build": "meshes/dixi_mm08_09a40.ndlm"
+  },
+  {
+   "path": "leads/meshes/dixi_mm08_09a51.ndlm",
+   "sha256": "203af7d33c88c71fe6f2a0240f05ff53a02c9fc09702fa4f12259afb51e9dc12",
+   "bytes": 74400,
+   "build": "meshes/dixi_mm08_09a51.ndlm"
+  },
+  {
+   "path": "leads/meshes/dixi_mm08_12l41.ndlm",
+   "sha256": "fd07e025b8aeaf98ab888f489ff6e14a2fb8f32af1b9745b38ad9bef2c0d3e97",
+   "bytes": 96252,
+   "build": "meshes/dixi_mm08_12l41.ndlm"
+  },
+  {
+   "path": "leads/meshes/elaine_rat_electrode.ndlm",
+   "sha256": "58843697c4a6eff2110bea20fd8cd38cba0d6ede010986c86c2cd33cfced419d",
+   "bytes": 14436,
+   "build": "meshes/elaine_rat_electrode.ndlm"
+  },
+  {
+   "path": "leads/meshes/epc_05c.ndlm",
+   "sha256": "ebda8b01569cea2757c859c6dd872b5bbcc5bbe518cc256225bc4535231c2b67",
+   "bytes": 45272,
+   "build": "meshes/epc_05c.ndlm"
+  },
+  {
+   "path": "leads/meshes/epc_15c.ndlm",
+   "sha256": "a99e312131eeca59addbf0cf368d3c5df177743536e2128f7c481b94798bd3d1",
+   "bytes": 118096,
+   "build": "meshes/epc_15c.ndlm"
+  },
+  {
+   "path": "leads/meshes/fhc_wu_rat_electrode.ndlm",
+   "sha256": "70749ba7959260dff4b2a4e4e57fec3f37f778876176fd34341f160a81eedaee",
+   "bytes": 16168,
+   "build": "meshes/fhc_wu_rat_electrode.ndlm"
+  },
+  {
+   "path": "leads/meshes/medtronic_3387.ndlm",
+   "sha256": "50c55b54c35c5dcb36307f7d98c90ef456e1eb1fcf7589dbaff7a66d69966be2",
+   "bytes": 41640,
+   "build": "meshes/medtronic_3387.ndlm"
+  },
+  {
+   "path": "leads/meshes/medtronic_3389.ndlm",
+   "sha256": "a8eb850e3a6a344c2a4c7e328e3f6818079fb429b47b4d6a3f97fb85a2a85ae8",
+   "bytes": 41640,
+   "build": "meshes/medtronic_3389.ndlm"
+  },
+  {
+   "path": "leads/meshes/medtronic_3391.ndlm",
+   "sha256": "020888ef8b79a0890535f9f3cbc99804f006e479907d9a8fcb5f59bb20b37a20",
+   "bytes": 41640,
+   "build": "meshes/medtronic_3391.ndlm"
+  },
+  {
+   "path": "leads/meshes/medtronic_b33005.ndlm",
+   "sha256": "252a470867b72695cb8710f20fd8ed1c763e1303f3ada8710390bfa41db629a0",
+   "bytes": 136728,
+   "build": "meshes/medtronic_b33005.ndlm"
+  },
+  {
+   "path": "leads/meshes/medtronic_b33015.ndlm",
+   "sha256": "bcdfecb04385661d6c896d64ec4bbd0a4f738105ec09a072747f08433fa9d689",
+   "bytes": 136728,
+   "build": "meshes/medtronic_b33015.ndlm"
+  },
+  {
+   "path": "leads/meshes/microprobes_snex_100.ndlm",
+   "sha256": "8ce57449d3e7bf4cfca0f5ca3e497279b5b4c196ae311d66c4505bc82a38b7a7",
+   "bytes": 28632,
+   "build": "meshes/microprobes_snex_100.ndlm"
+  },
+  {
+   "path": "leads/meshes/neuropace_dl_330_10.ndlm",
+   "sha256": "46ef10ec36b5f8ccb032f239fe1f414505abca6c823e9e645bda4b085f4323dc",
+   "bytes": 41644,
+   "build": "meshes/neuropace_dl_330_10.ndlm"
+  },
+  {
+   "path": "leads/meshes/neuropace_dl_330_35.ndlm",
+   "sha256": "0596172ce2a3aa3cb93ad03ae6bd62d3d2ba9c130f24099cb35797af4a288c06",
+   "bytes": 41644,
+   "build": "meshes/neuropace_dl_330_35.ndlm"
+  },
+  {
+   "path": "leads/meshes/neuropace_dl_344_10.ndlm",
+   "sha256": "33e78a9b2927b9dcb1acab49400cf17055cd65e5fab81dc479167f7a8b1ce00a",
+   "bytes": 41644,
+   "build": "meshes/neuropace_dl_344_10.ndlm"
+  },
+  {
+   "path": "leads/meshes/neuropace_dl_344_35.ndlm",
+   "sha256": "d10311cbfea54c6cfbecc09223b019c06f9c47e943babfad657a87072b1710b7",
+   "bytes": 41644,
+   "build": "meshes/neuropace_dl_344_35.ndlm"
+  },
+  {
+   "path": "leads/meshes/numed_minilead.ndlm",
+   "sha256": "2943b9d10d1d889ed62454a7244a27a02410a69c7bdae4bc0f4fcbd53be65fc8",
+   "bytes": 41640,
+   "build": "meshes/numed_minilead.ndlm"
+  },
+  {
+   "path": "leads/meshes/pins_l301.ndlm",
+   "sha256": "313d4638ea0637d538d071c8481a3ada0d2f1c1d438a67dda3dd4cd665557e4f",
+   "bytes": 41636,
+   "build": "meshes/pins_l301.ndlm"
+  },
+  {
+   "path": "leads/meshes/pins_l302.ndlm",
+   "sha256": "f6c0fb33f2294f7f2f2da1005eadff7a87e6927e7031ecb56c375dc0101924b6",
+   "bytes": 41636,
+   "build": "meshes/pins_l302.ndlm"
+  },
+  {
+   "path": "leads/meshes/pins_l303.ndlm",
+   "sha256": "55489a2915b8837c51759f40b3a6704556904246bdece1ca6280b56375e5a2ff",
+   "bytes": 41636,
+   "build": "meshes/pins_l303.ndlm"
+  },
+  {
+   "path": "leads/meshes/pmt_2102_04_091.ndlm",
+   "sha256": "585649a98d3f721cec14bacae5f10c8ca4ec0f75da27f9842aed441dc33bb951",
+   "bytes": 38000,
+   "build": "meshes/pmt_2102_04_091.ndlm"
+  },
+  {
+   "path": "leads/meshes/pmt_2102_06_091.ndlm",
+   "sha256": "0daec5421d7052fcc7be667444c60061866635ace8b81dfc4ff2ffa326d281e2",
+   "bytes": 52560,
+   "build": "meshes/pmt_2102_06_091.ndlm"
+  },
+  {
+   "path": "leads/meshes/pmt_2102_08_091.ndlm",
+   "sha256": "c3e870c7949026ac398e69a68e59fe16900485646bc4ba24570f9875370b7936",
+   "bytes": 67120,
+   "build": "meshes/pmt_2102_08_091.ndlm"
+  },
+  {
+   "path": "leads/meshes/pmt_2102_08_094.ndlm",
+   "sha256": "ae78042ef4e3c86fdb3b4d6effca227f5b29ea926851e12d065c4970152ba873",
+   "bytes": 67120,
+   "build": "meshes/pmt_2102_08_094.ndlm"
+  },
+  {
+   "path": "leads/meshes/pmt_2102_10_091.ndlm",
+   "sha256": "50dfda4e4f37cc425e7cdf340723c1737b622ba443b3202f78ba067aef05db7d",
+   "bytes": 81684,
+   "build": "meshes/pmt_2102_10_091.ndlm"
+  },
+  {
+   "path": "leads/meshes/pmt_2102_10_094.ndlm",
+   "sha256": "9d2a7123d21c6ab141366fbb8625aac50ccb4d5610f3360b9dc41fee45dc7586",
+   "bytes": 81684,
+   "build": "meshes/pmt_2102_10_094.ndlm"
+  },
+  {
+   "path": "leads/meshes/pmt_2102_12_091.ndlm",
+   "sha256": "81606d4434c6c040db6d00140673573c7c4abca5122f24e5bdada13485805efb",
+   "bytes": 96252,
+   "build": "meshes/pmt_2102_12_091.ndlm"
+  },
+  {
+   "path": "leads/meshes/pmt_2102_12_094.ndlm",
+   "sha256": "219ea2ff813ecfbb203eed61ae63865164c4cf582d81b7745d1152e3c39e59c9",
+   "bytes": 96252,
+   "build": "meshes/pmt_2102_12_094.ndlm"
+  },
+  {
+   "path": "leads/meshes/pmt_2102_14_091.ndlm",
+   "sha256": "f1c46850f40660a957cce1992a9aa7ac2271c7deb39941fac52c94481a1f4c1a",
+   "bytes": 110820,
+   "build": "meshes/pmt_2102_14_091.ndlm"
+  },
+  {
+   "path": "leads/meshes/pmt_2102_14_094.ndlm",
+   "sha256": "35b14270d7653a180652cd31f0917c686ca6cd31816adfe266393a31a07f3a9c",
+   "bytes": 110820,
+   "build": "meshes/pmt_2102_14_094.ndlm"
+  },
+  {
+   "path": "leads/meshes/pmt_2102_16_091.ndlm",
+   "sha256": "e22651a9162f07fa177821d890fac9aa5a8b9fa5c4351c1be84afea0fcc4f397",
+   "bytes": 125388,
+   "build": "meshes/pmt_2102_16_091.ndlm"
+  },
+  {
+   "path": "leads/meshes/pmt_2102_16_092.ndlm",
+   "sha256": "e6f4636c6bf2a3b809fabf56b788b00bc14cebf757d71668acb23b30f26c674f",
+   "bytes": 125388,
+   "build": "meshes/pmt_2102_16_092.ndlm"
+  },
+  {
+   "path": "leads/meshes/pmt_2102_16_093.ndlm",
+   "sha256": "507f3cd587ac58c47019c0ef26859ac765a6972bc06cc3cd7696073312766703",
+   "bytes": 125392,
+   "build": "meshes/pmt_2102_16_093.ndlm"
+  },
+  {
+   "path": "leads/meshes/pmt_2102_16_094.ndlm",
+   "sha256": "c803cc33434eeb4ec6a1e6a48bfc1727aefed03ced09a8f6db3f07cdf76c0b77",
+   "bytes": 125388,
+   "build": "meshes/pmt_2102_16_094.ndlm"
+  },
+  {
+   "path": "leads/meshes/pmt_2102_16_131.ndlm",
+   "sha256": "a627db6e6a2340e87576616afec524bcd7ebb15640f62f594a7ae742c7bc6b0d",
+   "bytes": 125388,
+   "build": "meshes/pmt_2102_16_131.ndlm"
+  },
+  {
+   "path": "leads/meshes/pmt_2102_16_142.ndlm",
+   "sha256": "79b573cf01b44d4eeeddda3b2073d8a45e155f75c7d9ee5e0c193616f3e8a9b1",
+   "bytes": 125392,
+   "build": "meshes/pmt_2102_16_142.ndlm"
+  },
+  {
+   "path": "leads/meshes/sceneray_sr1200.ndlm",
+   "sha256": "5412b7cbfbb4b8d3a58f079fb345216f60c3bf38a5efd493c8b449064273bea2",
+   "bytes": 41640,
+   "build": "meshes/sceneray_sr1200.ndlm"
+  },
+  {
+   "path": "leads/meshes/sceneray_sr1202.ndlm",
+   "sha256": "f9fa0a6c930a5692c59d0b386c9bfba1974bab907ac43da211d5be40334a198c",
+   "bytes": 70760,
+   "build": "meshes/sceneray_sr1202.ndlm"
+  },
+  {
+   "path": "leads/meshes/sceneray_sr1210.ndlm",
+   "sha256": "c26d4b26cd51757041f666195c1af595966b8204cee7603b08354de2ee3929a3",
+   "bytes": 41640,
+   "build": "meshes/sceneray_sr1210.ndlm"
+  },
+  {
+   "path": "leads/meshes/sceneray_sr1211.ndlm",
+   "sha256": "978c1a79aca303943c62263281c012fae46b8189f3945873f8ab0b34f3ac9cee",
+   "bytes": 41640,
+   "build": "meshes/sceneray_sr1211.ndlm"
+  },
+  {
+   "path": "leads/meshes/sceneray_sr1212.ndlm",
+   "sha256": "d1b5a9b864d054623d963ba10684e773ba8be3a9f33b690d92a86cef3bc558da",
+   "bytes": 70760,
+   "build": "meshes/sceneray_sr1212.ndlm"
+  },
+  {
+   "path": "leads/meshes/sceneray_sr1242.ndlm",
+   "sha256": "26d5e50794368fd34fd0c7099cc131a5663db8457fbeb20eeaf58bb8bd26c5bf",
+   "bytes": 41640,
+   "build": "meshes/sceneray_sr1242.ndlm"
+  },
+  {
+   "path": "leads/meshes/sde_08_s10.ndlm",
+   "sha256": "3dbbcd8a231e3fac87c1ea626a47cff4f7dab4fe70bf84bf5ecfbd68ea85e82c",
+   "bytes": 81680,
+   "build": "meshes/sde_08_s10.ndlm"
+  },
+  {
+   "path": "leads/meshes/sde_08_s10_legacy.ndlm",
+   "sha256": "86ef11ebd3a31e80049e8eae796f95162d4fba1a7d766d076b67eb72d55a0c9a",
+   "bytes": 85328,
+   "build": "meshes/sde_08_s10_legacy.ndlm"
+  },
+  {
+   "path": "leads/meshes/sde_08_s12.ndlm",
+   "sha256": "ad6a0822089338c8fb376d94aea5afc14fbb1b91f64095d2e9db1b8d12afc8af",
+   "bytes": 96248,
+   "build": "meshes/sde_08_s12.ndlm"
+  },
+  {
+   "path": "leads/meshes/sde_08_s12_legacy.ndlm",
+   "sha256": "f25eb62b52fa8aa1f7d8e047ece521b3db27c3aa8e44be64e34ef722d873761c",
+   "bytes": 99896,
+   "build": "meshes/sde_08_s12_legacy.ndlm"
+  },
+  {
+   "path": "leads/meshes/sde_08_s14.ndlm",
+   "sha256": "1a8bddc95e431e2190a6026ac71000c9b09cc7293f707c348999f00b9c59799e",
+   "bytes": 110816,
+   "build": "meshes/sde_08_s14.ndlm"
+  },
+  {
+   "path": "leads/meshes/sde_08_s16.ndlm",
+   "sha256": "4266b07199f8342bc9ad65d87ebb6aa360649a5f3074be6978fab72095d9fcfb",
+   "bytes": 125384,
+   "build": "meshes/sde_08_s16.ndlm"
+  },
+  {
+   "path": "leads/meshes/sde_08_s16_legacy.ndlm",
+   "sha256": "a0cbfb57469475903c2ec4c40071b1f3b97b8cc5eafb35fd1aee983f38a7425a",
+   "bytes": 129032,
+   "build": "meshes/sde_08_s16_legacy.ndlm"
+  },
+  {
+   "path": "leads/meshes/sde_08_s8.ndlm",
+   "sha256": "6af2f44944416db52e80b282822c7621bc76bad56c0a9565b4e82b856d4152f5",
+   "bytes": 67116,
+   "build": "meshes/sde_08_s8.ndlm"
+  },
+  {
+   "path": "leads/meshes/sde_08_s8_legacy.ndlm",
+   "sha256": "68781eec5acba7f8194132bcb6741def5caa9a74b104cc6cae4912ff5616e1ff",
+   "bytes": 70760,
+   "build": "meshes/sde_08_s8_legacy.ndlm"
+  },
+  {
+   "path": "leads/meshes/smartflow_ngs-nc-06.ndlm",
+   "sha256": "381004df8b5d74d689e25c8848045aceefedd54395cf816288574eacfb901e46",
+   "bytes": 23260,
+   "build": "meshes/smartflow_ngs-nc-06.ndlm"
+  },
+  {
+   "path": "package.json",
+   "sha256": "aa88b8f763d6097323b64bd4481a6ee01fbfd253e50a3a172d880cf5180e3063",
+   "bytes": 1376,
+   "build": null
+  }
+ ]
+}

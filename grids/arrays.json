@@ -1,0 +1,5704 @@
+{
+ "format": "neurodevices.arrays",
+ "format_version": 1,
+ "schema_version": 1,
+ "neurodevices_version": "0.1.1",
+ "data_digest": "2c51ed39334eabd448f8ba8a3ecf354f3ce4f440d0857be0816a94fb254ab52a",
+ "geometry_version": 1,
+ "content_hash": "a6dd61cc4c16d98670b800c82e0d07dbdb3dd9b4b0260d47b6c56e147c3ee126",
+ "units": "mm",
+ "frame": "each array's own: contact faces in z = 0 facing -z (the brain), the sheet towards +z, contact 1 at the origin, +x along contact 1's row",
+ "lookup": {
+  "normalize": "lowercase; every run of characters other than a-z and 0-9 becomes one '_'; leading and trailing '_' removed",
+  "vendor_renames": [
+   [
+    "St. Jude",
+    "Abbott"
+   ]
+  ]
+ },
+ "mesh": {
+  "format": "neurodevices.arraymesh",
+  "version": 1,
+  "resolution": 72
+ },
+ "arrays": [
+  {
+   "id": "adtech_fg08a_sp10x",
+   "name": "Ad-Tech FG08A-SP10X-000",
+   "vendor": "Ad-Tech Medical",
+   "kind": "grid",
+   "models": [
+    "FG08A-SP10X-000"
+   ],
+   "keys": [
+    "ad_tech_fg08a_sp10x_000",
+    "adtech_fg08a_sp10x",
+    "fg08a_sp10x_000"
+   ],
+   "note": "Ad-Tech calls every dimension in the catalogue approximate.",
+   "num_contacts": 8,
+   "layout": {
+    "rows": 2,
+    "cols": 4,
+    "pitch": 10.0,
+    "row_pitch": 10.0,
+    "order": "rows",
+    "next_row": "-y"
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -10.0,
+     0.0
+    ],
+    [
+     10.0,
+     -10.0,
+     0.0
+    ],
+    [
+     20.0,
+     -10.0,
+     0.0
+    ],
+    [
+     30.0,
+     -10.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 2.3,
+    "diameter": 4.0,
+    "exposed_area": 4.1547562843725006,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": 0.1,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.7,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -5.0,
+      35.0,
+      -14.0,
+      4.0
+     ],
+     "corner_radii": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "diameter": 1.5,
+     "length": 375.0
+    }
+   ],
+   "drawn": {
+    "contact.cover": "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.centre": "not stated; the stated outline centred on the contacts (DECISIONS.md, D6)",
+    "sheet.corner_radius": "not stated; the drawing shows rounded corners, drawn at 2 mm (DECISIONS.md, D7)"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/adtech_fg08a_sp10x.ndam",
+    "sha256": "029b2f24c308c5cb2d4fa6f7faf84a0143dc43804853339bac8ca0391cf4743c",
+    "bytes": 133944,
+    "parts": {
+     "contact": 8,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "adtech_fg16a_sp10x",
+   "name": "Ad-Tech FG16A-SP10X-000",
+   "vendor": "Ad-Tech Medical",
+   "kind": "grid",
+   "models": [
+    "FG16A-SP10X-000",
+    "FG16A-SS10X-000"
+   ],
+   "keys": [
+    "ad_tech_fg16a_sp10x_000",
+    "adtech_fg16a_sp10x",
+    "fg16a_sp10x_000",
+    "fg16a_ss10x_000"
+   ],
+   "note": "Ad-Tech calls every dimension in the catalogue approximate. FG16A-SS10X-000 has stainless steel contacts; the file states the platinum model's.",
+   "num_contacts": 16,
+   "layout": {
+    "rows": 2,
+    "cols": 8,
+    "pitch": 10.0,
+    "row_pitch": 10.0,
+    "order": "rows",
+    "next_row": "-y"
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0,
+     0.0
+    ],
+    [
+     50.0,
+     0.0,
+     0.0
+    ],
+    [
+     60.0,
+     0.0,
+     0.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -10.0,
+     0.0
+    ],
+    [
+     10.0,
+     -10.0,
+     0.0
+    ],
+    [
+     20.0,
+     -10.0,
+     0.0
+    ],
+    [
+     30.0,
+     -10.0,
+     0.0
+    ],
+    [
+     40.0,
+     -10.0,
+     0.0
+    ],
+    [
+     50.0,
+     -10.0,
+     0.0
+    ],
+    [
+     60.0,
+     -10.0,
+     0.0
+    ],
+    [
+     70.0,
+     -10.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 2.3,
+    "diameter": 4.0,
+    "exposed_area": 4.1547562843725006,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": 0.1,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.7,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -5.0,
+      75.0,
+      -14.0,
+      4.0
+     ],
+     "corner_radii": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "diameter": 1.5,
+     "length": 375.0
+    }
+   ],
+   "drawn": {
+    "contact.cover": "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.centre": "not stated; the stated outline centred on the contacts (DECISIONS.md, D6)",
+    "sheet.corner_radius": "not stated; the drawing shows rounded corners, drawn at 2 mm (DECISIONS.md, D7)"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/adtech_fg16a_sp10x.ndam",
+    "sha256": "7b88b1f003cd33bd7d49568c43338916221a9bf62a0135aadf73e7077b949d8d",
+    "bytes": 264040,
+    "parts": {
+     "contact": 16,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "adtech_fg16b_sp10x",
+   "name": "Ad-Tech FG16B-SP10X-000",
+   "vendor": "Ad-Tech Medical",
+   "kind": "grid",
+   "models": [
+    "FG16B-SP10X-000"
+   ],
+   "keys": [
+    "ad_tech_fg16b_sp10x_000",
+    "adtech_fg16b_sp10x",
+    "fg16b_sp10x_000"
+   ],
+   "note": "Ad-Tech calls every dimension in the catalogue approximate. The catalogue dimensions no outline for this grid; the outline is drawn.",
+   "num_contacts": 16,
+   "layout": {
+    "rows": 2,
+    "cols": 8,
+    "pitch": 10.0,
+    "row_pitch": 10.0,
+    "order": "rows",
+    "next_row": "-y"
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0,
+     0.0
+    ],
+    [
+     50.0,
+     0.0,
+     0.0
+    ],
+    [
+     60.0,
+     0.0,
+     0.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -10.0,
+     0.0
+    ],
+    [
+     10.0,
+     -10.0,
+     0.0
+    ],
+    [
+     20.0,
+     -10.0,
+     0.0
+    ],
+    [
+     30.0,
+     -10.0,
+     0.0
+    ],
+    [
+     40.0,
+     -10.0,
+     0.0
+    ],
+    [
+     50.0,
+     -10.0,
+     0.0
+    ],
+    [
+     60.0,
+     -10.0,
+     0.0
+    ],
+    [
+     70.0,
+     -10.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 2.3,
+    "diameter": 4.0,
+    "exposed_area": 4.1547562843725006,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": 0.1,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.7,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -4.0,
+      74.0,
+      -14.0,
+      4.0
+     ],
+     "corner_radii": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    },
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    }
+   ],
+   "drawn": {
+    "contact.cover": "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.corner_radius": "not stated; the drawing shows rounded corners, drawn at 2 mm (DECISIONS.md, D7)",
+    "sheet.margin": "not stated (no dimension on the drawing); the edge 2 mm beyond the contact discs (DECISIONS.md, D6)"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/adtech_fg16b_sp10x.ndam",
+    "sha256": "fb93d6608c95cd099249801b2a3cbf3f38928935e81ac2d123c8c82d3a7b5976",
+    "bytes": 264232,
+    "parts": {
+     "contact": 16,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "adtech_fg20c_sp10x",
+   "name": "Ad-Tech FG20C-SP10X-000",
+   "vendor": "Ad-Tech Medical",
+   "kind": "grid",
+   "models": [
+    "FG20C-SP10X-000",
+    "FG20C-SS10X-000"
+   ],
+   "keys": [
+    "ad_tech_fg20c_sp10x_000",
+    "adtech_fg20c_sp10x",
+    "fg20c_sp10x_000",
+    "fg20c_ss10x_000"
+   ],
+   "note": "Ad-Tech calls every dimension in the catalogue approximate. FG20C-SS10X-000 has stainless steel contacts; the file states the platinum model's.",
+   "num_contacts": 20,
+   "layout": {
+    "rows": 4,
+    "cols": 5,
+    "pitch": 10.0,
+    "row_pitch": 10.0,
+    "order": "rows",
+    "next_row": "-y"
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -10.0,
+     0.0
+    ],
+    [
+     10.0,
+     -10.0,
+     0.0
+    ],
+    [
+     20.0,
+     -10.0,
+     0.0
+    ],
+    [
+     30.0,
+     -10.0,
+     0.0
+    ],
+    [
+     40.0,
+     -10.0,
+     0.0
+    ],
+    [
+     0.0,
+     -20.0,
+     0.0
+    ],
+    [
+     10.0,
+     -20.0,
+     0.0
+    ],
+    [
+     20.0,
+     -20.0,
+     0.0
+    ],
+    [
+     30.0,
+     -20.0,
+     0.0
+    ],
+    [
+     40.0,
+     -20.0,
+     0.0
+    ],
+    [
+     0.0,
+     -30.0,
+     0.0
+    ],
+    [
+     10.0,
+     -30.0,
+     0.0
+    ],
+    [
+     20.0,
+     -30.0,
+     0.0
+    ],
+    [
+     30.0,
+     -30.0,
+     0.0
+    ],
+    [
+     40.0,
+     -30.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 2.3,
+    "diameter": 4.0,
+    "exposed_area": 4.1547562843725006,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": 0.1,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.7,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -5.0,
+      45.0,
+      -34.0,
+      4.0
+     ],
+     "corner_radii": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    },
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    }
+   ],
+   "drawn": {
+    "contact.cover": "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.centre": "not stated; the stated outline centred on the contacts (DECISIONS.md, D6)",
+    "sheet.corner_radius": "not stated; the drawing shows rounded corners, drawn at 2 mm (DECISIONS.md, D7)"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/adtech_fg20c_sp10x.ndam",
+    "sha256": "5fcb2dc9b857bb452e72b5596bdf83b91b03358ca685c9a5c8ced750d1eb1540",
+    "bytes": 328036,
+    "parts": {
+     "contact": 20,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "adtech_fg32c_sp10x",
+   "name": "Ad-Tech FG32C-SP10X-000",
+   "vendor": "Ad-Tech Medical",
+   "kind": "grid",
+   "models": [
+    "FG32C-SP10X-000",
+    "FG32C-SS10X-000"
+   ],
+   "keys": [
+    "ad_tech_fg32c_sp10x_000",
+    "adtech_fg32c_sp10x",
+    "fg32c_sp10x_000",
+    "fg32c_ss10x_000"
+   ],
+   "note": "Ad-Tech calls every dimension in the catalogue approximate. FG32C-SS10X-000 has stainless steel contacts; the file states the platinum model's.",
+   "num_contacts": 32,
+   "layout": {
+    "rows": 4,
+    "cols": 8,
+    "pitch": 10.0,
+    "row_pitch": 10.0,
+    "order": "rows",
+    "next_row": "-y"
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0,
+     0.0
+    ],
+    [
+     50.0,
+     0.0,
+     0.0
+    ],
+    [
+     60.0,
+     0.0,
+     0.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -10.0,
+     0.0
+    ],
+    [
+     10.0,
+     -10.0,
+     0.0
+    ],
+    [
+     20.0,
+     -10.0,
+     0.0
+    ],
+    [
+     30.0,
+     -10.0,
+     0.0
+    ],
+    [
+     40.0,
+     -10.0,
+     0.0
+    ],
+    [
+     50.0,
+     -10.0,
+     0.0
+    ],
+    [
+     60.0,
+     -10.0,
+     0.0
+    ],
+    [
+     70.0,
+     -10.0,
+     0.0
+    ],
+    [
+     0.0,
+     -20.0,
+     0.0
+    ],
+    [
+     10.0,
+     -20.0,
+     0.0
+    ],
+    [
+     20.0,
+     -20.0,
+     0.0
+    ],
+    [
+     30.0,
+     -20.0,
+     0.0
+    ],
+    [
+     40.0,
+     -20.0,
+     0.0
+    ],
+    [
+     50.0,
+     -20.0,
+     0.0
+    ],
+    [
+     60.0,
+     -20.0,
+     0.0
+    ],
+    [
+     70.0,
+     -20.0,
+     0.0
+    ],
+    [
+     0.0,
+     -30.0,
+     0.0
+    ],
+    [
+     10.0,
+     -30.0,
+     0.0
+    ],
+    [
+     20.0,
+     -30.0,
+     0.0
+    ],
+    [
+     30.0,
+     -30.0,
+     0.0
+    ],
+    [
+     40.0,
+     -30.0,
+     0.0
+    ],
+    [
+     50.0,
+     -30.0,
+     0.0
+    ],
+    [
+     60.0,
+     -30.0,
+     0.0
+    ],
+    [
+     70.0,
+     -30.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 2.3,
+    "diameter": 4.0,
+    "exposed_area": 4.1547562843725006,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": 0.1,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.7,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -5.0,
+      75.0,
+      -34.0,
+      4.0
+     ],
+     "corner_radii": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    },
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    }
+   ],
+   "drawn": {
+    "contact.cover": "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.centre": "not stated; the stated outline centred on the contacts (DECISIONS.md, D6)",
+    "sheet.corner_radius": "not stated; the drawing shows rounded corners, drawn at 2 mm (DECISIONS.md, D7)"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/adtech_fg32c_sp10x.ndam",
+    "sha256": "b590a0798859a5f814a14282bd703f4d3e58e09c86c14f33db9321356d890c40",
+    "bytes": 522328,
+    "parts": {
+     "contact": 32,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "adtech_fg32d_sp10x",
+   "name": "Ad-Tech FG32D-SP10X-000",
+   "vendor": "Ad-Tech Medical",
+   "kind": "grid",
+   "models": [
+    "FG32D-SP10X-000",
+    "FG32D-SS10X-000"
+   ],
+   "keys": [
+    "ad_tech_fg32d_sp10x_000",
+    "adtech_fg32d_sp10x",
+    "fg32d_sp10x_000",
+    "fg32d_ss10x_000"
+   ],
+   "note": "Ad-Tech calls every dimension in the catalogue approximate. FG32D-SS10X-000 has stainless steel contacts; the file states the platinum model's. The catalogue dimensions no outline for this grid; the outline is drawn.",
+   "num_contacts": 32,
+   "layout": {
+    "rows": 4,
+    "cols": 8,
+    "pitch": 10.0,
+    "row_pitch": 10.0,
+    "order": "rows",
+    "next_row": "-y"
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0,
+     0.0
+    ],
+    [
+     50.0,
+     0.0,
+     0.0
+    ],
+    [
+     60.0,
+     0.0,
+     0.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -10.0,
+     0.0
+    ],
+    [
+     10.0,
+     -10.0,
+     0.0
+    ],
+    [
+     20.0,
+     -10.0,
+     0.0
+    ],
+    [
+     30.0,
+     -10.0,
+     0.0
+    ],
+    [
+     40.0,
+     -10.0,
+     0.0
+    ],
+    [
+     50.0,
+     -10.0,
+     0.0
+    ],
+    [
+     60.0,
+     -10.0,
+     0.0
+    ],
+    [
+     70.0,
+     -10.0,
+     0.0
+    ],
+    [
+     0.0,
+     -20.0,
+     0.0
+    ],
+    [
+     10.0,
+     -20.0,
+     0.0
+    ],
+    [
+     20.0,
+     -20.0,
+     0.0
+    ],
+    [
+     30.0,
+     -20.0,
+     0.0
+    ],
+    [
+     40.0,
+     -20.0,
+     0.0
+    ],
+    [
+     50.0,
+     -20.0,
+     0.0
+    ],
+    [
+     60.0,
+     -20.0,
+     0.0
+    ],
+    [
+     70.0,
+     -20.0,
+     0.0
+    ],
+    [
+     0.0,
+     -30.0,
+     0.0
+    ],
+    [
+     10.0,
+     -30.0,
+     0.0
+    ],
+    [
+     20.0,
+     -30.0,
+     0.0
+    ],
+    [
+     30.0,
+     -30.0,
+     0.0
+    ],
+    [
+     40.0,
+     -30.0,
+     0.0
+    ],
+    [
+     50.0,
+     -30.0,
+     0.0
+    ],
+    [
+     60.0,
+     -30.0,
+     0.0
+    ],
+    [
+     70.0,
+     -30.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 2.3,
+    "diameter": 4.0,
+    "exposed_area": 4.1547562843725006,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": 0.1,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.7,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -4.0,
+      74.0,
+      -34.0,
+      4.0
+     ],
+     "corner_radii": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    },
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    },
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    },
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    }
+   ],
+   "drawn": {
+    "contact.cover": "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.corner_radius": "not stated; the drawing shows rounded corners, drawn at 2 mm (DECISIONS.md, D7)",
+    "sheet.margin": "not stated (no dimension on the drawing); the edge 2 mm beyond the contact discs (DECISIONS.md, D6)"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/adtech_fg32d_sp10x.ndam",
+    "sha256": "73f2d9cfe53b2aa1dd5b5129963a6474a239501de232d4c0ca8a4b20beeced52",
+    "bytes": 522712,
+    "parts": {
+     "contact": 32,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "adtech_fg48g_sp10x",
+   "name": "Ad-Tech FG48G-SP10X-000",
+   "vendor": "Ad-Tech Medical",
+   "kind": "grid",
+   "models": [
+    "FG48G-SP10X-000"
+   ],
+   "keys": [
+    "ad_tech_fg48g_sp10x_000",
+    "adtech_fg48g_sp10x",
+    "fg48g_sp10x_000"
+   ],
+   "note": "Ad-Tech calls every dimension in the catalogue approximate.",
+   "num_contacts": 48,
+   "layout": {
+    "rows": 6,
+    "cols": 8,
+    "pitch": 10.0,
+    "row_pitch": 10.0,
+    "order": "rows",
+    "next_row": "-y"
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0,
+     0.0
+    ],
+    [
+     50.0,
+     0.0,
+     0.0
+    ],
+    [
+     60.0,
+     0.0,
+     0.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -10.0,
+     0.0
+    ],
+    [
+     10.0,
+     -10.0,
+     0.0
+    ],
+    [
+     20.0,
+     -10.0,
+     0.0
+    ],
+    [
+     30.0,
+     -10.0,
+     0.0
+    ],
+    [
+     40.0,
+     -10.0,
+     0.0
+    ],
+    [
+     50.0,
+     -10.0,
+     0.0
+    ],
+    [
+     60.0,
+     -10.0,
+     0.0
+    ],
+    [
+     70.0,
+     -10.0,
+     0.0
+    ],
+    [
+     0.0,
+     -20.0,
+     0.0
+    ],
+    [
+     10.0,
+     -20.0,
+     0.0
+    ],
+    [
+     20.0,
+     -20.0,
+     0.0
+    ],
+    [
+     30.0,
+     -20.0,
+     0.0
+    ],
+    [
+     40.0,
+     -20.0,
+     0.0
+    ],
+    [
+     50.0,
+     -20.0,
+     0.0
+    ],
+    [
+     60.0,
+     -20.0,
+     0.0
+    ],
+    [
+     70.0,
+     -20.0,
+     0.0
+    ],
+    [
+     0.0,
+     -30.0,
+     0.0
+    ],
+    [
+     10.0,
+     -30.0,
+     0.0
+    ],
+    [
+     20.0,
+     -30.0,
+     0.0
+    ],
+    [
+     30.0,
+     -30.0,
+     0.0
+    ],
+    [
+     40.0,
+     -30.0,
+     0.0
+    ],
+    [
+     50.0,
+     -30.0,
+     0.0
+    ],
+    [
+     60.0,
+     -30.0,
+     0.0
+    ],
+    [
+     70.0,
+     -30.0,
+     0.0
+    ],
+    [
+     0.0,
+     -40.0,
+     0.0
+    ],
+    [
+     10.0,
+     -40.0,
+     0.0
+    ],
+    [
+     20.0,
+     -40.0,
+     0.0
+    ],
+    [
+     30.0,
+     -40.0,
+     0.0
+    ],
+    [
+     40.0,
+     -40.0,
+     0.0
+    ],
+    [
+     50.0,
+     -40.0,
+     0.0
+    ],
+    [
+     60.0,
+     -40.0,
+     0.0
+    ],
+    [
+     70.0,
+     -40.0,
+     0.0
+    ],
+    [
+     0.0,
+     -50.0,
+     0.0
+    ],
+    [
+     10.0,
+     -50.0,
+     0.0
+    ],
+    [
+     20.0,
+     -50.0,
+     0.0
+    ],
+    [
+     30.0,
+     -50.0,
+     0.0
+    ],
+    [
+     40.0,
+     -50.0,
+     0.0
+    ],
+    [
+     50.0,
+     -50.0,
+     0.0
+    ],
+    [
+     60.0,
+     -50.0,
+     0.0
+    ],
+    [
+     70.0,
+     -50.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 2.3,
+    "diameter": 4.0,
+    "exposed_area": 4.1547562843725006,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": 0.1,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.7,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -5.0,
+      75.0,
+      -55.0,
+      5.0
+     ],
+     "corner_radii": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    },
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    },
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    }
+   ],
+   "drawn": {
+    "contact.cover": "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.centre": "not stated; the stated outline centred on the contacts (DECISIONS.md, D6)",
+    "sheet.corner_radius": "not stated; the drawing shows rounded corners, drawn at 2 mm (DECISIONS.md, D7)"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/adtech_fg48g_sp10x.ndam",
+    "sha256": "922c7ba9a87168ca90ae387dc55f518c3765fbf27b11188547f74c09c26f3fc2",
+    "bytes": 779864,
+    "parts": {
+     "contact": 48,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "adtech_fg64c_sp10x",
+   "name": "Ad-Tech FG64C-SP10X-000",
+   "vendor": "Ad-Tech Medical",
+   "kind": "grid",
+   "models": [
+    "FG64C-SP10X-000",
+    "FG64C-SS10X-000"
+   ],
+   "keys": [
+    "ad_tech_fg64c_sp10x_000",
+    "adtech_fg64c_sp10x",
+    "fg64c_sp10x_000",
+    "fg64c_ss10x_000"
+   ],
+   "note": "Ad-Tech calls every dimension in the catalogue approximate. FG64C-SS10X-000 has stainless steel contacts; the file states the platinum model's. The sheet thickness is the 0.7 mm end view of the grid series on p. 4.",
+   "num_contacts": 64,
+   "layout": {
+    "rows": 8,
+    "cols": 8,
+    "pitch": 10.0,
+    "row_pitch": 10.0,
+    "order": "rows",
+    "next_row": "-y"
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0,
+     0.0
+    ],
+    [
+     50.0,
+     0.0,
+     0.0
+    ],
+    [
+     60.0,
+     0.0,
+     0.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -10.0,
+     0.0
+    ],
+    [
+     10.0,
+     -10.0,
+     0.0
+    ],
+    [
+     20.0,
+     -10.0,
+     0.0
+    ],
+    [
+     30.0,
+     -10.0,
+     0.0
+    ],
+    [
+     40.0,
+     -10.0,
+     0.0
+    ],
+    [
+     50.0,
+     -10.0,
+     0.0
+    ],
+    [
+     60.0,
+     -10.0,
+     0.0
+    ],
+    [
+     70.0,
+     -10.0,
+     0.0
+    ],
+    [
+     0.0,
+     -20.0,
+     0.0
+    ],
+    [
+     10.0,
+     -20.0,
+     0.0
+    ],
+    [
+     20.0,
+     -20.0,
+     0.0
+    ],
+    [
+     30.0,
+     -20.0,
+     0.0
+    ],
+    [
+     40.0,
+     -20.0,
+     0.0
+    ],
+    [
+     50.0,
+     -20.0,
+     0.0
+    ],
+    [
+     60.0,
+     -20.0,
+     0.0
+    ],
+    [
+     70.0,
+     -20.0,
+     0.0
+    ],
+    [
+     0.0,
+     -30.0,
+     0.0
+    ],
+    [
+     10.0,
+     -30.0,
+     0.0
+    ],
+    [
+     20.0,
+     -30.0,
+     0.0
+    ],
+    [
+     30.0,
+     -30.0,
+     0.0
+    ],
+    [
+     40.0,
+     -30.0,
+     0.0
+    ],
+    [
+     50.0,
+     -30.0,
+     0.0
+    ],
+    [
+     60.0,
+     -30.0,
+     0.0
+    ],
+    [
+     70.0,
+     -30.0,
+     0.0
+    ],
+    [
+     0.0,
+     -40.0,
+     0.0
+    ],
+    [
+     10.0,
+     -40.0,
+     0.0
+    ],
+    [
+     20.0,
+     -40.0,
+     0.0
+    ],
+    [
+     30.0,
+     -40.0,
+     0.0
+    ],
+    [
+     40.0,
+     -40.0,
+     0.0
+    ],
+    [
+     50.0,
+     -40.0,
+     0.0
+    ],
+    [
+     60.0,
+     -40.0,
+     0.0
+    ],
+    [
+     70.0,
+     -40.0,
+     0.0
+    ],
+    [
+     0.0,
+     -50.0,
+     0.0
+    ],
+    [
+     10.0,
+     -50.0,
+     0.0
+    ],
+    [
+     20.0,
+     -50.0,
+     0.0
+    ],
+    [
+     30.0,
+     -50.0,
+     0.0
+    ],
+    [
+     40.0,
+     -50.0,
+     0.0
+    ],
+    [
+     50.0,
+     -50.0,
+     0.0
+    ],
+    [
+     60.0,
+     -50.0,
+     0.0
+    ],
+    [
+     70.0,
+     -50.0,
+     0.0
+    ],
+    [
+     0.0,
+     -60.0,
+     0.0
+    ],
+    [
+     10.0,
+     -60.0,
+     0.0
+    ],
+    [
+     20.0,
+     -60.0,
+     0.0
+    ],
+    [
+     30.0,
+     -60.0,
+     0.0
+    ],
+    [
+     40.0,
+     -60.0,
+     0.0
+    ],
+    [
+     50.0,
+     -60.0,
+     0.0
+    ],
+    [
+     60.0,
+     -60.0,
+     0.0
+    ],
+    [
+     70.0,
+     -60.0,
+     0.0
+    ],
+    [
+     0.0,
+     -70.0,
+     0.0
+    ],
+    [
+     10.0,
+     -70.0,
+     0.0
+    ],
+    [
+     20.0,
+     -70.0,
+     0.0
+    ],
+    [
+     30.0,
+     -70.0,
+     0.0
+    ],
+    [
+     40.0,
+     -70.0,
+     0.0
+    ],
+    [
+     50.0,
+     -70.0,
+     0.0
+    ],
+    [
+     60.0,
+     -70.0,
+     0.0
+    ],
+    [
+     70.0,
+     -70.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 2.3,
+    "diameter": 4.0,
+    "exposed_area": 4.1547562843725006,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": 0.1,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.7,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -5.0,
+      75.0,
+      -75.0,
+      5.0
+     ],
+     "corner_radii": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    },
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    },
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    },
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    }
+   ],
+   "drawn": {
+    "contact.cover": "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.centre": "not stated; the stated outline centred on the contacts (DECISIONS.md, D6)",
+    "sheet.corner_radius": "not stated; the drawing shows rounded corners, drawn at 2 mm (DECISIONS.md, D7)"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/adtech_fg64c_sp10x.ndam",
+    "sha256": "ea05901bd9f4ec2d3e7146953df62ffe775abcedd380eaaf6a4063ed54dce2fb",
+    "bytes": 1038168,
+    "parts": {
+     "contact": 64,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "adtech_fg64d_sp10x",
+   "name": "Ad-Tech FG64D-SP10X-000",
+   "vendor": "Ad-Tech Medical",
+   "kind": "grid",
+   "models": [
+    "FG64D-SP10X-000",
+    "FG64D-SS10X-000"
+   ],
+   "keys": [
+    "ad_tech_fg64d_sp10x_000",
+    "adtech_fg64d_sp10x",
+    "fg64d_sp10x_000",
+    "fg64d_ss10x_000"
+   ],
+   "note": "Ad-Tech calls every dimension in the catalogue approximate. FG64D-SS10X-000 has stainless steel contacts; the file states the platinum model's. The catalogue dimensions no outline for this grid; the outline is drawn. The sheet thickness is the 0.7 mm end view of the grid series on p. 4.",
+   "num_contacts": 64,
+   "layout": {
+    "rows": 8,
+    "cols": 8,
+    "pitch": 10.0,
+    "row_pitch": 10.0,
+    "order": "rows",
+    "next_row": "-y"
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0,
+     0.0
+    ],
+    [
+     50.0,
+     0.0,
+     0.0
+    ],
+    [
+     60.0,
+     0.0,
+     0.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -10.0,
+     0.0
+    ],
+    [
+     10.0,
+     -10.0,
+     0.0
+    ],
+    [
+     20.0,
+     -10.0,
+     0.0
+    ],
+    [
+     30.0,
+     -10.0,
+     0.0
+    ],
+    [
+     40.0,
+     -10.0,
+     0.0
+    ],
+    [
+     50.0,
+     -10.0,
+     0.0
+    ],
+    [
+     60.0,
+     -10.0,
+     0.0
+    ],
+    [
+     70.0,
+     -10.0,
+     0.0
+    ],
+    [
+     0.0,
+     -20.0,
+     0.0
+    ],
+    [
+     10.0,
+     -20.0,
+     0.0
+    ],
+    [
+     20.0,
+     -20.0,
+     0.0
+    ],
+    [
+     30.0,
+     -20.0,
+     0.0
+    ],
+    [
+     40.0,
+     -20.0,
+     0.0
+    ],
+    [
+     50.0,
+     -20.0,
+     0.0
+    ],
+    [
+     60.0,
+     -20.0,
+     0.0
+    ],
+    [
+     70.0,
+     -20.0,
+     0.0
+    ],
+    [
+     0.0,
+     -30.0,
+     0.0
+    ],
+    [
+     10.0,
+     -30.0,
+     0.0
+    ],
+    [
+     20.0,
+     -30.0,
+     0.0
+    ],
+    [
+     30.0,
+     -30.0,
+     0.0
+    ],
+    [
+     40.0,
+     -30.0,
+     0.0
+    ],
+    [
+     50.0,
+     -30.0,
+     0.0
+    ],
+    [
+     60.0,
+     -30.0,
+     0.0
+    ],
+    [
+     70.0,
+     -30.0,
+     0.0
+    ],
+    [
+     0.0,
+     -40.0,
+     0.0
+    ],
+    [
+     10.0,
+     -40.0,
+     0.0
+    ],
+    [
+     20.0,
+     -40.0,
+     0.0
+    ],
+    [
+     30.0,
+     -40.0,
+     0.0
+    ],
+    [
+     40.0,
+     -40.0,
+     0.0
+    ],
+    [
+     50.0,
+     -40.0,
+     0.0
+    ],
+    [
+     60.0,
+     -40.0,
+     0.0
+    ],
+    [
+     70.0,
+     -40.0,
+     0.0
+    ],
+    [
+     0.0,
+     -50.0,
+     0.0
+    ],
+    [
+     10.0,
+     -50.0,
+     0.0
+    ],
+    [
+     20.0,
+     -50.0,
+     0.0
+    ],
+    [
+     30.0,
+     -50.0,
+     0.0
+    ],
+    [
+     40.0,
+     -50.0,
+     0.0
+    ],
+    [
+     50.0,
+     -50.0,
+     0.0
+    ],
+    [
+     60.0,
+     -50.0,
+     0.0
+    ],
+    [
+     70.0,
+     -50.0,
+     0.0
+    ],
+    [
+     0.0,
+     -60.0,
+     0.0
+    ],
+    [
+     10.0,
+     -60.0,
+     0.0
+    ],
+    [
+     20.0,
+     -60.0,
+     0.0
+    ],
+    [
+     30.0,
+     -60.0,
+     0.0
+    ],
+    [
+     40.0,
+     -60.0,
+     0.0
+    ],
+    [
+     50.0,
+     -60.0,
+     0.0
+    ],
+    [
+     60.0,
+     -60.0,
+     0.0
+    ],
+    [
+     70.0,
+     -60.0,
+     0.0
+    ],
+    [
+     0.0,
+     -70.0,
+     0.0
+    ],
+    [
+     10.0,
+     -70.0,
+     0.0
+    ],
+    [
+     20.0,
+     -70.0,
+     0.0
+    ],
+    [
+     30.0,
+     -70.0,
+     0.0
+    ],
+    [
+     40.0,
+     -70.0,
+     0.0
+    ],
+    [
+     50.0,
+     -70.0,
+     0.0
+    ],
+    [
+     60.0,
+     -70.0,
+     0.0
+    ],
+    [
+     70.0,
+     -70.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 2.3,
+    "diameter": 4.0,
+    "exposed_area": 4.1547562843725006,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": 0.1,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.7,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -4.0,
+      74.0,
+      -74.0,
+      4.0
+     ],
+     "corner_radii": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    },
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    },
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    },
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    },
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    },
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    },
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    },
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    }
+   ],
+   "drawn": {
+    "contact.cover": "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.corner_radius": "not stated; the drawing shows rounded corners, drawn at 2 mm (DECISIONS.md, D7)",
+    "sheet.margin": "not stated (no dimension on the drawing); the edge 2 mm beyond the contact discs (DECISIONS.md, D6)"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/adtech_fg64d_sp10x.ndam",
+    "sha256": "bb8e1a3cfe08e6d4f2262960dbe7ee4576a030a49c0cd13092fc39ded22518f0",
+    "bytes": 1039704,
+    "parts": {
+     "contact": 64,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "adtech_ts02r_sp10x",
+   "name": "Ad-Tech TS02R-SP10X-000",
+   "vendor": "Ad-Tech Medical",
+   "kind": "strip",
+   "models": [
+    "TS02R-SP10X-000",
+    "TS02R-SS10X-000"
+   ],
+   "keys": [
+    "ad_tech_ts02r_sp10x_000",
+    "adtech_ts02r_sp10x",
+    "ts02r_sp10x_000",
+    "ts02r_ss10x_000"
+   ],
+   "note": "Ad-Tech calls every dimension in the catalogue approximate. TS02R-SS10X-000 has stainless steel contacts; the file states the platinum model's. Stated outline: 8 mm wide, 35 mm from the tip to the tail.",
+   "num_contacts": 2,
+   "layout": {
+    "rows": 1,
+    "cols": 2,
+    "pitch": 10.0,
+    "row_pitch": null,
+    "order": "rows",
+    "next_row": null
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 2.3,
+    "diameter": 4.0,
+    "exposed_area": 4.1547562843725006,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": 0.1,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.7,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -4.0,
+      14.0,
+      -4.0,
+      4.0
+     ],
+     "corner_radii": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    }
+   ],
+   "drawn": {
+    "contact.cover": "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.corner_radius": "not stated; a strip is drawn with round ends, half circles of its width (DECISIONS.md, D7)",
+    "sheet.margin": "not stated; half the stated 8 mm width on every side (DECISIONS.md, D6); the stated 35 mm length includes the taper into the tail, not drawn"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/adtech_ts02r_sp10x.ndam",
+    "sha256": "e37e9c102f0526752a71620590d839738cf00c2925c02fc94ed9c6f8baaaf792",
+    "bytes": 36044,
+    "parts": {
+     "contact": 2,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "adtech_ts04r_ap10x_0w6",
+   "name": "Ad-Tech TS04R-AP10X-0W6",
+   "vendor": "Ad-Tech Medical",
+   "kind": "strip",
+   "models": [
+    "TS04R-AP10X-0W6"
+   ],
+   "keys": [
+    "ad_tech_ts04r_ap10x_0w6",
+    "adtech_ts04r_ap10x_0w6",
+    "ts04r_ap10x_0w6"
+   ],
+   "note": "Ad-Tech calls every dimension in the catalogue approximate. Stated outline: 6 mm wide, 50 mm from the tip to the tail.",
+   "num_contacts": 4,
+   "layout": {
+    "rows": 1,
+    "cols": 4,
+    "pitch": 10.0,
+    "row_pitch": null,
+    "order": "rows",
+    "next_row": null
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 1.8,
+    "diameter": 4.0,
+    "exposed_area": 2.5446900494077327,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": 0.1,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.7,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -3.0,
+      33.0,
+      -3.0,
+      3.0
+     ],
+     "corner_radii": [
+      3.0,
+      3.0,
+      3.0,
+      3.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    }
+   ],
+   "drawn": {
+    "contact.cover": "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.corner_radius": "not stated; a strip is drawn with round ends, half circles of its width (DECISIONS.md, D7)",
+    "sheet.margin": "not stated; half the stated 6 mm width on every side (DECISIONS.md, D6); the stated 50 mm length includes the taper into the tail, not drawn"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/adtech_ts04r_ap10x_0w6.ndam",
+    "sha256": "9e16f6385b393e39cd3995a558d3734404883751dfea0b212610904cb2911277",
+    "bytes": 68956,
+    "parts": {
+     "contact": 4,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "adtech_ts04r_sp10x",
+   "name": "Ad-Tech TS04R-SP10X-000",
+   "vendor": "Ad-Tech Medical",
+   "kind": "strip",
+   "models": [
+    "TS04R-SP10X-000",
+    "TS04R-SS10X-000"
+   ],
+   "keys": [
+    "ad_tech_ts04r_sp10x_000",
+    "adtech_ts04r_sp10x",
+    "ts04r_sp10x_000",
+    "ts04r_ss10x_000"
+   ],
+   "note": "Ad-Tech calls every dimension in the catalogue approximate. TS04R-SS10X-000 has stainless steel contacts; the file states the platinum model's. Stated outline: 8 mm wide, 50 mm from the tip to the tail.",
+   "num_contacts": 4,
+   "layout": {
+    "rows": 1,
+    "cols": 4,
+    "pitch": 10.0,
+    "row_pitch": null,
+    "order": "rows",
+    "next_row": null
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 2.3,
+    "diameter": 4.0,
+    "exposed_area": 4.1547562843725006,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": 0.1,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.7,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -4.0,
+      34.0,
+      -4.0,
+      4.0
+     ],
+     "corner_radii": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    }
+   ],
+   "drawn": {
+    "contact.cover": "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.corner_radius": "not stated; a strip is drawn with round ends, half circles of its width (DECISIONS.md, D7)",
+    "sheet.margin": "not stated; half the stated 8 mm width on every side (DECISIONS.md, D6); the stated 50 mm length includes the taper into the tail, not drawn"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/adtech_ts04r_sp10x.ndam",
+    "sha256": "a6c1e650ee64b448a732776328457cd24b5ce7b894745e9226d0237c75a954f5",
+    "bytes": 68760,
+    "parts": {
+     "contact": 4,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "adtech_ts04r_sp15x",
+   "name": "Ad-Tech TS04R-SP15X-000",
+   "vendor": "Ad-Tech Medical",
+   "kind": "strip",
+   "models": [
+    "TS04R-SP15X-000",
+    "TS04R-SS15X-000"
+   ],
+   "keys": [
+    "ad_tech_ts04r_sp15x_000",
+    "adtech_ts04r_sp15x",
+    "ts04r_sp15x_000",
+    "ts04r_ss15x_000"
+   ],
+   "note": "Ad-Tech calls every dimension in the catalogue approximate. TS04R-SS15X-000 has stainless steel contacts; the file states the platinum model's. Stated outline: 8 mm wide, 65 mm from the tip to the tail.",
+   "num_contacts": 4,
+   "layout": {
+    "rows": 1,
+    "cols": 4,
+    "pitch": 15.0,
+    "row_pitch": null,
+    "order": "rows",
+    "next_row": null
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     45.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 2.3,
+    "diameter": 4.0,
+    "exposed_area": 4.1547562843725006,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": 0.1,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.7,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -4.0,
+      49.0,
+      -4.0,
+      4.0
+     ],
+     "corner_radii": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    }
+   ],
+   "drawn": {
+    "contact.cover": "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.corner_radius": "not stated; a strip is drawn with round ends, half circles of its width (DECISIONS.md, D7)",
+    "sheet.margin": "not stated; half the stated 8 mm width on every side (DECISIONS.md, D6); the stated 65 mm length includes the taper into the tail, not drawn"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/adtech_ts04r_sp15x.ndam",
+    "sha256": "22a5fdfffd523cad4a1824628fc689ab693555d7691306b5d142f34af937cddf",
+    "bytes": 69192,
+    "parts": {
+     "contact": 4,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "adtech_ts06r_ap10x_0w6",
+   "name": "Ad-Tech TS06R-AP10X-0W6",
+   "vendor": "Ad-Tech Medical",
+   "kind": "strip",
+   "models": [
+    "TS06R-AP10X-0W6"
+   ],
+   "keys": [
+    "ad_tech_ts06r_ap10x_0w6",
+    "adtech_ts06r_ap10x_0w6",
+    "ts06r_ap10x_0w6"
+   ],
+   "note": "Ad-Tech calls every dimension in the catalogue approximate. Stated outline: 6 mm wide, 70 mm from the tip to the tail.",
+   "num_contacts": 6,
+   "layout": {
+    "rows": 1,
+    "cols": 6,
+    "pitch": 10.0,
+    "row_pitch": null,
+    "order": "rows",
+    "next_row": null
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0,
+     0.0
+    ],
+    [
+     50.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 1.8,
+    "diameter": 4.0,
+    "exposed_area": 2.5446900494077327,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": 0.1,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.7,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -3.0,
+      53.0,
+      -3.0,
+      3.0
+     ],
+     "corner_radii": [
+      3.0,
+      3.0,
+      3.0,
+      3.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    }
+   ],
+   "drawn": {
+    "contact.cover": "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.corner_radius": "not stated; a strip is drawn with round ends, half circles of its width (DECISIONS.md, D7)",
+    "sheet.margin": "not stated; half the stated 6 mm width on every side (DECISIONS.md, D6); the stated 70 mm length includes the taper into the tail, not drawn"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/adtech_ts06r_ap10x_0w6.ndam",
+    "sha256": "50adfdab575d95b0f3b3ce31668be43014823283a12b51fd4668507733807968",
+    "bytes": 101860,
+    "parts": {
+     "contact": 6,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "adtech_ts06r_sp10x",
+   "name": "Ad-Tech TS06R-SP10X-000",
+   "vendor": "Ad-Tech Medical",
+   "kind": "strip",
+   "models": [
+    "TS06R-SP10X-000",
+    "TS06R-SS10X-000"
+   ],
+   "keys": [
+    "ad_tech_ts06r_sp10x_000",
+    "adtech_ts06r_sp10x",
+    "ts06r_sp10x_000",
+    "ts06r_ss10x_000"
+   ],
+   "note": "Ad-Tech calls every dimension in the catalogue approximate. TS06R-SS10X-000 has stainless steel contacts; the file states the platinum model's. Stated outline: 8 mm wide, 70 mm from the tip to the tail.",
+   "num_contacts": 6,
+   "layout": {
+    "rows": 1,
+    "cols": 6,
+    "pitch": 10.0,
+    "row_pitch": null,
+    "order": "rows",
+    "next_row": null
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0,
+     0.0
+    ],
+    [
+     50.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 2.3,
+    "diameter": 4.0,
+    "exposed_area": 4.1547562843725006,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": 0.1,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.7,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -4.0,
+      54.0,
+      -4.0,
+      4.0
+     ],
+     "corner_radii": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    }
+   ],
+   "drawn": {
+    "contact.cover": "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.corner_radius": "not stated; a strip is drawn with round ends, half circles of its width (DECISIONS.md, D7)",
+    "sheet.margin": "not stated; half the stated 8 mm width on every side (DECISIONS.md, D6); the stated 70 mm length includes the taper into the tail, not drawn"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/adtech_ts06r_sp10x.ndam",
+    "sha256": "1fd6ce95b8f7d728ab238dab0aefdbbad853d8ab94c7eec6fac8682f68e25312",
+    "bytes": 101472,
+    "parts": {
+     "contact": 6,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "adtech_ts08r_ap10x_0w6",
+   "name": "Ad-Tech TS08R-AP10X-0W6",
+   "vendor": "Ad-Tech Medical",
+   "kind": "strip",
+   "models": [
+    "TS08R-AP10X-0W6"
+   ],
+   "keys": [
+    "ad_tech_ts08r_ap10x_0w6",
+    "adtech_ts08r_ap10x_0w6",
+    "ts08r_ap10x_0w6"
+   ],
+   "note": "Ad-Tech calls every dimension in the catalogue approximate. Stated outline: 6 mm wide, 90 mm from the tip to the tail.",
+   "num_contacts": 8,
+   "layout": {
+    "rows": 1,
+    "cols": 8,
+    "pitch": 10.0,
+    "row_pitch": null,
+    "order": "rows",
+    "next_row": null
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0,
+     0.0
+    ],
+    [
+     50.0,
+     0.0,
+     0.0
+    ],
+    [
+     60.0,
+     0.0,
+     0.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 1.8,
+    "diameter": 4.0,
+    "exposed_area": 2.5446900494077327,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": 0.1,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.7,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -3.0,
+      73.0,
+      -3.0,
+      3.0
+     ],
+     "corner_radii": [
+      3.0,
+      3.0,
+      3.0,
+      3.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    }
+   ],
+   "drawn": {
+    "contact.cover": "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.corner_radius": "not stated; a strip is drawn with round ends, half circles of its width (DECISIONS.md, D7)",
+    "sheet.margin": "not stated; half the stated 6 mm width on every side (DECISIONS.md, D6); the stated 90 mm length includes the taper into the tail, not drawn"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/adtech_ts08r_ap10x_0w6.ndam",
+    "sha256": "b5b739bc2b310381e275d4e26f903be9f761004b03438d20428305002664a003",
+    "bytes": 134764,
+    "parts": {
+     "contact": 8,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "adtech_ts08r_sp10x",
+   "name": "Ad-Tech TS08R-SP10X-000",
+   "vendor": "Ad-Tech Medical",
+   "kind": "strip",
+   "models": [
+    "TS08R-SP10X-000",
+    "TS08R-SS10X-000"
+   ],
+   "keys": [
+    "ad_tech_ts08r_sp10x_000",
+    "adtech_ts08r_sp10x",
+    "ts08r_sp10x_000",
+    "ts08r_ss10x_000"
+   ],
+   "note": "Ad-Tech calls every dimension in the catalogue approximate. TS08R-SS10X-000 has stainless steel contacts; the file states the platinum model's. Stated outline: 8 mm wide, 90 mm from the tip to the tail.",
+   "num_contacts": 8,
+   "layout": {
+    "rows": 1,
+    "cols": 8,
+    "pitch": 10.0,
+    "row_pitch": null,
+    "order": "rows",
+    "next_row": null
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0,
+     0.0
+    ],
+    [
+     50.0,
+     0.0,
+     0.0
+    ],
+    [
+     60.0,
+     0.0,
+     0.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 2.3,
+    "diameter": 4.0,
+    "exposed_area": 4.1547562843725006,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": 0.1,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.7,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -4.0,
+      74.0,
+      -4.0,
+      4.0
+     ],
+     "corner_radii": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    }
+   ],
+   "drawn": {
+    "contact.cover": "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.corner_radius": "not stated; a strip is drawn with round ends, half circles of its width (DECISIONS.md, D7)",
+    "sheet.margin": "not stated; half the stated 8 mm width on every side (DECISIONS.md, D6); the stated 90 mm length includes the taper into the tail, not drawn"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/adtech_ts08r_sp10x.ndam",
+    "sha256": "d83582d8cb7b9c5534234163bf6d2bacb22cf807c4457f31b1341d63c581224c",
+    "bytes": 134184,
+    "parts": {
+     "contact": 8,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "adtech_ts10r_sp10x",
+   "name": "Ad-Tech TS10R-SP10X-000",
+   "vendor": "Ad-Tech Medical",
+   "kind": "strip",
+   "models": [
+    "TS10R-SP10X-000"
+   ],
+   "keys": [
+    "ad_tech_ts10r_sp10x_000",
+    "adtech_ts10r_sp10x",
+    "ts10r_sp10x_000"
+   ],
+   "note": "Ad-Tech calls every dimension in the catalogue approximate. Stated outline: 8 mm wide, 110 mm from the tip to the tail.",
+   "num_contacts": 10,
+   "layout": {
+    "rows": 1,
+    "cols": 10,
+    "pitch": 10.0,
+    "row_pitch": null,
+    "order": "rows",
+    "next_row": null
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0,
+     0.0
+    ],
+    [
+     50.0,
+     0.0,
+     0.0
+    ],
+    [
+     60.0,
+     0.0,
+     0.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ],
+    [
+     80.0,
+     0.0,
+     0.0
+    ],
+    [
+     90.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 2.3,
+    "diameter": 4.0,
+    "exposed_area": 4.1547562843725006,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": 0.1,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.7,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -4.0,
+      94.0,
+      -4.0,
+      4.0
+     ],
+     "corner_radii": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    }
+   ],
+   "drawn": {
+    "contact.cover": "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.corner_radius": "not stated; a strip is drawn with round ends, half circles of its width (DECISIONS.md, D7)",
+    "sheet.margin": "not stated; half the stated 8 mm width on every side (DECISIONS.md, D6); the stated 110 mm length includes the taper into the tail, not drawn"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/adtech_ts10r_sp10x.ndam",
+    "sha256": "915a94a2ca82020d0decab308912fd8e6daddabe998f73a28b2e39e08afd7124",
+    "bytes": 166896,
+    "parts": {
+     "contact": 10,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "adtech_ts12r_sp10x",
+   "name": "Ad-Tech TS12R-SP10X-000",
+   "vendor": "Ad-Tech Medical",
+   "kind": "strip",
+   "models": [
+    "TS12R-SP10X-000"
+   ],
+   "keys": [
+    "ad_tech_ts12r_sp10x_000",
+    "adtech_ts12r_sp10x",
+    "ts12r_sp10x_000"
+   ],
+   "note": "Ad-Tech calls every dimension in the catalogue approximate. Stated outline: 8 mm wide, 130 mm from the tip to the tail.",
+   "num_contacts": 12,
+   "layout": {
+    "rows": 1,
+    "cols": 12,
+    "pitch": 10.0,
+    "row_pitch": null,
+    "order": "rows",
+    "next_row": null
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0,
+     0.0
+    ],
+    [
+     50.0,
+     0.0,
+     0.0
+    ],
+    [
+     60.0,
+     0.0,
+     0.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ],
+    [
+     80.0,
+     0.0,
+     0.0
+    ],
+    [
+     90.0,
+     0.0,
+     0.0
+    ],
+    [
+     100.0,
+     0.0,
+     0.0
+    ],
+    [
+     110.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 2.3,
+    "diameter": 4.0,
+    "exposed_area": 4.1547562843725006,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": 0.1,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.7,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -4.0,
+      114.0,
+      -4.0,
+      4.0
+     ],
+     "corner_radii": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": null,
+     "diameter": 1.5,
+     "length": 375.0
+    }
+   ],
+   "drawn": {
+    "contact.cover": "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.corner_radius": "not stated; a strip is drawn with round ends, half circles of its width (DECISIONS.md, D7)",
+    "sheet.margin": "not stated; half the stated 8 mm width on every side (DECISIONS.md, D6); the stated 130 mm length includes the taper into the tail, not drawn"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/adtech_ts12r_sp10x.ndam",
+    "sha256": "9407371649b7d559749a055e918d4a09606a7e2fa8d8f59d6913b7e50ff2c78d",
+    "bytes": 199612,
+    "parts": {
+     "contact": 12,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "dixi_302652_000",
+   "name": "DIXI 302652-000",
+   "vendor": "DIXI Medical",
+   "kind": "strip",
+   "models": [
+    "302652-000"
+   ],
+   "keys": [
+    "dixi_302652_000",
+    "302652_000"
+   ],
+   "note": "Intraoperative use only (up to 24 h). The contacts are dome-shaped; the file draws them flat. Sold by Cadwell under the same number.",
+   "num_contacts": 4,
+   "layout": {
+    "rows": 1,
+    "cols": 4,
+    "pitch": 10.0,
+    "row_pitch": null,
+    "order": "rows",
+    "next_row": null
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 4.0,
+    "diameter": 6.0,
+    "exposed_area": 12.6,
+    "exposed_area_stated": true,
+    "thickness": 0.1,
+    "cover": 0.1,
+    "material": "stainless steel"
+   },
+   "sheet": {
+    "thickness": 0.8,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -5.0,
+      35.0,
+      -5.0,
+      5.0
+     ],
+     "corner_radii": [
+      5.0,
+      5.0,
+      5.0,
+      5.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "diameter": null,
+     "length": 2000.0
+    }
+   ],
+   "drawn": {
+    "contact.cover": "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.corner_radius": "not stated; a strip is drawn with round ends, half circles of its width (DECISIONS.md, D7)",
+    "sheet.margin": "not stated; half the stated 10 mm width on every side (DECISIONS.md, D6)",
+    "sheet.thickness": "stated as < 0.8 mm; drawn at the bound (DECISIONS.md, D12)"
+   },
+   "bounds": {
+    "sheet.thickness": [
+     null,
+     0.8
+    ]
+   },
+   "mesh": {
+    "file": "meshes/dixi_302652_000.ndam",
+    "sha256": "52be127446294531a23c966f5f76c5a43ef686295685f8257a4266b92172400c",
+    "bytes": 68516,
+    "parts": {
+     "contact": 4,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "dixi_302653_000",
+   "name": "DIXI 302653-000",
+   "vendor": "DIXI Medical",
+   "kind": "strip",
+   "models": [
+    "302653-000"
+   ],
+   "keys": [
+    "dixi_302653_000",
+    "302653_000"
+   ],
+   "note": "Intraoperative use only (up to 24 h). The contacts are dome-shaped; the file draws them flat. Sold by Cadwell under the same number.",
+   "num_contacts": 6,
+   "layout": {
+    "rows": 1,
+    "cols": 6,
+    "pitch": 10.0,
+    "row_pitch": null,
+    "order": "rows",
+    "next_row": null
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0,
+     0.0
+    ],
+    [
+     50.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 4.0,
+    "diameter": 6.0,
+    "exposed_area": 12.6,
+    "exposed_area_stated": true,
+    "thickness": 0.1,
+    "cover": 0.1,
+    "material": "stainless steel"
+   },
+   "sheet": {
+    "thickness": 0.8,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -5.0,
+      55.0,
+      -5.0,
+      5.0
+     ],
+     "corner_radii": [
+      5.0,
+      5.0,
+      5.0,
+      5.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "diameter": null,
+     "length": 2000.0
+    }
+   ],
+   "drawn": {
+    "contact.cover": "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.corner_radius": "not stated; a strip is drawn with round ends, half circles of its width (DECISIONS.md, D7)",
+    "sheet.margin": "not stated; half the stated 10 mm width on every side (DECISIONS.md, D6)",
+    "sheet.thickness": "stated as < 0.8 mm; drawn at the bound (DECISIONS.md, D12)"
+   },
+   "bounds": {
+    "sheet.thickness": [
+     null,
+     0.8
+    ]
+   },
+   "mesh": {
+    "file": "meshes/dixi_302653_000.ndam",
+    "sha256": "a496c90bd1d93b2e57b47932a68f8e91dfadcd9ae1ed7123e0cca1d3f1f5afd8",
+    "bytes": 101132,
+    "parts": {
+     "contact": 6,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "dixi_302654_000",
+   "name": "DIXI 302654-000",
+   "vendor": "DIXI Medical",
+   "kind": "strip",
+   "models": [
+    "302654-000"
+   ],
+   "keys": [
+    "dixi_302654_000",
+    "302654_000"
+   ],
+   "note": "Intraoperative use only (up to 24 h). The contacts are dome-shaped; the file draws them flat. Sold by Cadwell under the same number.",
+   "num_contacts": 8,
+   "layout": {
+    "rows": 1,
+    "cols": 8,
+    "pitch": 10.0,
+    "row_pitch": null,
+    "order": "rows",
+    "next_row": null
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0,
+     0.0
+    ],
+    [
+     50.0,
+     0.0,
+     0.0
+    ],
+    [
+     60.0,
+     0.0,
+     0.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 4.0,
+    "diameter": 6.0,
+    "exposed_area": 12.6,
+    "exposed_area_stated": true,
+    "thickness": 0.1,
+    "cover": 0.1,
+    "material": "stainless steel"
+   },
+   "sheet": {
+    "thickness": 0.8,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -5.0,
+      75.0,
+      -5.0,
+      5.0
+     ],
+     "corner_radii": [
+      5.0,
+      5.0,
+      5.0,
+      5.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "diameter": null,
+     "length": 2000.0
+    }
+   ],
+   "drawn": {
+    "contact.cover": "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.corner_radius": "not stated; a strip is drawn with round ends, half circles of its width (DECISIONS.md, D7)",
+    "sheet.margin": "not stated; half the stated 10 mm width on every side (DECISIONS.md, D6)",
+    "sheet.thickness": "stated as < 0.8 mm; drawn at the bound (DECISIONS.md, D12)"
+   },
+   "bounds": {
+    "sheet.thickness": [
+     null,
+     0.8
+    ]
+   },
+   "mesh": {
+    "file": "meshes/dixi_302654_000.ndam",
+    "sha256": "323a81d9bc31c867d6718516743bb45eab574cf390bfdb2e3ab0c2038cc05f44",
+    "bytes": 133748,
+    "parts": {
+     "contact": 8,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "neuropace_cortical_strip_lead",
+   "name": "NeuroPace Cortical Strip Lead",
+   "vendor": "NeuroPace",
+   "kind": "strip",
+   "models": [
+    "CL-315-10",
+    "CL-325-10",
+    "CL-335-10"
+   ],
+   "keys": [
+    "neuropace_cortical_strip_lead",
+    "cl_315_10",
+    "cl_325_10",
+    "cl_335_10"
+   ],
+   "note": "The three models differ only in lead length (15, 25, 35 cm). NeuroPace states no paddle outline, thickness or contact diameter: the sheet and the contact diameter are drawn.",
+   "num_contacts": 4,
+   "layout": {
+    "rows": 1,
+    "cols": 4,
+    "pitch": 10.0,
+    "row_pitch": null,
+    "order": "rows",
+    "next_row": null
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 3.17,
+    "diameter": 3.17,
+    "exposed_area": 7.9,
+    "exposed_area_stated": true,
+    "thickness": 0.1,
+    "cover": null,
+    "material": "platinum/iridium"
+   },
+   "sheet": {
+    "thickness": 0.7,
+    "material": null,
+    "outline": {
+     "bounds": [
+      -3.585,
+      33.585,
+      -3.585,
+      3.585
+     ],
+     "corner_radii": [
+      3.585,
+      3.585,
+      3.585,
+      3.585
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "diameter": 1.27,
+     "length": null
+    }
+   ],
+   "drawn": {
+    "contact.exposed_diameter": "not stated; the disc of the stated 0.079 cm2 (DECISIONS.md, D9)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.corner_radius": "not stated; a strip is drawn with round ends, half circles of its width (DECISIONS.md, D7)",
+    "sheet.margin": "not stated; the edge 2 mm beyond the contact discs (DECISIONS.md, D6)",
+    "sheet.thickness": "not stated; drawn at 0.7 mm, the thickness most strips of the collection state (DECISIONS.md, D12)"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/neuropace_cortical_strip_lead.ndam",
+    "sha256": "ed2357f6c0b04e9aa089e46c7394ba4e01d3b66e1859354179e57da1435eca98",
+    "bytes": 41312,
+    "parts": {
+     "contact": 4,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "pmt_2110_04_032",
+   "name": "PMT 2110-04-032",
+   "vendor": "PMT",
+   "kind": "strip",
+   "models": [
+    "2110-04-032",
+    "2111-04-032"
+   ],
+   "keys": [
+    "pmt_2110_04_032",
+    "2110_04_032",
+    "2111_04_032"
+   ],
+   "note": "PMT calls every catalogue dimension approximate; it states no outline. 2111-04-032 has stainless steel contacts; the file states the platinum model's.",
+   "num_contacts": 4,
+   "layout": {
+    "rows": 1,
+    "cols": 4,
+    "pitch": 10.0,
+    "row_pitch": null,
+    "order": "rows",
+    "next_row": null
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 3.0,
+    "diameter": 3.0,
+    "exposed_area": 7.0685834705770345,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": null,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.76,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -3.5,
+      33.5,
+      -3.5,
+      3.5
+     ],
+     "corner_radii": [
+      3.5,
+      3.5,
+      3.5,
+      3.5
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "diameter": null,
+     "length": null
+    }
+   ],
+   "drawn": {
+    "contact.exposed_diameter": "not stated; drawn as the whole stated 3.0 mm disc (DECISIONS.md, D9)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.corner_radius": "not stated; a strip is drawn with round ends, half circles of its width (DECISIONS.md, D7)",
+    "sheet.margin": "not stated; the edge 2 mm beyond the contact discs (DECISIONS.md, D6)"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/pmt_2110_04_032.ndam",
+    "sha256": "8aab5e786dba4d02b0861937ef0d086e469aaee82381bc649f40719078a125fe",
+    "bytes": 41296,
+    "parts": {
+     "contact": 4,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "pmt_2110_06_032",
+   "name": "PMT 2110-06-032",
+   "vendor": "PMT",
+   "kind": "strip",
+   "models": [
+    "2110-06-032",
+    "2111-06-032"
+   ],
+   "keys": [
+    "pmt_2110_06_032",
+    "2110_06_032",
+    "2111_06_032"
+   ],
+   "note": "PMT calls every catalogue dimension approximate; it states no outline. 2111-06-032 has stainless steel contacts; the file states the platinum model's.",
+   "num_contacts": 6,
+   "layout": {
+    "rows": 1,
+    "cols": 6,
+    "pitch": 10.0,
+    "row_pitch": null,
+    "order": "rows",
+    "next_row": null
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0,
+     0.0
+    ],
+    [
+     50.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 3.0,
+    "diameter": 3.0,
+    "exposed_area": 7.0685834705770345,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": null,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.76,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -3.5,
+      53.5,
+      -3.5,
+      3.5
+     ],
+     "corner_radii": [
+      3.5,
+      3.5,
+      3.5,
+      3.5
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "diameter": null,
+     "length": null
+    }
+   ],
+   "drawn": {
+    "contact.exposed_diameter": "not stated; drawn as the whole stated 3.0 mm disc (DECISIONS.md, D9)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.corner_radius": "not stated; a strip is drawn with round ends, half circles of its width (DECISIONS.md, D7)",
+    "sheet.margin": "not stated; the edge 2 mm beyond the contact discs (DECISIONS.md, D6)"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/pmt_2110_06_032.ndam",
+    "sha256": "7eddf6b37c2bc37cffc85e3ffd0d03b38fe34d4e796f39e0a14776246b0a681e",
+    "bytes": 60376,
+    "parts": {
+     "contact": 6,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "pmt_2110_08_032",
+   "name": "PMT 2110-08-032",
+   "vendor": "PMT",
+   "kind": "strip",
+   "models": [
+    "2110-08-032",
+    "2111-08-032"
+   ],
+   "keys": [
+    "pmt_2110_08_032",
+    "2110_08_032",
+    "2111_08_032"
+   ],
+   "note": "PMT calls every catalogue dimension approximate; it states no outline. 2111-08-032 has stainless steel contacts; the file states the platinum model's.",
+   "num_contacts": 8,
+   "layout": {
+    "rows": 1,
+    "cols": 8,
+    "pitch": 10.0,
+    "row_pitch": null,
+    "order": "rows",
+    "next_row": null
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0,
+     0.0
+    ],
+    [
+     50.0,
+     0.0,
+     0.0
+    ],
+    [
+     60.0,
+     0.0,
+     0.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 3.0,
+    "diameter": 3.0,
+    "exposed_area": 7.0685834705770345,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": null,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.76,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -3.5,
+      73.5,
+      -3.5,
+      3.5
+     ],
+     "corner_radii": [
+      3.5,
+      3.5,
+      3.5,
+      3.5
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "diameter": null,
+     "length": null
+    }
+   ],
+   "drawn": {
+    "contact.exposed_diameter": "not stated; drawn as the whole stated 3.0 mm disc (DECISIONS.md, D9)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "sheet.corner_radius": "not stated; a strip is drawn with round ends, half circles of its width (DECISIONS.md, D7)",
+    "sheet.margin": "not stated; the edge 2 mm beyond the contact discs (DECISIONS.md, D6)"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/pmt_2110_08_032.ndam",
+    "sha256": "d7c91537334f068939e5e8dbcd489ab1f84ce432ecd70604fe162ad1525e817a",
+    "bytes": 79456,
+    "parts": {
+     "contact": 8,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "pmt_2110_12_003",
+   "name": "PMT 2110-12-003",
+   "vendor": "PMT",
+   "kind": "strip",
+   "models": [
+    "2110-12-003",
+    "2111-12-003"
+   ],
+   "keys": [
+    "pmt_2110_12_003",
+    "2110_12_003",
+    "2111_12_003"
+   ],
+   "note": "PMT calls every catalogue dimension approximate; it states no outline. 2111-12-003 has stainless steel contacts; the file states the platinum model's. Sheet thickness: AccessGUDID 1.01 mm, the catalogue page 1 mm.",
+   "num_contacts": 12,
+   "layout": {
+    "rows": 1,
+    "cols": 6,
+    "pitch": 10.0,
+    "row_pitch": null,
+    "order": null,
+    "next_row": null
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0,
+     0.0
+    ],
+    [
+     50.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.01
+    ],
+    [
+     10.0,
+     0.0,
+     1.01
+    ],
+    [
+     20.0,
+     0.0,
+     1.01
+    ],
+    [
+     30.0,
+     0.0,
+     1.01
+    ],
+    [
+     40.0,
+     0.0,
+     1.01
+    ],
+    [
+     50.0,
+     0.0,
+     1.01
+    ]
+   ],
+   "back": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "contact": {
+    "exposed_diameter": 3.0,
+    "diameter": 3.0,
+    "exposed_area": 7.0685834705770345,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": null,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 1.01,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -3.5,
+      53.5,
+      -3.5,
+      3.5
+     ],
+     "corner_radii": [
+      3.5,
+      3.5,
+      3.5,
+      3.5
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "diameter": null,
+     "length": null
+    },
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "diameter": null,
+     "length": null
+    }
+   ],
+   "drawn": {
+    "contact.exposed_diameter": "not stated; drawn as the whole stated 3.0 mm disc (DECISIONS.md, D9)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "layout.positions": "each back contact (7 to 12, 7 distal) drawn behind the front contact of its place (1 to 6, 1 distal); the catalogue draws both faces alike but states no alignment (DECISIONS.md, D11)",
+    "sheet.corner_radius": "not stated; a strip is drawn with round ends, half circles of its width (DECISIONS.md, D7)",
+    "sheet.margin": "not stated; the edge 2 mm beyond the contact discs (DECISIONS.md, D6)"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/pmt_2110_12_003.ndam",
+    "sha256": "1b6141d8db09eab86e7a1e9390205d3129fce15b7b0f351e32a04cb185fb439f",
+    "bytes": 92564,
+    "parts": {
+     "contact": 12,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "pmt_2110tx_16_076",
+   "name": "PMT 2110TX-16-076",
+   "vendor": "PMT",
+   "kind": "grid",
+   "models": [
+    "2110TX-16-076",
+    "2111TX-16-076"
+   ],
+   "keys": [
+    "pmt_2110tx_16_076",
+    "2110tx_16_076",
+    "2111tx_16_076"
+   ],
+   "note": "PMT calls every catalogue dimension approximate; it states no outline. 2111TX-16-076 has stainless steel contacts; the file states the platinum model's.",
+   "num_contacts": 16,
+   "layout": {
+    "rows": 2,
+    "cols": 8,
+    "pitch": 10.0,
+    "row_pitch": 10.0,
+    "order": "rows",
+    "next_row": "-y"
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0,
+     0.0
+    ],
+    [
+     50.0,
+     0.0,
+     0.0
+    ],
+    [
+     60.0,
+     0.0,
+     0.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -10.0,
+     0.0
+    ],
+    [
+     10.0,
+     -10.0,
+     0.0
+    ],
+    [
+     20.0,
+     -10.0,
+     0.0
+    ],
+    [
+     30.0,
+     -10.0,
+     0.0
+    ],
+    [
+     40.0,
+     -10.0,
+     0.0
+    ],
+    [
+     50.0,
+     -10.0,
+     0.0
+    ],
+    [
+     60.0,
+     -10.0,
+     0.0
+    ],
+    [
+     70.0,
+     -10.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 3.0,
+    "diameter": 3.0,
+    "exposed_area": 7.0685834705770345,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": null,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.5,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -3.5,
+      73.5,
+      -13.5,
+      3.5
+     ],
+     "corner_radii": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "diameter": null,
+     "length": null
+    }
+   ],
+   "drawn": {
+    "contact.exposed_diameter": "not stated; drawn as the whole stated 3.0 mm disc (DECISIONS.md, D9)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "layout.next_row": "the catalogue does not say which side its drawing shows (the next row above contact 1's); drawn as seen from the contact side (DECISIONS.md, D10)",
+    "sheet.corner_radius": "not stated; the drawing shows rounded corners, drawn at 2 mm (DECISIONS.md, D7)",
+    "sheet.margin": "not stated; the edge 2 mm beyond the contact discs (DECISIONS.md, D6)"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/pmt_2110tx_16_076.ndam",
+    "sha256": "f10155f1cbb68bd59e2c88cf6829f42bb53ee91f142be2c357baee331da43d94",
+    "bytes": 154208,
+    "parts": {
+     "contact": 16,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "pmt_2110tx_20_063",
+   "name": "PMT 2110TX-20-063",
+   "vendor": "PMT",
+   "kind": "grid",
+   "models": [
+    "2110TX-20-063",
+    "2111TX-20-063"
+   ],
+   "keys": [
+    "pmt_2110tx_20_063",
+    "2110tx_20_063",
+    "2111tx_20_063"
+   ],
+   "note": "PMT calls every catalogue dimension approximate; it states no outline. 2111TX-20-063 has stainless steel contacts; the file states the platinum model's.",
+   "num_contacts": 20,
+   "layout": {
+    "rows": 4,
+    "cols": 5,
+    "pitch": 10.0,
+    "row_pitch": 10.0,
+    "order": "rows",
+    "next_row": "-y"
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -10.0,
+     0.0
+    ],
+    [
+     10.0,
+     -10.0,
+     0.0
+    ],
+    [
+     20.0,
+     -10.0,
+     0.0
+    ],
+    [
+     30.0,
+     -10.0,
+     0.0
+    ],
+    [
+     40.0,
+     -10.0,
+     0.0
+    ],
+    [
+     0.0,
+     -20.0,
+     0.0
+    ],
+    [
+     10.0,
+     -20.0,
+     0.0
+    ],
+    [
+     20.0,
+     -20.0,
+     0.0
+    ],
+    [
+     30.0,
+     -20.0,
+     0.0
+    ],
+    [
+     40.0,
+     -20.0,
+     0.0
+    ],
+    [
+     0.0,
+     -30.0,
+     0.0
+    ],
+    [
+     10.0,
+     -30.0,
+     0.0
+    ],
+    [
+     20.0,
+     -30.0,
+     0.0
+    ],
+    [
+     30.0,
+     -30.0,
+     0.0
+    ],
+    [
+     40.0,
+     -30.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 3.0,
+    "diameter": 3.0,
+    "exposed_area": 7.0685834705770345,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": null,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.5,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -3.5,
+      43.5,
+      -33.5,
+      3.5
+     ],
+     "corner_radii": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "diameter": null,
+     "length": null
+    },
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ],
+     "diameter": null,
+     "length": null
+    }
+   ],
+   "drawn": {
+    "contact.exposed_diameter": "not stated; drawn as the whole stated 3.0 mm disc (DECISIONS.md, D9)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "layout.next_row": "the catalogue does not say which side its drawing shows (the next row above contact 1's); drawn as seen from the contact side (DECISIONS.md, D10)",
+    "sheet.corner_radius": "not stated; the drawing shows rounded corners, drawn at 2 mm (DECISIONS.md, D7)",
+    "sheet.margin": "not stated; the edge 2 mm beyond the contact discs (DECISIONS.md, D6)"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/pmt_2110tx_20_063.ndam",
+    "sha256": "fce543fe181bbe7f57d376e9c7aa4674b3c6b0952e7c00b8e9e8e815b08a65c1",
+    "bytes": 190648,
+    "parts": {
+     "contact": 20,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "pmt_2110tx_32_074",
+   "name": "PMT 2110TX-32-074",
+   "vendor": "PMT",
+   "kind": "grid",
+   "models": [
+    "2110TX-32-074",
+    "2111TX-32-074"
+   ],
+   "keys": [
+    "pmt_2110tx_32_074",
+    "2110tx_32_074",
+    "2111tx_32_074"
+   ],
+   "note": "PMT calls every catalogue dimension approximate; it states no outline. 2111TX-32-074 has stainless steel contacts; the file states the platinum model's.",
+   "num_contacts": 32,
+   "layout": {
+    "rows": 4,
+    "cols": 8,
+    "pitch": 10.0,
+    "row_pitch": 10.0,
+    "order": "rows",
+    "next_row": "-y"
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0,
+     0.0
+    ],
+    [
+     50.0,
+     0.0,
+     0.0
+    ],
+    [
+     60.0,
+     0.0,
+     0.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -10.0,
+     0.0
+    ],
+    [
+     10.0,
+     -10.0,
+     0.0
+    ],
+    [
+     20.0,
+     -10.0,
+     0.0
+    ],
+    [
+     30.0,
+     -10.0,
+     0.0
+    ],
+    [
+     40.0,
+     -10.0,
+     0.0
+    ],
+    [
+     50.0,
+     -10.0,
+     0.0
+    ],
+    [
+     60.0,
+     -10.0,
+     0.0
+    ],
+    [
+     70.0,
+     -10.0,
+     0.0
+    ],
+    [
+     0.0,
+     -20.0,
+     0.0
+    ],
+    [
+     10.0,
+     -20.0,
+     0.0
+    ],
+    [
+     20.0,
+     -20.0,
+     0.0
+    ],
+    [
+     30.0,
+     -20.0,
+     0.0
+    ],
+    [
+     40.0,
+     -20.0,
+     0.0
+    ],
+    [
+     50.0,
+     -20.0,
+     0.0
+    ],
+    [
+     60.0,
+     -20.0,
+     0.0
+    ],
+    [
+     70.0,
+     -20.0,
+     0.0
+    ],
+    [
+     0.0,
+     -30.0,
+     0.0
+    ],
+    [
+     10.0,
+     -30.0,
+     0.0
+    ],
+    [
+     20.0,
+     -30.0,
+     0.0
+    ],
+    [
+     30.0,
+     -30.0,
+     0.0
+    ],
+    [
+     40.0,
+     -30.0,
+     0.0
+    ],
+    [
+     50.0,
+     -30.0,
+     0.0
+    ],
+    [
+     60.0,
+     -30.0,
+     0.0
+    ],
+    [
+     70.0,
+     -30.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 3.0,
+    "diameter": 3.0,
+    "exposed_area": 7.0685834705770345,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": null,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.5,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -3.5,
+      73.5,
+      -33.5,
+      3.5
+     ],
+     "corner_radii": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "diameter": null,
+     "length": null
+    },
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ],
+     "diameter": null,
+     "length": null
+    }
+   ],
+   "drawn": {
+    "contact.exposed_diameter": "not stated; drawn as the whole stated 3.0 mm disc (DECISIONS.md, D9)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "layout.next_row": "the catalogue does not say which side its drawing shows (the next row above contact 1's); drawn as seen from the contact side (DECISIONS.md, D10)",
+    "sheet.corner_radius": "not stated; the drawing shows rounded corners, drawn at 2 mm (DECISIONS.md, D7)",
+    "sheet.margin": "not stated; the edge 2 mm beyond the contact discs (DECISIONS.md, D6)"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/pmt_2110tx_32_074.ndam",
+    "sha256": "a402d92018b94db9f43248e8113aa8553697e298eff7ade3af9f114b22635513",
+    "bytes": 302276,
+    "parts": {
+     "contact": 32,
+     "sheet": 1
+    }
+   }
+  },
+  {
+   "id": "pmt_2110tx_64_051",
+   "name": "PMT 2110TX-64-051",
+   "vendor": "PMT",
+   "kind": "grid",
+   "models": [
+    "2110TX-64-051",
+    "2111TX-64-051"
+   ],
+   "keys": [
+    "pmt_2110tx_64_051",
+    "2110tx_64_051",
+    "2111tx_64_051"
+   ],
+   "note": "PMT calls every catalogue dimension approximate; it states no outline. 2111TX-64-051 has stainless steel contacts; the file states the platinum model's. Sheet thickness: AccessGUDID 0.76 mm, the catalogue's series header 0.5 mm.",
+   "num_contacts": 64,
+   "layout": {
+    "rows": 8,
+    "cols": 8,
+    "pitch": 10.0,
+    "row_pitch": 10.0,
+    "order": "rows",
+    "next_row": "-y"
+   },
+   "contacts": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     10.0,
+     0.0,
+     0.0
+    ],
+    [
+     20.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0,
+     0.0
+    ],
+    [
+     50.0,
+     0.0,
+     0.0
+    ],
+    [
+     60.0,
+     0.0,
+     0.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -10.0,
+     0.0
+    ],
+    [
+     10.0,
+     -10.0,
+     0.0
+    ],
+    [
+     20.0,
+     -10.0,
+     0.0
+    ],
+    [
+     30.0,
+     -10.0,
+     0.0
+    ],
+    [
+     40.0,
+     -10.0,
+     0.0
+    ],
+    [
+     50.0,
+     -10.0,
+     0.0
+    ],
+    [
+     60.0,
+     -10.0,
+     0.0
+    ],
+    [
+     70.0,
+     -10.0,
+     0.0
+    ],
+    [
+     0.0,
+     -20.0,
+     0.0
+    ],
+    [
+     10.0,
+     -20.0,
+     0.0
+    ],
+    [
+     20.0,
+     -20.0,
+     0.0
+    ],
+    [
+     30.0,
+     -20.0,
+     0.0
+    ],
+    [
+     40.0,
+     -20.0,
+     0.0
+    ],
+    [
+     50.0,
+     -20.0,
+     0.0
+    ],
+    [
+     60.0,
+     -20.0,
+     0.0
+    ],
+    [
+     70.0,
+     -20.0,
+     0.0
+    ],
+    [
+     0.0,
+     -30.0,
+     0.0
+    ],
+    [
+     10.0,
+     -30.0,
+     0.0
+    ],
+    [
+     20.0,
+     -30.0,
+     0.0
+    ],
+    [
+     30.0,
+     -30.0,
+     0.0
+    ],
+    [
+     40.0,
+     -30.0,
+     0.0
+    ],
+    [
+     50.0,
+     -30.0,
+     0.0
+    ],
+    [
+     60.0,
+     -30.0,
+     0.0
+    ],
+    [
+     70.0,
+     -30.0,
+     0.0
+    ],
+    [
+     0.0,
+     -40.0,
+     0.0
+    ],
+    [
+     10.0,
+     -40.0,
+     0.0
+    ],
+    [
+     20.0,
+     -40.0,
+     0.0
+    ],
+    [
+     30.0,
+     -40.0,
+     0.0
+    ],
+    [
+     40.0,
+     -40.0,
+     0.0
+    ],
+    [
+     50.0,
+     -40.0,
+     0.0
+    ],
+    [
+     60.0,
+     -40.0,
+     0.0
+    ],
+    [
+     70.0,
+     -40.0,
+     0.0
+    ],
+    [
+     0.0,
+     -50.0,
+     0.0
+    ],
+    [
+     10.0,
+     -50.0,
+     0.0
+    ],
+    [
+     20.0,
+     -50.0,
+     0.0
+    ],
+    [
+     30.0,
+     -50.0,
+     0.0
+    ],
+    [
+     40.0,
+     -50.0,
+     0.0
+    ],
+    [
+     50.0,
+     -50.0,
+     0.0
+    ],
+    [
+     60.0,
+     -50.0,
+     0.0
+    ],
+    [
+     70.0,
+     -50.0,
+     0.0
+    ],
+    [
+     0.0,
+     -60.0,
+     0.0
+    ],
+    [
+     10.0,
+     -60.0,
+     0.0
+    ],
+    [
+     20.0,
+     -60.0,
+     0.0
+    ],
+    [
+     30.0,
+     -60.0,
+     0.0
+    ],
+    [
+     40.0,
+     -60.0,
+     0.0
+    ],
+    [
+     50.0,
+     -60.0,
+     0.0
+    ],
+    [
+     60.0,
+     -60.0,
+     0.0
+    ],
+    [
+     70.0,
+     -60.0,
+     0.0
+    ],
+    [
+     0.0,
+     -70.0,
+     0.0
+    ],
+    [
+     10.0,
+     -70.0,
+     0.0
+    ],
+    [
+     20.0,
+     -70.0,
+     0.0
+    ],
+    [
+     30.0,
+     -70.0,
+     0.0
+    ],
+    [
+     40.0,
+     -70.0,
+     0.0
+    ],
+    [
+     50.0,
+     -70.0,
+     0.0
+    ],
+    [
+     60.0,
+     -70.0,
+     0.0
+    ],
+    [
+     70.0,
+     -70.0,
+     0.0
+    ]
+   ],
+   "back": [],
+   "contact": {
+    "exposed_diameter": 3.0,
+    "diameter": 3.0,
+    "exposed_area": 7.0685834705770345,
+    "exposed_area_stated": false,
+    "thickness": 0.1,
+    "cover": null,
+    "material": "platinum"
+   },
+   "sheet": {
+    "thickness": 0.76,
+    "material": "silicone",
+    "outline": {
+     "bounds": [
+      -3.5,
+      73.5,
+      -73.5,
+      3.5
+     ],
+     "corner_radii": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "polygon": null
+    }
+   },
+   "tails": [
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "diameter": null,
+     "length": null
+    },
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ],
+     "diameter": null,
+     "length": null
+    },
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ],
+     "diameter": null,
+     "length": null
+    },
+    {
+     "edge": "+x",
+     "at": null,
+     "contacts": [
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+     ],
+     "diameter": null,
+     "length": null
+    }
+   ],
+   "drawn": {
+    "contact.exposed_diameter": "not stated; drawn as the whole stated 3.0 mm disc (DECISIONS.md, D9)",
+    "contact.thickness": "not stated; a 0.1 mm disc (DECISIONS.md, D8)",
+    "layout.next_row": "the catalogue does not say which side its drawing shows (the next row above contact 1's); drawn as seen from the contact side (DECISIONS.md, D10)",
+    "sheet.corner_radius": "not stated; the drawing shows rounded corners, drawn at 2 mm (DECISIONS.md, D7)",
+    "sheet.margin": "not stated; the edge 2 mm beyond the contact discs (DECISIONS.md, D6)"
+   },
+   "bounds": {},
+   "mesh": {
+    "file": "meshes/pmt_2110tx_64_051.ndam",
+    "sha256": "9fdcd0d8da3262c548ed76cea9da76f88d6c2754b97185fec0068a47a1992977",
+    "bytes": 598436,
+    "parts": {
+     "contact": 64,
+     "sheet": 1
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+# neurodevices 0.1.1 coil magventure_mri_b91: materials by part kind
+
+newmtl casing
+Kd 0.1200 0.1300 0.1500
+Ka 0.0000 0.0000 0.0000
+d 1
+illum 2
+Pm 0.0000
+Pr 0.5000

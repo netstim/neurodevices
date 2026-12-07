@@ -1,0 +1,50 @@
+{
+  "name": "@netstim/neurodevices",
+  "version": "0.1.1",
+  "description": "DBS and sEEG leads, cortical strips and grids (ECoG) and TMS coils as JSON indexes and meshes, from neurodevices. Research and education only, not for clinical use.",
+  "keywords": [
+    "deep brain stimulation",
+    "DBS",
+    "sEEG",
+    "ECoG",
+    "TMS",
+    "electrode",
+    "mesh"
+  ],
+  "homepage": "https://github.com/netstim/neurodevices",
+  "bugs": "https://github.com/netstim/neurodevices/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/netstim/neurodevices.git"
+  },
+  "license": "BSD-3-Clause AND CC-BY-4.0",
+  "author": "Jan Philipp Payonk",
+  "type": "module",
+  "sideEffects": false,
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts"
+    },
+    "./package.json": "./package.json",
+    "./manifest.json": "./manifest.json",
+    "./leads/leads.json": "./leads/leads.json",
+    "./leads/meshes/*": "./leads/meshes/*",
+    "./grids/arrays.json": "./grids/arrays.json",
+    "./grids/meshes/*": "./grids/meshes/*",
+    "./coils/coils.json": "./coils/coils.json",
+    "./coils/export/obj/*": "./coils/export/obj/*",
+    "./fixtures/*": "./fixtures/*"
+  },
+  "files": [
+    "README.md",
+    "LICENSE",
+    "LICENSE-DATA",
+    "index.d.ts",
+    "manifest.json",
+    "leads/",
+    "grids/",
+    "coils/",
+    "fixtures/"
+  ]
+}
