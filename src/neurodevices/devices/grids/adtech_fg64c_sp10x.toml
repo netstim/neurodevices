@@ -1,0 +1,58 @@
+# Ad-Tech FG64C-SP10X-000: catalogue MKTG-3006 Rev. M (2008), p. 5, read on the PDF itself.
+schema_version = 1
+family = "grid"
+name = "Ad-Tech FG64C-SP10X-000"
+vendor = "Ad-Tech Medical"
+kind = "grid"
+models = ["FG64C-SP10X-000", "FG64C-SS10X-000"]
+note = "Ad-Tech calls every dimension in the catalogue approximate. FG64C-SS10X-000 has stainless steel contacts; the file states the platinum model's. The sheet thickness is the 0.7 mm end view of the grid series on p. 4."
+
+[layout]
+rows = 8
+cols = 8
+pitch = 10.0
+row_pitch = 10.0
+order = "rows"
+next_row = "-y"
+
+[contact]
+exposed_diameter = 2.3
+diameter = 4.0
+material = "platinum"
+thickness = { drawn = 0.1, convention = "not stated; a 0.1 mm disc (DECISIONS.md, D8)" }
+cover = { drawn = 0.1, convention = "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)" }
+
+[sheet]
+thickness = 0.7
+material = "silicone"
+size = [80.0, 80.0]
+centre = { drawn = [35.0, -35.0], convention = "not stated; the stated outline centred on the contacts (DECISIONS.md, D6)" }
+corner_radius = { drawn = 2.0, convention = "not stated; the drawing shows rounded corners, drawn at 2 mm (DECISIONS.md, D7)" }
+
+[[tails]]
+edge = "+x"
+diameter = 1.5
+length = 375.0
+
+[[tails]]
+edge = "+x"
+diameter = 1.5
+length = 375.0
+
+[[tails]]
+edge = "+x"
+diameter = 1.5
+length = 375.0
+
+[[tails]]
+edge = "+x"
+diameter = 1.5
+length = 375.0
+
+[sources]
+layout = ["Ad-Tech catalogue MKTG-3006 Rev. M (2008), p. 5 (table: contacts, spacing)", "Ad-Tech catalogue MKTG-3006 Rev. M (2008), p. 5 (drawing seen from the back, contacts facing down; numbering)", "Ad-Tech catalogue MKTG-3006 Rev. M (2008), p. 4 (10 mm between rows, drawn on FG16B)", "https://web.archive.org/web/20081009002818/http://www.adtechmedical.com:80/MKTG-3006_Rev_M.pdf"]
+contact = ["Ad-Tech catalogue MKTG-3006 Rev. M (2008), p. 5"]
+"sheet.thickness" = ["Ad-Tech catalogue MKTG-3006 Rev. M (2008), p. 4 (end view)"]
+"sheet.material" = ["FDA 510(k) summary K191186 (Ad-Tech Subdural Electrode, 2020), PDF p. 7", "510k:K191186"]
+"sheet.size" = ["Ad-Tech catalogue MKTG-3006 Rev. M (2008), p. 5"]
+tails = ["Ad-Tech catalogue MKTG-3006 Rev. M (2008), p. 5"]

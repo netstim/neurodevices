@@ -1,0 +1,143 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "neurodevices lead file, schema version 1",
+ "description": "One lead model, devices/leads/<id>.toml, as parsed from TOML. SCHEMA.md next to the lead files is the field reference; this schema checks the form of each field. The loader (neurodevices.leads.lead_from_toml) checks more: that levels hold each contact once, that segments do not overlap, that marker pieces do not overlap contacts, that names are unique. All lengths are millimetres, angles degrees. A marker piece's z1 may be TOML's inf, which JSON cannot write: validate the parsed TOML, not a JSON copy.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schema_version",
+  "family",
+  "name",
+  "vendor",
+  "group",
+  "num_contacts",
+  "contact_spacing",
+  "contact_length",
+  "lead_diameter",
+  "tip_length",
+  "directional",
+  "tip_is_contact",
+  "coords_mm",
+  "head_position",
+  "tail_position",
+  "x_position",
+  "y_position"
+ ],
+ "properties": {
+  "schema_version": {"const": 1, "description": "The lead file schema's version."},
+  "family": {"const": "lead"},
+  "name": {"$ref": "#/$defs/text", "description": "Display name, unique across leads after normalizing."},
+  "vendor": {"$ref": "#/$defs/text", "description": "Manufacturer."},
+  "group": {"$ref": "#/$defs/text", "description": "Finer group within the vendor."},
+  "source": {
+   "type": "array",
+   "minItems": 1,
+   "items": {"$ref": "#/$defs/source"},
+   "description": "Where the geometry comes from (SCHEMA.md, Sources)."
+  },
+  "note": {"$ref": "#/$defs/text", "description": "One short sentence for users."},
+  "num_contacts": {"type": "integer", "minimum": 1},
+  "contact_spacing": {
+   "description": "Edge-to-edge gap between adjacent contacts; a list has one per adjacent pair (num_contacts - 1 entries, checked by the loader).",
+   "oneOf": [
+    {"$ref": "#/$defs/non_negative"},
+    {"type": "array", "items": {"$ref": "#/$defs/non_negative"}}
+   ]
+  },
+  "contact_length": {"type": "number", "description": "Axial length of one contact."},
+  "lead_diameter": {"type": "number", "exclusiveMinimum": 0},
+  "tip_length": {"$ref": "#/$defs/non_negative", "description": "Contact 1 when tip_is_contact, else the inactive tip."},
+  "contact_diameter": {"type": "number", "description": "Omitted when equal to lead_diameter."},
+  "tip_diameter": {"type": "number", "description": "Omitted when equal to lead_diameter."},
+  "gap_diameter": {"type": "number", "description": "Omitted when equal to lead_diameter."},
+  "directional": {"type": "boolean"},
+  "tip_is_contact": {"type": "boolean"},
+  "marker_position": {"type": "number", "description": "Tip to orientation marker; directional leads only."},
+  "levels": {
+   "type": "array",
+   "minItems": 1,
+   "items": {"type": "array", "minItems": 1, "items": {"type": "integer", "minimum": 1}},
+   "description": "Contacts grouped into levels, distal first."
+  },
+  "coords_mm": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/vec3"}, "description": "Contact centres, contact 1 first."},
+  "head_position": {"$ref": "#/$defs/vec3"},
+  "tail_position": {"$ref": "#/$defs/vec3"},
+  "x_position": {"$ref": "#/$defs/vec3"},
+  "y_position": {"$ref": "#/$defs/vec3"},
+  "segment_arc": {"type": "number", "exclusiveMinimum": 0, "exclusiveMaximum": 360, "description": "Angular width of each segment; directional leads only."},
+  "marker": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/marker_piece"}, "description": "The orientation marker's pieces, distal first."},
+  "marker_source": {"$ref": "#/$defs/text", "description": "Where the marker's shape comes from; set exactly when marker is."}
+ },
+ "allOf": [
+  {
+   "if": {"properties": {"directional": {"const": true}}, "required": ["directional"]},
+   "then": {"required": ["marker_position", "segment_arc", "marker", "marker_source"]},
+   "else": {
+    "not": {
+     "anyOf": [
+      {"required": ["marker_position"]},
+      {"required": ["segment_arc"]},
+      {"required": ["marker"]},
+      {"required": ["marker_source"]}
+     ]
+    }
+   }
+  }
+ ],
+ "$defs": {
+  "text": {"type": "string", "pattern": "\\S"},
+  "non_negative": {"type": "number", "minimum": 0},
+  "vec3": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"type": "number"}},
+  "source": {
+   "type": "string",
+   "description": "gudid:/510k:/pma:/doi:/hal: identifier, a Wayback Machine capture, or a plain citation (no other URL, no other prefix).",
+   "anyOf": [
+    {"pattern": "^gudid:\\d{14}$"},
+    {"pattern": "^510k:K\\d{6}$"},
+    {"pattern": "^pma:P\\d{6}$"},
+    {"pattern": "^doi:10\\.\\d{4,9}/\\S+$"},
+    {"pattern": "^hal:[a-z]+-\\d{8}$"},
+    {"pattern": "^https://web\\.archive\\.org/web/\\d{14}/https?://\\S+$"},
+    {"allOf": [{"pattern": "\\S"}, {"not": {"pattern": "://"}}, {"not": {"pattern": "^[a-z0-9]+:(?!//)"}}]}
+   ]
+  },
+  "width": {"type": "number", "minimum": 0, "exclusiveMaximum": 360},
+  "marker_piece": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": ["z"],
+   "properties": {
+    "z": {
+     "type": "array",
+     "minItems": 2,
+     "maxItems": 2,
+     "items": {"type": "number", "minimum": 0},
+     "description": "[z0, z1], z0 < z1; z1 may be inf (runs up the shaft)."
+    },
+    "arc": {
+     "description": "Width in degrees (default 360, a ring), or [width at z0, width at z1] for a tapered piece.",
+     "oneOf": [
+      {"type": "number", "exclusiveMinimum": 0, "maximum": 360},
+      {"type": "array", "minItems": 2, "maxItems": 2, "items": {"$ref": "#/$defs/width"}}
+     ]
+    },
+    "facing": {"type": "integer", "minimum": 1, "description": "The segmented contact the piece is centred on."},
+    "edge": {"type": "number", "not": {"const": 0}, "description": "A tapered piece's straight edge, degrees from the facing contact's azimuth."},
+    "taper": {"enum": ["linear", "plane"]},
+    "stripe": {"type": "boolean", "description": "Printed on the insulation; does not show on CT."}
+   },
+   "allOf": [
+    {
+     "if": {"properties": {"arc": {"type": "array"}}, "required": ["arc"]},
+     "then": {"required": ["facing", "edge"]},
+     "else": {"not": {"anyOf": [{"required": ["edge"]}, {"required": ["taper"]}]}}
+    },
+    {
+     "if": {"anyOf": [{"not": {"required": ["arc"]}}, {"properties": {"arc": {"const": 360}}}]},
+     "then": {"not": {"required": ["facing"]}},
+     "else": {"required": ["facing"]}
+    }
+   ]
+  }
+ }
+}

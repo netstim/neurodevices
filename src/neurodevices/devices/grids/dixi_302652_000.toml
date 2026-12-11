@@ -1,0 +1,46 @@
+# DIXI 302652-000: AccessGUDID 03664539004037, FDA 510(k) K201931, DIXI's web page and
+# Cadwell's brochure 316008-000 Rev 01 (same catalogue number), read on the documents.
+schema_version = 1
+family = "grid"
+name = "DIXI 302652-000"
+vendor = "DIXI Medical"
+kind = "strip"
+models = ["302652-000"]
+note = "Intraoperative use only (up to 24 h). The contacts are dome-shaped; the file draws them flat. Sold by Cadwell under the same number. Stated width: 10 mm."
+
+[layout]
+rows = 1
+cols = 4
+pitch = 10.0
+order = "rows"
+
+[contact]
+exposed_diameter = 4.0
+diameter = 6.0
+exposed_area = 12.6
+material = "stainless steel"
+thickness = { drawn = 0.1, convention = "not stated; a 0.1 mm disc (DECISIONS.md, D8)" }
+cover = { drawn = 0.1, convention = "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)" }
+
+[sheet]
+thickness = { drawn = 0.8, convention = "stated as < 0.8 mm; drawn at the bound (DECISIONS.md, D12)", at_most = 0.8 }
+material = "silicone"
+margin = { drawn = 5.0, convention = "not stated; half the stated 10 mm width on every side (DECISIONS.md, D6)" }
+corner_radius = { drawn = 5.0, convention = "not stated; a strip is drawn with round ends, half circles of its width (DECISIONS.md, D7)" }
+
+[[tails]]
+edge = "+x"
+contacts = [1, 2, 3, 4]
+length = 2000.0
+
+[sources]
+layout = ["gudid:03664539004037", "FDA 510(k) summary K201931 (DIXI Intraoperative Subdural Electrodes, 2021), PDF p. 5", "https://web.archive.org/web/20260904171145/https://diximedical.com/solutions/iom-cortical-electrodes", "Cadwell brochure 'IONM Subdural Strip & Grid Electrodes' PN 316008-000 Rev 01 (2026)"]
+"contact.exposed_diameter" = ["gudid:03664539004037", "Cadwell brochure 'IONM Subdural Strip & Grid Electrodes' PN 316008-000 Rev 01 (2026)"]
+"contact.diameter" = ["FDA 510(k) summary K201931 (DIXI Intraoperative Subdural Electrodes, 2021), PDF p. 7", "Cadwell brochure 'IONM Subdural Strip & Grid Electrodes' PN 316008-000 Rev 01 (2026)"]
+"contact.exposed_area" = ["Cadwell brochure 'IONM Subdural Strip & Grid Electrodes' PN 316008-000 Rev 01 (2026)"]
+"contact.material" = ["FDA 510(k) summary K201931 (DIXI Intraoperative Subdural Electrodes, 2021), PDF p. 7", "https://web.archive.org/web/20260904171145/https://diximedical.com/solutions/iom-cortical-electrodes", "Cadwell brochure 'IONM Subdural Strip & Grid Electrodes' PN 316008-000 Rev 01 (2026)"]
+"sheet.thickness" = ["https://web.archive.org/web/20260904171145/https://diximedical.com/solutions/iom-cortical-electrodes", "Cadwell brochure 'IONM Subdural Strip & Grid Electrodes' PN 316008-000 Rev 01 (2026)"]
+"sheet.material" = ["FDA 510(k) summary K201931 (DIXI Intraoperative Subdural Electrodes, 2021), PDF p. 5", "510k:K201931"]
+"tails.edge" = ["FDA 510(k) summary K201931 (DIXI Intraoperative Subdural Electrodes, 2021), PDF p. 5"]
+"tails.contacts" = ["FDA 510(k) summary K201931 (DIXI Intraoperative Subdural Electrodes, 2021), PDF p. 5"]
+"tails.length" = ["Cadwell brochure 'IONM Subdural Strip & Grid Electrodes' PN 316008-000 Rev 01 (2026) (cable length 2 m)"]

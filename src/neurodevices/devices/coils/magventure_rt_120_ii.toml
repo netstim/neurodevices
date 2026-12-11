@@ -1,0 +1,170 @@
+# MagVenture RT-120-II: values read on the documents in _documents.toml.
+schema_version = 1
+family = "coil"
+name = "MagVenture RT-120-II"
+vendor = "MagVenture"
+models = ["RT-120-II"]
+catalogue_numbers = ["9016E0651"]
+status = "current"
+shape = "racetrack"
+cooling = "none"
+sham = "none"
+stimulators = ["MagPro Compact", "MagPro R30", "MagPro R30 inclusive MagOption", "MagPro X100", "MagPro X100 inclusive MagOption"]
+note = "The 2011 catalogue gives the RT-120-II a 175 mm long casing and the RT-120 a 200 mm one; the 2024 catalogue the other way round."
+
+[sources]
+models = ["mv2024: pdf p. 18 (printed p. 35)", "mvweb-rt-120-ii"]
+catalogue_numbers = ["mv2024: pdf p. 18 (printed p. 35)", "mvweb-rt-120-ii"]
+status = ["mv2024: pdf p. 18 (printed p. 35)", "mvweb-rt-120-ii"]
+shape = ["mv2024: pdf p. 18 (printed p. 35)", "mvweb-rt-120-ii"]
+cooling = ["mv2024: pdf p. 18 (printed p. 35)", "mvweb-rt-120-ii"]
+sham = ["mv2024: pdf p. 18 (printed p. 35)"]
+stimulators = ["mvweb-rt-120-ii"]
+
+[drawing]
+none = "A racetrack winding: the stated loop sizes ('ø30 x 110 mm', 'ø80 x 160 mm') do not state the loop's shape, and the catalogues disagree on the casing's length."
+
+[[values]]
+key = "casing.weight"
+value = 1.5
+class = "manufacturer"
+source = "mv2011"
+where = "p. 19"
+quote = "Weight of transducer head 1,5 kg"
+
+[[values]]
+key = "casing.cable_length"
+value = 2.5
+class = "manufacturer"
+source = "mv2011"
+where = "p. 19"
+quote = "Cable length 2,5 m"
+
+[[values]]
+key = "casing.outline"
+value = "ø90 x 175 x 26 mm"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 19"
+quote = "Dimensions of transducer head ø90 x 175 x 26 mm"
+
+[[values]]
+key = "casing.width"
+value = 90.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 19"
+quote = "Dimensions of transducer head ø90 x 175 x 26 mm"
+
+[[values]]
+key = "casing.length"
+value = 175.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 19"
+quote = "Dimensions of transducer head ø90 x 175 x 26 mm"
+
+[[values]]
+key = "casing.thickness"
+value = 26.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 19"
+quote = "Dimensions of transducer head ø90 x 175 x 26 mm"
+
+[[values]]
+key = "winding.height"
+value = 15.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 19"
+quote = "Winding height 15 mm"
+
+[[values]]
+key = "winding.turns"
+value = "10"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 19"
+quote = "Number of windings 10"
+
+[[values]]
+key = "performance.dbdt_near_surface"
+value = 31.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 19"
+quote = "Max initial dB/dt 31 kT/s near the coil surface"
+
+[[values]]
+key = "performance.pulse_width"
+value = 280.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 19"
+quote = "Active pulse width 280μs (Biphasic)"
+note = "biphasic"
+
+[[values]]
+key = "winding.outer_loop"
+value = "ø80 x 160 mm"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 19"
+quote = "Outer loop ø80 x 160 mm"
+
+[[values]]
+key = "winding.inner_loop"
+value = "ø30 x 110 mm"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 19"
+quote = "Inner loop ø30 x 110 mm"
+
+[[values]]
+key = "casing.outline"
+value = "ø90 x 200 x 26 mm / 3.54 x 7.87 x 1.02 in."
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 18 (printed p. 35)"
+quote = "Outer diameter ø90 x 200 x 26 mm / 3.54 x 7.87 x 1.02 in."
+
+[[values]]
+key = "casing.width"
+value = 90.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 18 (printed p. 35)"
+quote = "Outer diameter ø90 x 200 x 26 mm / 3.54 x 7.87 x 1.02 in."
+
+[[values]]
+key = "casing.length"
+value = 200.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 18 (printed p. 35)"
+quote = "Outer diameter ø90 x 200 x 26 mm / 3.54 x 7.87 x 1.02 in."
+
+[[values]]
+key = "casing.thickness"
+value = 26.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 18 (printed p. 35)"
+quote = "Outer diameter ø90 x 200 x 26 mm / 3.54 x 7.87 x 1.02 in."
+
+[[values]]
+key = "performance.penetration_depth"
+value = 35.2
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 18 (printed p. 35)"
+quote = "Penetration depth (70 V/m) 35.2 mm"
+
+[[values]]
+key = "performance.gradient_20mm"
+value = 15.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 18 (printed p. 35)"
+quote = "Gradient at 20 mm: 15 kT/s"

@@ -1,0 +1,101 @@
+# BrainsWay H1 coil: values read on the documents in _documents.toml.
+schema_version = 1
+family = "coil"
+name = "BrainsWay H1 coil"
+vendor = "BrainsWay"
+models = ["H1"]
+status = "unknown"
+shape = "h-coil"
+cooling = "air"
+core = "air"
+note = "A helmet coil; BrainsWay also makes H4 and H7, which SimNIBS models too. No BrainsWay document found states its geometry."
+
+[sources]
+models = ["k122288: p. 2", "farah2026: Table 1, row 17"]
+status = ["k122288: p. 2"]
+shape = ["k122288: p. 6"]
+core = ["k122288: p. 6"]
+cooling = ["farah2026: section 3.3"]
+
+[drawing]
+none = "No BrainsWay document states the coil's geometry."
+
+[[values]]
+key = "performance.pulse_width"
+value = 370.0
+class = "regulatory"
+source = "k122288"
+where = "p. 6, comparison table"
+quote = "Pulse width (usec) 370"
+
+[[values]]
+key = "winding.surface_gap"
+value = 2.0
+class = "measured"
+source = "farah2026"
+where = "Table 1, row 17"
+quote = "17 BrainsWay H1 Coil Helmet – – – 2"
+note = "the paper's text defines this column as the coil-casing gap: 'the distance between the outer surface of the winding pack and the outer surface of the coil on the stimulation side'"
+
+[[values]]
+key = "winding.conductor"
+value = "Litz wire"
+class = "measured"
+source = "farah2026"
+where = "Table 2, row 17"
+quote = "17 BrainsWay H1 Coil Litz wire 14 7.4 3.0 14.7"
+
+[[values]]
+key = "winding.turns"
+value = "14"
+class = "measured"
+source = "farah2026"
+where = "Table 2, row 17"
+quote = "17 BrainsWay H1 Coil Litz wire 14 7.4 3.0 14.7"
+
+[[values]]
+key = "winding.conductor_area"
+value = 7.4
+class = "measured"
+source = "farah2026"
+where = "Table 2, row 17"
+quote = "17 BrainsWay H1 Coil Litz wire 14 7.4 3.0 14.7"
+
+[[values]]
+key = "winding.height"
+value = 3.0
+class = "measured"
+source = "farah2026"
+where = "Table 2, row 17"
+quote = "17 BrainsWay H1 Coil Litz wire 14 7.4 3.0 14.7"
+
+[[values]]
+key = "winding.inductance"
+value = 23.6
+class = "measured"
+source = "farah2026"
+where = "Table 3, row 17"
+quote = "17 BrainsWay H1 Coil 23.6 51.6 46.0"
+note = "series inductance at 5 kHz"
+
+[[field_models]]
+project = "SimNIBS flexible coil model of the BrainsWay H1 (from X-ray images)"
+format = "tcd"
+licence = "GPL-3.0 (the repository's licence; the file states none of its own)"
+repository = "https://github.com/simnibs/simnibs"
+commit = "fde509f6f8de38a4b03947944cf7ee93b8bebabe"
+path = "simnibs/resources/coil_models/flexible_coils/Brainsway_H1.tcd"
+sha256 = "92f45e0a51ab9e46dfa37f037b4281ba3453888e37dbc60988baa3486e4b33db"
+note = "SimNIBS cites a bioRxiv preprint by Worbs et al. whose DOI is a placeholder in its documentation"
+
+[[field_models]]
+project = "simnibs-coils: SimNIBS conversions of the coil models of Deng et al. 2013 (vector potential on a 2.5 mm grid)"
+format = "nifti"
+licence = "GPL-3.0 (the repository's licence; the file states none of its own, and the permission for the original CAD files is not documented)"
+repository = "https://github.com/simnibs/simnibs-coils"
+commit = "d269fc2a6bc40571ea813a4690af689418122094"
+path = "Deng_Brain_Stimul_2013/No9_H1.nii.gz"
+sha256 = "b46ac8e28f8689907fa97d211455b5a4d7aa00f5269e2a727cd0093a8e468cf9"
+bytes = 22822052
+reference = "doi:10.1016/j.brs.2012.02.005"
+note = "SimNIBS: 'The coil model \"No9_H1.nii.gz\" is inaccurate, mainly (but not only) because it is left-right mirrored.'"

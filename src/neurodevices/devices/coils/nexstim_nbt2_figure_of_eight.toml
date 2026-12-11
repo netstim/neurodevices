@@ -1,0 +1,70 @@
+# Nexstim NBT System 2 figure-of-eight coil: values read on the documents in _documents.toml.
+schema_version = 1
+family = "coil"
+name = "Nexstim NBT System 2 figure-of-eight coil"
+vendor = "Nexstim"
+models = ["NBT System 2 figure-of-eight coil"]
+status = "unknown"
+shape = "figure-of-eight"
+core = "air"
+note = "K171902 names 'the Nexstim Focal and Cooled Coils' and gives one set of winding values for the system. Whether '72 mm' is the outer winding diameter is not said."
+
+[sources]
+models = ["k171902: p. 3"]
+status = ["k171902: p. 3"]
+shape = ["k171902: p. 3"]
+core = ["k171902: p. 3"]
+
+[drawing]
+none = "No Nexstim document states the casing or the winding's inner diameter."
+
+[[values]]
+key = "winding.diameter"
+value = "72 mm"
+class = "regulatory"
+source = "k171902"
+where = "p. 3, comparison table, NBT System 2 column"
+quote = "72 mm (coil wing distance 2 mm"
+
+[[values]]
+key = "winding.wing_gap"
+value = 2.0
+class = "regulatory"
+source = "k171902"
+where = "p. 3, comparison table, NBT System 2 column"
+quote = "72 mm (coil wing distance 2 mm"
+note = "printed 'coil wing distance'"
+
+[[values]]
+key = "winding.wing_centre_distance"
+value = 74.0
+class = "regulatory"
+source = "k171902"
+where = "p. 3, comparison table, NBT System 2 column"
+quote = "coil wind center distance 74 mm"
+
+[[values]]
+key = "winding.turns_per_wing"
+value = 10
+class = "regulatory"
+source = "k171902"
+where = "p. 3, comparison table, NBT System 2 column"
+quote = "10 turns/wing"
+
+[[values]]
+key = "winding.inductance"
+value = 10.4
+class = "regulatory"
+source = "k171902"
+where = "p. 3, comparison table, NBT System 2 column"
+quote = "10.4 μH"
+note = "'Average Inductance'"
+
+[[values]]
+key = "performance.pulse_width"
+value = 230.0
+class = "regulatory"
+source = "k171902"
+where = "p. 3, comparison table"
+quote = "230 µs ± 5 µsec"
+note = "'Pulse Length'"

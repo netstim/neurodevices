@@ -1,0 +1,23 @@
+schema_version   = 1
+family           = "lead"
+name             = "FHC WU Rat Electrode"
+vendor           = "FHC"
+group            = "Rodent microelectrodes (sub-millimetre)"
+source           = [
+  "doi:10.1016/j.expneurol.2022.113978",
+]
+note             = "The 0.25 mm tip is Lead-DBS 3.2.1's; Andree et al. 2022 give about 0.12 mm."
+num_contacts     = 1
+contact_spacing  = 0.0
+contact_length   = 0.0
+lead_diameter    = 0.125
+tip_length       = 0.25
+directional      = false
+tip_is_contact   = true
+coords_mm        = [
+  [0.0, 0.0, 0.25],
+]
+head_position    = [0.0, 0.0, 0.125]
+tail_position    = [0.0, 0.0, 1.625]
+x_position       = [0.0625, 0.0, 0.125]
+y_position       = [0.0, 0.0625, 0.125]

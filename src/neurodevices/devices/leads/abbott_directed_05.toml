@@ -1,0 +1,43 @@
+schema_version   = 1
+family           = "lead"
+name             = "Abbott Directed 6172 (short)"
+vendor           = "Abbott (St. Jude Medical)"
+group            = "Abbott / St. Jude (directional)"
+source           = [
+  "gudid:05415067030320",
+  "pma:P140009",
+  "Abbott Lead and Extension Kits DBS clinician's manual ARTEN600237278 A (2024-08)",
+]
+num_contacts     = 8
+contact_spacing  = 0.5
+contact_length   = 1.5
+lead_diameter    = 1.27
+tip_length       = 1.0
+directional      = true
+tip_is_contact   = false
+marker_position  = 10.75
+levels           = [[1], [2, 3, 4], [5, 6, 7], [8]]
+coords_mm        = [
+  [0.0, 0.0, 1.75],
+  [0.0, 0.635, 3.75],
+  [0.5499261314031186, -0.31749999999999995, 3.75],
+  [-0.5499261314031186, -0.31749999999999995, 3.75],
+  [0.0, 0.635, 5.75],
+  [0.5499261314031186, -0.31749999999999995, 5.75],
+  [-0.5499261314031186, -0.31749999999999995, 5.75],
+  [0.0, 0.0, 7.75],
+]
+head_position    = [0.0, 0.0, 1.75]
+tail_position    = [0.0, 0.0, 7.75]
+x_position       = [0.635, 0.0, 1.75]
+y_position       = [0.0, 0.635, 1.75]
+# segment_arc: from FDA SSED P140009/S039 (2020) p. 20: each segment 1.79 mm^2, a ring of the
+# same length 6.20 mm^2, so a segment covers 1.79 / 6.20 of the circumference, 103.9 deg. No
+# Abbott manual states a segment size. Lead-DBS 3.2.1's mesh draws 90 deg.
+segment_arc      = 103.9
+marker           = [
+  { z = [10.0, 10.25] },
+  { z = [10.25, 11.25], facing = 2, arc = 150.0 },
+  { z = [11.25, 11.5] },
+]
+marker_source    = "End rings and a strip facing contact 2 (2A) per Abbott's clinician's manual ARTEN600237278 A (Table 1 X-ray views, the same in St. Jude's ARTEN600001033 A; Table 13 drawing); the 0.25 mm ring widths, the marker's position and the 150 deg solid arc (210 deg window) measured from the Lead-DBS 3.2.1 mesh"

@@ -1,0 +1,8 @@
+# Vendor names that changed. A lead file's `name` uses the current name; a file another tool saved
+# may still carry the old one ("St. Jude Directed 6172 (short)" for "Abbott Directed 6172
+# (short)"). Each pair is [old, new]. The loader turns every lead name that contains `new` into a
+# lookup key with `old` in its place (neurodevices.leads.lookup_keys), so a saved old name finds
+# the lead.
+
+schema_version = 1
+renames = [["St. Jude", "Abbott"]]

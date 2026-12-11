@@ -1,0 +1,28 @@
+schema_version   = 1
+family           = "lead"
+name             = "MicroProbes SNEX-100"
+vendor           = "MicroProbes"
+group            = "Rodent microelectrodes (sub-millimetre)"
+source           = [
+  "https://web.archive.org/web/20240718070129/https://microprobes.com/products/metal-microelectrodes/concentric-electrodes",
+  "https://web.archive.org/web/20231031030508/https://www.microprobes.com/images/products/concentric/snex-100/snex-100-tip-0717.jpg",
+]
+note             = "A stepped lead: 0.1 mm core contact at the tip, 0.14 mm insulation, 0.33 mm outer contact, 0.411 mm body."
+num_contacts     = 2
+contact_spacing  = 0.5
+contact_length   = 0.25
+lead_diameter    = 0.411
+tip_length       = 0.25
+contact_diameter = 0.33
+tip_diameter     = 0.1
+gap_diameter     = 0.14
+directional      = false
+tip_is_contact   = true
+coords_mm        = [
+  [0.0, 0.0, 0.125],
+  [0.0, 0.0, 0.875],
+]
+head_position    = [0.0, 0.0, 0.125]
+tail_position    = [0.0, 0.0, 0.875]
+x_position       = [0.2055, 0.0, 0.125]
+y_position       = [0.0, 0.2055, 0.125]

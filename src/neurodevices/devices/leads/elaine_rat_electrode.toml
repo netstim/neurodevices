@@ -1,0 +1,22 @@
+schema_version   = 1
+family           = "lead"
+name             = "ELAINE Rat Electrode"
+vendor           = "Other"
+group            = "Rodent microelectrodes (sub-millimetre)"
+source           = [
+  "doi:10.1016/j.expneurol.2022.113978",
+]
+num_contacts     = 1
+contact_spacing  = 0.0
+contact_length   = 0.0
+lead_diameter    = 0.225
+tip_length       = 0.1125
+directional      = false
+tip_is_contact   = true
+coords_mm        = [
+  [0.0, 0.0, 0.1125],
+]
+head_position    = [0.0, 0.0, 0.05625]
+tail_position    = [0.0, 0.0, 0.7312500000000001]
+x_position       = [0.1125, 0.0, 0.05625]
+y_position       = [0.0, 0.1125, 0.05625]

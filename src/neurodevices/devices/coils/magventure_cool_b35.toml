@@ -1,0 +1,186 @@
+# MagVenture Cool-B35: values read on the documents in _documents.toml.
+schema_version = 1
+family = "coil"
+name = "MagVenture Cool-B35"
+vendor = "MagVenture"
+models = ["Cool-B35"]
+catalogue_numbers = ["9016E0681"]
+status = "current"
+shape = "figure-of-eight"
+cooling = "liquid"
+sham = "none"
+stimulators = ["MagPro R30", "MagPro R30 inclusive MagOption", "MagPro X100", "MagPro X100 inclusive MagOption"]
+note = "MV2011 gives no number of windings for this coil."
+
+[sources]
+models = ["mv2024: pdf p. 15 (printed p. 29)", "mvweb-cool-b35"]
+catalogue_numbers = ["mv2024: pdf p. 15 (printed p. 29)", "mvweb-cool-b35"]
+status = ["mv2024: pdf p. 15 (printed p. 29)", "mvweb-cool-b35"]
+shape = ["mv2024: pdf p. 15 (printed p. 29)", "mvweb-cool-b35"]
+cooling = ["mv2024: pdf p. 15 (printed p. 29)", "mv2011: p. 26", "mv2011: p. 31 (Coil Cooler Unit: 'Equipped with special liquid cooling media')"]
+sham = ["mv2024: pdf p. 15 (printed p. 29)"]
+stimulators = ["mvweb-cool-b35"]
+
+[drawing]
+source = "mv2011"
+reason = "MV2011 is the one document that states the casing's thickness together with the winding; the drawing takes no value from another edition"
+wing_spacing = { drawn = 46.0, convention = "not stated; the wings drawn side by side, touching: their centres one outer winding diameter apart (DECISIONS.md, D17)" }
+winding_depth = { drawn = 7.5, convention = "not stated; the winding's head-side face drawn in the casing's head-side surface, so its mid-plane lies half the winding height deep (DECISIONS.md, D18)" }
+
+[[values]]
+key = "casing.weight"
+value = 1.2
+class = "manufacturer"
+source = "mv2011"
+where = "p. 26"
+quote = "Weight of transducer head 1.2kg"
+
+[[values]]
+key = "casing.cable_length"
+value = 1.3
+class = "manufacturer"
+source = "mv2011"
+where = "p. 26"
+quote = "Cable length 1.3m"
+
+[[values]]
+key = "casing.outline"
+value = "113 x 65 x 42 mm"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 26"
+quote = "Dimensions of transducer head 113 x 65 x 42 mm"
+
+[[values]]
+key = "casing.length"
+value = 113.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 26"
+quote = "Dimensions of transducer head 113 x 65 x 42 mm"
+
+[[values]]
+key = "casing.width"
+value = 65.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 26"
+quote = "Dimensions of transducer head 113 x 65 x 42 mm"
+
+[[values]]
+key = "casing.thickness"
+value = 42.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 26"
+quote = "Dimensions of transducer head 113 x 65 x 42 mm"
+
+[[values]]
+key = "winding.inner_diameter"
+value = 10.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 26"
+quote = "Inner diameter 10mm"
+
+[[values]]
+key = "winding.outer_diameter"
+value = 46.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 26"
+quote = "Outer diameter 46mm"
+
+[[values]]
+key = "winding.height"
+value = 15.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 26"
+quote = "Winding height 15mm"
+
+[[values]]
+key = "performance.dbdt_near_surface"
+value = 50.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 26"
+quote = "Max initial dB/dt 50 kT/s near the coil surface"
+
+[[values]]
+key = "performance.pulse_width"
+value = 280.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 26"
+quote = "Active pulse width 280μs (Biphasic)"
+note = "biphasic"
+
+[[values]]
+key = "casing.outline"
+value = "113 x 65 mm / 4.4 x 2.6 in."
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 15 (printed p. 29)"
+quote = "Outer dimensions 113 x 65 mm / 4.4 x 2.6 in."
+
+[[values]]
+key = "casing.length"
+value = 113.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 15 (printed p. 29)"
+quote = "Outer dimensions 113 x 65 mm / 4.4 x 2.6 in."
+
+[[values]]
+key = "casing.width"
+value = 65.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 15 (printed p. 29)"
+quote = "Outer dimensions 113 x 65 mm / 4.4 x 2.6 in."
+
+[[values]]
+key = "performance.penetration_depth"
+value = 23.1
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 15 (printed p. 29)"
+quote = "Penetration depth (70 V/m) 23.1 mm / 0.9 in."
+
+[[values]]
+key = "performance.gradient_20mm"
+value = 7.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 15 (printed p. 29)"
+quote = "Gradient at 20 mm: 7 kT/s"
+
+[[values]]
+key = "performance.pulse_width"
+value = 315.0
+class = "measured"
+source = "drakaki2022"
+where = "Table 2, row 1"
+quote = "(SN: 1019) 315 141.3 145 69.3"
+note = "one unit, SN 1019"
+
+[[values]]
+key = "performance.didt_max"
+value = 141.3
+class = "measured"
+source = "drakaki2022"
+where = "Table 2, row 1"
+quote = "(SN: 1019) 315 141.3 145 69.3"
+note = "one unit, SN 1019; calculated dI/dtmax at 100 % output of the stimulator used"
+
+[[field_models]]
+project = "SimNIBS coil models of Drakaki et al. 2022 (dipole expansion fitted to field measurements)"
+format = "ccd"
+licence = "GPL-3.0 (the repository's licence; the file states none of its own)"
+repository = "https://github.com/simnibs/simnibs"
+commit = "fde509f6f8de38a4b03947944cf7ee93b8bebabe"
+path = "simnibs/resources/coil_models/Drakaki_BrainStim_2022/MagVenture_Cool-B35.ccd"
+sha256 = "7af5fe3257533705d8bf560f8866f7be32e61155ee381db67b749fd215f4c005"
+reference = "doi:10.1016/j.brs.2022.04.017"
+unit = "SN 1019"

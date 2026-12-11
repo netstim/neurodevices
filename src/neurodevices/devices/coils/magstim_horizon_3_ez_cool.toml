@@ -1,0 +1,93 @@
+# Magstim Horizon 3.0 E-z Cool: values read on the documents in _documents.toml.
+schema_version = 1
+family = "coil"
+name = "Magstim Horizon 3.0 E-z Cool"
+vendor = "Magstim"
+models = ["Horizon 3.0 E-z Cool"]
+status = "unknown"
+shape = "figure-of-eight"
+cooling = "air"
+note = "Named as Farahmandrad et al. 2026 name the unit they measured; Magstim lists a 'Horizon 3.0 E-z Cool Coil (Nav)', 5620-00, with 'double 70mm coil windings', and the paper does not give a part number. No Magstim document found states dimensions."
+
+[sources]
+models = ["farah2026: Table 1, row 11"]
+status = ["farah2026: Table 1, row 11"]
+shape = ["farah2026: Table 1, row 11", "msweb-horizon-3-0-e-z-cool-coil-nav"]
+cooling = ["farah2026: section 3.3"]
+
+[drawing]
+none = "No Magstim document states the casing or the winding."
+
+[[values]]
+key = "winding.outer_diameter"
+value = 97.0
+class = "measured"
+source = "farah2026"
+where = "Table 1, row 11"
+quote = "11 Magstim Horizon Figure-of-Eight 97 37 0 7.5"
+
+[[values]]
+key = "winding.inner_diameter"
+value = 37.0
+class = "measured"
+source = "farah2026"
+where = "Table 1, row 11"
+quote = "11 Magstim Horizon Figure-of-Eight 97 37 0 7.5"
+
+[[values]]
+key = "winding.overlap"
+value = 0.0
+class = "measured"
+source = "farah2026"
+where = "Table 1, row 11"
+quote = "11 Magstim Horizon Figure-of-Eight 97 37 0 7.5"
+
+[[values]]
+key = "winding.surface_gap"
+value = 7.5
+class = "measured"
+source = "farah2026"
+where = "Table 1, row 11"
+quote = "11 Magstim Horizon Figure-of-Eight 97 37 0 7.5"
+note = "the paper's text defines this column as the coil-casing gap: 'the distance between the outer surface of the winding pack and the outer surface of the coil on the stimulation side'"
+
+[[values]]
+key = "winding.conductor"
+value = "Litz wire"
+class = "measured"
+source = "farah2026"
+where = "Table 2, row 11"
+quote = "11 Magstim Horizon 3.0 E-z Cool Litz wire 6×23 3.5 10.6 29.6"
+
+[[values]]
+key = "winding.turns"
+value = "6×23"
+class = "measured"
+source = "farah2026"
+where = "Table 2, row 11"
+quote = "11 Magstim Horizon 3.0 E-z Cool Litz wire 6×23 3.5 10.6 29.6"
+
+[[values]]
+key = "winding.conductor_area"
+value = 3.5
+class = "measured"
+source = "farah2026"
+where = "Table 2, row 11"
+quote = "11 Magstim Horizon 3.0 E-z Cool Litz wire 6×23 3.5 10.6 29.6"
+
+[[values]]
+key = "winding.height"
+value = 10.6
+class = "measured"
+source = "farah2026"
+where = "Table 2, row 11"
+quote = "11 Magstim Horizon 3.0 E-z Cool Litz wire 6×23 3.5 10.6 29.6"
+
+[[values]]
+key = "winding.inductance"
+value = 15.7
+class = "measured"
+source = "farah2026"
+where = "Table 3, row 11"
+quote = "11 Magstim Horizon 3.0 E-z Cool 15.7 31.3 15.0"
+note = "series inductance at 5 kHz"

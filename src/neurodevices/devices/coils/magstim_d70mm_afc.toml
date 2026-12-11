@@ -1,0 +1,135 @@
+# Magstim D70mm Air Film Coil (AFC): values read on the documents in _documents.toml.
+schema_version = 1
+family = "coil"
+name = "Magstim D70mm Air Film Coil (AFC)"
+vendor = "Magstim"
+models = ["D70mm Air Film Coil (AFC)"]
+catalogue_numbers = ["3910-00"]
+status = "current"
+shape = "figure-of-eight"
+cooling = "air"
+core = "air"
+stimulators = ["Rapid²"]
+note = "A sham version is listed as 3950-00. No Magstim document found states its dimensions."
+
+[sources]
+models = ["msweb-d70mm-air-film-coil-afc", "ms2025: pdf p. 49"]
+catalogue_numbers = ["msweb-d70mm-air-film-coil-afc", "ms2025: pdf p. 49"]
+status = ["msweb-d70mm-air-film-coil-afc"]
+shape = ["k143531: p. 5", "msweb-d70mm-air-film-coil-afc"]
+cooling = ["msweb-d70mm-air-film-coil-afc", "ms2025: pdf p. 49"]
+core = ["k143531: p. 5"]
+stimulators = ["ms2025: pdf p. 49"]
+
+[drawing]
+none = "No Magstim document states the casing or the winding diameters."
+
+[[values]]
+key = "performance.peak_e_20mm"
+value = 255.0
+class = "manufacturer"
+source = "ms2025"
+where = "pdf p. 49, Stimulator comparison grid, Rapid² pulse characteristics ('Typical Values'), column 3910-00 D70mm Air Film Coil"
+quote = "255"
+note = "row 'Peak E-field (V/m) at 20mm from coil surface'; Rapid² pulse, typical value"
+
+[[values]]
+key = "performance.dbdt_at_surface"
+value = 25.0
+class = "manufacturer"
+source = "ms2025"
+where = "pdf p. 49, Stimulator comparison grid, Rapid² pulse characteristics ('Typical Values'), column 3910-00 D70mm Air Film Coil"
+quote = "25"
+note = "row 'Magnetic field gradient (kT/s) at coil surface'; Rapid² pulse, typical value"
+
+[[values]]
+key = "performance.peak_b_at_surface"
+value = 1.21
+class = "manufacturer"
+source = "ms2025"
+where = "pdf p. 49, Stimulator comparison grid, Rapid² pulse characteristics ('Typical Values'), column 3910-00 D70mm Air Film Coil"
+quote = "1.21"
+note = "row 'Peak Magnetic Field (T) at coil surface'; Rapid² pulse, typical value"
+
+[[values]]
+key = "performance.pulse_width"
+value = 308.0
+class = "manufacturer"
+source = "ms2025"
+where = "pdf p. 49, Stimulator comparison grid, Rapid² pulse characteristics ('Typical Values'), column 3910-00 D70mm Air Film Coil"
+quote = "308"
+note = "row 'Pulse width (µs)'; Rapid² pulse, typical value"
+
+[[values]]
+key = "winding.area"
+value = 33000.0
+class = "regulatory"
+source = "k143531"
+where = "p. 5, comparison table, 'Coil Parameters'"
+quote = "Area = 33000mm"
+
+[[values]]
+key = "winding.conductor"
+value = "flat spiral winding, WC = 1.75 mm × 6 mm"
+class = "regulatory"
+source = "k143531"
+where = "p. 5, comparison table, 'Coil Parameters'"
+quote = "Flat spiral winding WC = 1.75 mm × 6 mm"
+
+[[values]]
+key = "winding.turns"
+value = "N = 3x19 turns/wing × 2 wings"
+class = "regulatory"
+source = "k143531"
+where = "p. 5, comparison table, 'Coil Parameters'"
+quote = "N = 3x19 turns/wing × 2 wings"
+
+[[values]]
+key = "performance.pulse_width"
+value = 300.0
+class = "regulatory"
+source = "k143531"
+where = "p. 5, comparison table"
+quote = "Pulse width (usec) 300"
+note = "of the Rapid2 Therapy System"
+
+[[values]]
+key = "winding.diameter"
+value = "70 mm"
+class = "regulatory"
+source = "k171902"
+where = "p. 3, comparison table, Magstim column"
+quote = "Coil Windings 70 mm"
+
+[[values]]
+key = "winding.turns"
+value = "N = 3 x 19 turns /wing x 2 wings (1.75 mm x 6 mm)"
+class = "regulatory"
+source = "k171902"
+where = "p. 3, comparison table, Magstim column"
+quote = "N = 3 x 19 turns /wing x 2 wings (1.75 mm x 6 mm)"
+
+[[values]]
+key = "winding.inductance"
+value = 12.0
+class = "regulatory"
+source = "k171902"
+where = "p. 3, comparison table, Magstim column"
+quote = "12 μH"
+note = "'Average Inductance'"
+
+[[values]]
+key = "winding.area"
+value = 33000.0
+class = "regulatory"
+source = "k160309"
+where = "p. 5-3, Table 5.1, Rapid2 column"
+quote = "Area = 33000 mm2"
+
+[[values]]
+key = "winding.inductance"
+value = 12.0
+class = "regulatory"
+source = "k160309"
+where = "p. 5-3, Table 5.1, Rapid2 column"
+quote = "Average Inductance 12 μH"

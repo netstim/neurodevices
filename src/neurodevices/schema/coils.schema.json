@@ -1,0 +1,718 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "neurodevices build output coils/coils.json, format neurodevices.coils version 1",
+ "description": "The index of every TMS coil written by python -m neurodevices.build (docs/formats.md, coils/coils.json): each coil's identity, every value with its source, the field-model pointers and the schematic drawing's geometry. Lengths in mm, in the coil frame.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "format",
+  "format_version",
+  "schema_version",
+  "neurodevices_version",
+  "data_digest",
+  "geometry_version",
+  "content_hash",
+  "units",
+  "frame",
+  "drawing",
+  "mesh_resolution",
+  "source_classes",
+  "performance",
+  "lookup",
+  "documents",
+  "coils"
+ ],
+ "properties": {
+  "format": {
+   "const": "neurodevices.coils"
+  },
+  "format_version": {
+   "const": 1
+  },
+  "schema_version": {
+   "const": 1
+  },
+  "neurodevices_version": {
+   "type": "string"
+  },
+  "data_digest": {
+   "type": "string",
+   "pattern": "^[0-9a-f]{64}$"
+  },
+  "geometry_version": {
+   "type": "integer",
+   "minimum": 1
+  },
+  "content_hash": {
+   "type": "string",
+   "pattern": "^[0-9a-f]{64}$"
+  },
+  "units": {
+   "const": "mm"
+  },
+  "frame": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "axes",
+    "axes_source",
+    "origin",
+    "origin_status",
+    "conversions"
+   ],
+   "properties": {
+    "axes": {
+     "type": "string"
+    },
+    "axes_source": {
+     "type": "string"
+    },
+    "origin": {
+     "type": "string"
+    },
+    "origin_status": {
+     "enum": [
+      "observed",
+      "convention",
+      "stated"
+     ]
+    },
+    "conversions": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "to",
+       "matrix",
+       "quote",
+       "source"
+      ],
+      "properties": {
+       "to": {
+        "type": "string"
+       },
+       "matrix": {
+        "type": "array",
+        "minItems": 4,
+        "maxItems": 4,
+        "items": {
+         "type": "array",
+         "minItems": 4,
+         "maxItems": 4,
+         "items": {
+          "type": "number"
+         }
+        }
+       },
+       "quote": {
+        "type": "string"
+       },
+       "source": {
+        "type": "string"
+       },
+       "note": {
+        "type": "string"
+       }
+      }
+     }
+    }
+   }
+  },
+  "drawing": {
+   "type": "string"
+  },
+  "mesh_resolution": {
+   "type": "integer",
+   "minimum": 8
+  },
+  "source_classes": {
+   "const": [
+    "manufacturer",
+    "regulatory",
+    "measured",
+    "compiled"
+   ]
+  },
+  "performance": {
+   "type": "string"
+  },
+  "lookup": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "normalize",
+    "vendor_renames"
+   ],
+   "properties": {
+    "normalize": {
+     "type": "string"
+    },
+    "vendor_renames": {
+     "type": "array",
+     "items": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  },
+  "documents": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "class",
+     "title",
+     "url",
+     "accessed",
+     "sha256",
+     "note"
+    ],
+    "properties": {
+     "class": {
+      "enum": [
+       "manufacturer",
+       "regulatory",
+       "measured",
+       "compiled"
+      ]
+     },
+     "title": {
+      "type": "string"
+     },
+     "url": {
+      "type": "string"
+     },
+     "accessed": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+     },
+     "sha256": {
+      "anyOf": [
+       {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "note": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    }
+   }
+  },
+  "coils": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/coil"
+   }
+  }
+ },
+ "$defs": {
+  "coil": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "id",
+    "name",
+    "vendor",
+    "models",
+    "catalogue_numbers",
+    "keys",
+    "status",
+    "shape",
+    "cooling",
+    "sham",
+    "face",
+    "handle",
+    "core",
+    "stimulators",
+    "note",
+    "sources",
+    "source_classes",
+    "values",
+    "field_models",
+    "drawing"
+   ],
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "name": {
+     "type": "string"
+    },
+    "vendor": {
+     "type": "string"
+    },
+    "models": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "catalogue_numbers": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "keys": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "status": {
+     "enum": [
+      "current",
+      "legacy",
+      "unknown"
+     ]
+    },
+    "shape": {
+     "enum": [
+      "figure-of-eight",
+      "circular",
+      "double-cone",
+      "parabolic",
+      "racetrack",
+      "h-coil",
+      "twin"
+     ]
+    },
+    "cooling": {
+     "enum": [
+      "none",
+      "static",
+      "liquid",
+      "air",
+      null
+     ]
+    },
+    "sham": {
+     "enum": [
+      "none",
+      "placebo",
+      null
+     ]
+    },
+    "face": {
+     "enum": [
+      "flat",
+      "bent",
+      "concave",
+      null
+     ]
+    },
+    "handle": {
+     "enum": [
+      "in-plane",
+      "orthogonal",
+      null
+     ]
+    },
+    "core": {
+     "enum": [
+      "air",
+      "ferromagnetic",
+      null
+     ]
+    },
+    "stimulators": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "note": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "sources": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    },
+    "source_classes": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "manufacturer",
+       "regulatory",
+       "measured",
+       "compiled"
+      ]
+     }
+    },
+    "values": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "key",
+       "value",
+       "unit",
+       "class",
+       "source",
+       "where",
+       "quote",
+       "variant",
+       "note",
+       "drawing"
+      ],
+      "properties": {
+       "key": {
+        "enum": [
+         "casing.cable_length",
+         "casing.diameter",
+         "casing.head_side_wall",
+         "casing.length",
+         "casing.outline",
+         "casing.thickness",
+         "casing.thickness_max",
+         "casing.thickness_min",
+         "casing.weight",
+         "casing.width",
+         "casing.wing_diameter",
+         "face.angle",
+         "performance.dbdt_at_surface",
+         "performance.dbdt_near_surface",
+         "performance.didt_max",
+         "performance.field_strength",
+         "performance.gradient_20mm",
+         "performance.peak_b_at_surface",
+         "performance.peak_e_20mm",
+         "performance.penetration_depth",
+         "performance.pulse_width",
+         "performance.pulses_before_warmup",
+         "winding.area",
+         "winding.conductor",
+         "winding.conductor_area",
+         "winding.diameter",
+         "winding.height",
+         "winding.inductance",
+         "winding.inner_diameter",
+         "winding.inner_loop",
+         "winding.layers",
+         "winding.outer_diameter",
+         "winding.outer_loop",
+         "winding.overlap",
+         "winding.surface_gap",
+         "winding.turns",
+         "winding.turns_per_wing",
+         "winding.wing_angle",
+         "winding.wing_centre_distance",
+         "winding.wing_gap"
+        ]
+       },
+       "value": {
+        "type": [
+         "number",
+         "string"
+        ]
+       },
+       "unit": {
+        "type": "string"
+       },
+       "class": {
+        "enum": [
+         "manufacturer",
+         "regulatory",
+         "measured",
+         "compiled"
+        ]
+       },
+       "source": {
+        "type": "string"
+       },
+       "where": {
+        "type": "string"
+       },
+       "quote": {
+        "type": "string"
+       },
+       "variant": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "note": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "drawing": {
+        "type": "boolean"
+       }
+      }
+     }
+    },
+    "field_models": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "project",
+       "format",
+       "licence",
+       "repository",
+       "commit",
+       "path",
+       "sha256",
+       "bytes",
+       "reference",
+       "unit",
+       "note"
+      ],
+      "properties": {
+       "project": {
+        "type": "string"
+       },
+       "format": {
+        "enum": [
+         "ccd",
+         "tcd",
+         "nifti"
+        ]
+       },
+       "licence": {
+        "type": "string"
+       },
+       "repository": {
+        "type": "string"
+       },
+       "commit": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "path": {
+        "type": "string"
+       },
+       "sha256": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "bytes": {
+        "type": [
+         "integer",
+         "null"
+        ]
+       },
+       "reference": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "unit": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "note": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    },
+    "drawing": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "source",
+      "reason",
+      "drawn",
+      "geometry",
+      "files"
+     ],
+     "properties": {
+      "source": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "reason": {
+       "type": "string"
+      },
+      "drawn": {
+       "type": "object",
+       "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "value",
+         "convention"
+        ],
+        "properties": {
+         "value": {
+          "type": "number"
+         },
+         "convention": {
+          "type": "string"
+         }
+        }
+       }
+      },
+      "geometry": {
+       "anyOf": [
+        {
+         "type": "null"
+        },
+        {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "wings",
+          "inner_diameter",
+          "outer_diameter",
+          "height",
+          "depth",
+          "casing"
+         ],
+         "properties": {
+          "wings": {
+           "type": "array",
+           "maxItems": 2,
+           "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+             "index",
+             "offset",
+             "tilt"
+            ],
+            "properties": {
+             "index": {
+              "type": "integer",
+              "minimum": 1
+             },
+             "offset": {
+              "type": "number"
+             },
+             "tilt": {
+              "type": "number"
+             }
+            }
+           }
+          },
+          "inner_diameter": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "outer_diameter": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "height": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "depth": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "casing": {
+           "anyOf": [
+            {
+             "type": "null"
+            },
+            {
+             "type": "object",
+             "additionalProperties": false,
+             "required": [
+              "form",
+              "thickness",
+              "length",
+              "width",
+              "diameter"
+             ],
+             "properties": {
+              "form": {
+               "enum": [
+                "box",
+                "disc"
+               ]
+              },
+              "thickness": {
+               "type": "number"
+              },
+              "length": {
+               "type": [
+                "number",
+                "null"
+               ]
+              },
+              "width": {
+               "type": [
+                "number",
+                "null"
+               ]
+              },
+              "diameter": {
+               "type": [
+                "number",
+                "null"
+               ]
+              }
+             }
+            }
+           ]
+          }
+         }
+        }
+       ]
+      },
+      "files": {
+       "type": "object",
+       "additionalProperties": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

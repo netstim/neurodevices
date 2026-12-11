@@ -1,0 +1,27 @@
+schema_version   = 1
+family           = "lead"
+name             = "Abbott ActiveTip (6146-6149)"
+vendor           = "Abbott (St. Jude Medical)"
+group            = "Abbott / St. Jude ActiveTip (non-directional; the tip is contact 1)"
+source           = [
+  "pma:P140009",
+  "St. Jude Medical Lead and Extension Kits for DBS Systems clinician's manual ARTEN600001033 A (2017-02)",
+  "https://web.archive.org/web/20241110055612/https://www.accessdata.fda.gov/cdrh_docs/pdf15/P150031S064B.pdf",
+]
+num_contacts     = 4
+contact_spacing  = 0.5
+contact_length   = 1.5
+lead_diameter    = 1.4
+tip_length       = 3.0
+directional      = false
+tip_is_contact   = true
+coords_mm        = [
+  [0.0, 0.0, 1.5],
+  [0.0, 0.0, 4.25],
+  [0.0, 0.0, 6.25],
+  [0.0, 0.0, 8.25],
+]
+head_position    = [0.0, 0.0, 1.5]
+tail_position    = [0.0, 0.0, 8.25]
+x_position       = [0.7, 0.0, 1.5]
+y_position       = [0.0, 0.7, 1.5]

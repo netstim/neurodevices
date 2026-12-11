@@ -1,0 +1,288 @@
+# The documents the coil files cite. A statement's class is its document's class.
+# The documents themselves are not part of this collection: manufacturers' documents
+# are copyrighted, the papers are cited, not copied.
+schema_version = 1
+
+[deng2013-simnibs]
+class = "compiled"
+title = "Deng ZD, Lisanby SH, Peterchev AV (2013), supplementary table of coil parameters, as adapted in SimNIBS 'Deng_Brain_Stim_2013_docu.pdf'"
+url = "https://github.com/simnibs/simnibs/blob/fde509f6f8de38a4b03947944cf7ee93b8bebabe/docs/documentation/Deng_Brain_Stim_2013_docu.pdf"
+accessed = "2026-12-02"
+sha256 = "55abfa44569b66f189c00a37ac59a3b9b055989abf297aa20360a90aa85347f3"
+note = "A table compiled from the literature and manufacturers' guides (Deng et al., Brain Stimulation 6 (2013) 1-13, doi:10.1016/j.brs.2012.02.005); the supplement itself was not available."
+
+[drakaki2022]
+class = "measured"
+title = "Drakaki M, Mathiesen C, Siebner HR, Madsen KH, Thielscher A. Database of 25 validated coil models for electric field simulations for TMS. Brain Stimulation 15 (2022) 697-706"
+url = "doi:10.1016/j.brs.2022.04.017"
+accessed = "2026-12-02"
+sha256 = "68be60a6abcce8750c7ed75df371e88659320f1a98b5d4c6b7ad50204030f2bf"
+note = "Field mapping of one unit per coil; two of the authors are MagVenture employees (declared). Values cited: Table 2."
+
+[farah2026]
+class = "measured"
+title = "Farahmandrad M, Koehler M, Bayati M, Goldnik D, Antonyuk S, Goetz S. High-resolution 3D micro-CT database of TMS coils, arXiv:2611.29051v1 (2026)"
+url = "https://arxiv.org/abs/2611.29051v1"
+accessed = "2026-12-02"
+sha256 = "5bd38837a626e8c1dbc6e670591ab83b630a0de285c8c9e0d02d643f8c2b8372"
+note = "Micro-CT of one unit per coil. Its CT data (doi:10.26204/data/30, CC BY-NC-SA 4.0) are not part of this collection."
+
+[k083538]
+class = "regulatory"
+title = "FDA 510(k) summary K083538 (Neuronetics, NeuroStar TMS Therapy System)"
+url = "https://www.accessdata.fda.gov/cdrh_docs/pdf8/K083538.pdf"
+accessed = "2026-12-02"
+sha256 = "6b9a31e9c36775d466f05b31552af8f6dff75f0fd3173c7f1a6123c014b02878"
+
+[k122288]
+class = "regulatory"
+title = "FDA 510(k) summary K122288 (Brainsway, Deep TMS System)"
+url = "https://www.accessdata.fda.gov/cdrh_docs/pdf12/K122288.pdf"
+accessed = "2026-12-02"
+sha256 = "c71abe0069e8d16b2a7e7618ebfea8cbbb4ddafc5a24653a50697cb9dc85dd7d"
+
+[k143531]
+class = "regulatory"
+title = "FDA 510(k) summary K143531 (Magstim, Rapid2 Therapy System)"
+url = "https://www.accessdata.fda.gov/cdrh_docs/pdf14/K143531.pdf"
+accessed = "2026-12-02"
+sha256 = "b57720dde385776bdced247060ae8009b38c743966d874024bd223ac654d55ac"
+note = "Written by Magstim; its predicate column describes the NeuroStar coil."
+
+[k150641]
+class = "regulatory"
+title = "FDA 510(k) summary K150641 (Tonica Elektronik, MagVita TMS Therapy System)"
+url = "https://www.accessdata.fda.gov/cdrh_docs/pdf15/K150641.pdf"
+accessed = "2026-12-02"
+sha256 = "50d5f673d526d26d73c45fe88b7689a79eb8ec7474197157ffc451ae9368cc24"
+
+[k160309]
+class = "regulatory"
+title = "FDA 510(k) summary K160309 (TeleEMG for Neurosoft, Neurosoft TMS)"
+url = "https://www.accessdata.fda.gov/cdrh_docs/pdf16/K160309.pdf"
+accessed = "2026-12-02"
+sha256 = "4b9bd126a3002273e4ec13cb6c938787641408e8549f7db72fddd41e3d4bab10"
+note = "Written by Neurosoft's applicant; its predicate columns describe MagVenture and Magstim coils."
+
+[k171902]
+class = "regulatory"
+title = "FDA 510(k) summary K171902 (Nexstim, NBT System 2)"
+url = "https://www.accessdata.fda.gov/cdrh_docs/pdf17/K171902.pdf"
+accessed = "2026-12-02"
+sha256 = "e491b872e95e1709b0da5b9518a21373fc317ab9f2a0ddb1513d23d189ecac34"
+note = "Written by Nexstim; its predicate column describes the Magstim Rapid2 coil."
+
+[mm-web]
+class = "manufacturer"
+title = "MAG & More, web page 'TMS coils'"
+url = "https://web.archive.org/web/20260517205253/https://magandmore.com/en/tms-coils"
+accessed = "2026-12-11"
+sha256 = "6f4be41955279cfc5ec41c685069051f94b63f586141adcf653f7a252cd1dd14"
+
+[ms2025]
+class = "manufacturer"
+title = "Magstim, 2025 Magstim TMS Catalog (2025-01)"
+url = "https://web.archive.org/web/20250130231744/https://www.magstim.com/app/uploads/2025/01/Magstim-Catalog-2025.pdf"
+accessed = "2026-12-02"
+sha256 = "e12df633f60c5c0d045f93f1ef3d7d3a2b456caae364a393e2aff48c3b7c5410"
+note = "Cited by PDF page."
+
+[msweb-d70mm-air-film-coil-afc]
+class = "manufacturer"
+title = "Magstim, product web page 'd70mm-air-film-coil-afc'"
+url = "https://web.archive.org/web/20250521181603/https://www.magstim.com/product/d70mm-air-film-coil-afc/"
+accessed = "2026-12-11"
+sha256 = "51b8f79c6d696e016e9d5cb6c608c642f2b950373bb7836c1b69ae031acef973"
+
+[msweb-d70mm-remote-control-coil]
+class = "manufacturer"
+title = "Magstim, product web page 'd70mm-remote-control-coil'"
+url = "https://web.archive.org/web/20260711175851/https://www.magstim.com/product/d70mm-remote-control-coil/"
+accessed = "2026-12-11"
+sha256 = "a412d33a0ea4e1172ccf4755f059612b98fbfefa121caa801283907f7a6f0817"
+
+[msweb-horizon-3-0-e-z-cool-coil-nav]
+class = "manufacturer"
+title = "Magstim, product web page 'horizon-3-0-e-z-cool-coil-nav'"
+url = "https://web.archive.org/web/20260214224813/https://www.magstim.com/product/horizon-3-0-e-z-cool-coil-nav/"
+accessed = "2026-12-11"
+sha256 = "49a5b1aec94aa83704187c4f593c8e2d9fffcc6bd3294ad7f668ab3b1f469cea"
+
+[mv2008]
+class = "manufacturer"
+title = "MagVenture (Tonica Elektronik A/S), Magnetic Stimulation Accessories Catalogue (2008)"
+url = "https://www.roxon.ca/uploads/document/1278081581.pdf"
+accessed = "2026-12-02"
+sha256 = "8596c21d77fea60c246dac58370538ff34389c1d352a9510b98c31c2eb8efa4c"
+note = "Copy hosted by the distributor Roxon; the Wayback Machine holds no capture of it. Cited only where it differs from the 2011 edition. Page numbers as printed (the PDF's)."
+
+[mv2011]
+class = "manufacturer"
+title = "MagVenture (Tonica Elektronik A/S), Magnetic Stimulation Accessories Catalogue, document 501-0623 rev. 5.7 (2011)"
+url = "https://web.archive.org/web/20250827163932/https://neurolite.ch/sites/default/files/Accessories%20Catalogue.pdf"
+accessed = "2026-12-02"
+sha256 = "3230f1b7f00521da4d6bac8ffa846dfac485b41ed2d683fcc390e6af4770ff24"
+note = "Copy hosted by the distributor Neurolite. Page numbers as printed (the PDF's)."
+
+[mv2024]
+class = "manufacturer"
+title = "MagVenture, 2024 Product Catalog, 511-3041 Rev. 3.0_EN (2024-02)"
+url = "https://web.archive.org/web/20250805064528/https://neurolite.ch/sites/default/files/MagVenture%20Product%20Catalog%202024-2025.pdf"
+accessed = "2026-12-02"
+sha256 = "6816881b7f519dedffb9864b3a8f5e111d038c5e302a524943e171a1c899e3df"
+note = "Copy hosted by the distributor Neurolite. Two printed pages per PDF page; cited by PDF page and printed page."
+
+[mvweb-c-100]
+class = "manufacturer"
+title = "MagVenture, product web page 'c-100'"
+url = "https://web.archive.org/web/20260718210958/https://magventure.com/products/c-100/"
+accessed = "2026-12-11"
+sha256 = "ff43a661565d0babc4149aecb9c17ee182df91e90348ff41af5599ba29302f65"
+
+[mvweb-c-b60]
+class = "manufacturer"
+title = "MagVenture, product web page 'c-b60'"
+url = "https://web.archive.org/web/20260611105330/https://magventure.com/products/c-b60/"
+accessed = "2026-12-11"
+sha256 = "36a8f4a9fc98ad424cb9f8e65bc662bf1dfeb223ee6bccce57626b5655f14dfb"
+
+[mvweb-c-b70]
+class = "manufacturer"
+title = "MagVenture, product web page 'c-b70'"
+url = "https://web.archive.org/web/20260816005740/https://magventure.com/products/c-b70/"
+accessed = "2026-12-11"
+sha256 = "480a988187790fcd61db1c4b1818fcc3c3cd24393a2d0ac84b77d7e4cbd00049"
+
+[mvweb-cool-125]
+class = "manufacturer"
+title = "MagVenture, product web page 'cool-125'"
+url = "https://web.archive.org/web/20260612075032/https://magventure.com/products/cool-125/"
+accessed = "2026-12-11"
+sha256 = "5c7d4d5c7096d627fbe7b37090155ab96754eeaed2db18353c9badc0200c3ff5"
+
+[mvweb-cool-b35]
+class = "manufacturer"
+title = "MagVenture, product web page 'cool-b35'"
+url = "https://web.archive.org/web/20260510053842/https://magventure.com/products/cool-b35/"
+accessed = "2026-12-11"
+sha256 = "a8a312ef6399703903e96d0f46b9bd9cdafbb1b8c41fb567e0627a41775493fa"
+
+[mvweb-cool-b65]
+class = "manufacturer"
+title = "MagVenture, product web page 'cool-b65'"
+url = "https://web.archive.org/web/20260813204011/https://magventure.com/products/cool-b65/"
+accessed = "2026-12-11"
+sha256 = "92bc69a37a8d63d34e3d6a57f32420056c88d6e9ce3a21327d7f0d2e3681065e"
+
+[mvweb-cool-b70]
+class = "manufacturer"
+title = "MagVenture, product web page 'cool-b70'"
+url = "https://web.archive.org/web/20260715004224/https://magventure.com/products/cool-b70/"
+accessed = "2026-12-11"
+sha256 = "db7bbd61813f0e8fcd1ddda32fa61a1d104fcc7e0950e3e803aa45b63673778f"
+
+[mvweb-cool-d-b80]
+class = "manufacturer"
+title = "MagVenture, product web page 'cool-d-b80'"
+url = "https://web.archive.org/web/20260813205044/https://magventure.com/products/cool-d-b80/"
+accessed = "2026-12-11"
+sha256 = "7a7cdbfc98eed56debee93134d5e0075383c3211846f26d1245c558179924810"
+
+[mvweb-d-b80]
+class = "manufacturer"
+title = "MagVenture, product web page 'd-b80'"
+url = "https://web.archive.org/web/20260816005109/https://magventure.com/products/d-b80/"
+accessed = "2026-12-11"
+sha256 = "1373ab88abad220cc2d10f7d2f73ffa42ab78fc81f7a870d4d2bdc51ab2344a0"
+
+[mvweb-mc-125]
+class = "manufacturer"
+title = "MagVenture, product web page 'mc-125'"
+url = "https://web.archive.org/web/20260718215424/https://magventure.com/products/mc-125/"
+accessed = "2026-12-11"
+sha256 = "fe9b6d207c1e466019e6273239f6ad374a272a68c1b7633341e0e5bd1839d7c7"
+
+[mvweb-mc-b35]
+class = "manufacturer"
+title = "MagVenture, product web page 'mc-b35'"
+url = "https://web.archive.org/web/20260718205715/https://magventure.com/products/mc-b35/"
+accessed = "2026-12-11"
+sha256 = "1f85856906c1f754e5196d2ec2707925bf4d8bbe1b84426557a006e05529b08b"
+
+[mvweb-mc-b65-ho-8]
+class = "manufacturer"
+title = "MagVenture, product web page 'mc-b65-ho-8'"
+url = "https://web.archive.org/web/20260515112756/https://magventure.com/products/mc-b65-ho-8/"
+accessed = "2026-12-11"
+sha256 = "2043b84594f30b04533e8d46465aa1ca9578a64773049a4d2e73ee3cee0e0352"
+
+[mvweb-mc-b70]
+class = "manufacturer"
+title = "MagVenture, product web page 'mc-b70'"
+url = "https://web.archive.org/web/20260611104252/https://magventure.com/products/mc-b70/"
+accessed = "2026-12-11"
+sha256 = "7e954fdbb371d54aa61fe1bce29e394badb250d984d8430743acaccc5010d486"
+
+[mvweb-mcf-125]
+class = "manufacturer"
+title = "MagVenture, product web page 'mcf-125'"
+url = "https://web.archive.org/web/20260718213538/https://magventure.com/products/mcf-125/"
+accessed = "2026-12-11"
+sha256 = "559fec3893d4d2f52b8674da7431057f91b8949b2272166b2e7b2df8d8570dfb"
+
+[mvweb-mcf-75]
+class = "manufacturer"
+title = "MagVenture, product web page 'mcf-75'"
+url = "https://web.archive.org/web/20260816011457/https://magventure.com/products/mcf-75/"
+accessed = "2026-12-11"
+sha256 = "a1c212d80e8f89a283a8607f0506bad713543db16e0a9fa826615d39454b6ffc"
+
+[mvweb-mcf-b65]
+class = "manufacturer"
+title = "MagVenture, product web page 'mcf-b65'"
+url = "https://web.archive.org/web/20260611093757/https://magventure.com/products/mcf-b65/"
+accessed = "2026-12-11"
+sha256 = "641363db77f0a47424034a6f8c52198c85d3082431f452922a386cc728776f0a"
+
+[mvweb-mcf-b70]
+class = "manufacturer"
+title = "MagVenture, product web page 'mcf-b70'"
+url = "https://web.archive.org/web/20260715012907/https://magventure.com/products/mcf-b70/"
+accessed = "2026-12-11"
+sha256 = "a9e577ca6f595f547860e0061ff1136f920972eec3bae886e412efa44e0dfa9c"
+
+[mvweb-mmc-140]
+class = "manufacturer"
+title = "MagVenture, product web page 'mmc-140'"
+url = "https://web.archive.org/web/20260816014318/https://magventure.com/products/mmc-140/"
+accessed = "2026-12-11"
+sha256 = "605be23b6673a70c4037285cdf9b26c7d11bf4388e98c5ec60cc6509c0a6fc76"
+
+[mvweb-mmc-140-ii]
+class = "manufacturer"
+title = "MagVenture, product web page 'mmc-140-ii'"
+url = "https://web.archive.org/web/20260510044624/https://magventure.com/products/mmc-140-ii/"
+accessed = "2026-12-11"
+sha256 = "b8ee79bac6f273877334035b9694fb668ff8f644841ac569eb854b1004c5aa9e"
+
+[mvweb-mri-b91]
+class = "manufacturer"
+title = "MagVenture, product web page 'mri-b91'"
+url = "https://web.archive.org/web/20260816014802/https://magventure.com/products/mri-b91/"
+accessed = "2026-12-11"
+sha256 = "475b348d51ffa36cccb0ebf08911f8ff8a98d1d97b93f94546ceed2d57f1ef00"
+
+[mvweb-rt-120-ii]
+class = "manufacturer"
+title = "MagVenture, product web page 'rt-120-ii'"
+url = "https://web.archive.org/web/20260510050747/https://magventure.com/products/rt-120-ii/"
+accessed = "2026-12-11"
+sha256 = "d7dd32d5c2c795709bc7944caf8b70ff91bd7be0f8aa02f35326cede7b6ed606"
+
+[tk2004]
+class = "measured"
+title = "Thielscher A, Kammer T. Electric field properties of two commercial figure-8 coils in TMS. Clinical Neurophysiology 115 (2004) 1697-1708"
+url = "doi:10.1016/j.clinph.2004.02.019"
+accessed = "2026-12-02"
+sha256 = "985d2f10ee363a053450fc8504ef18356502b4452152d76687bc2b4c2f90f844"
+note = "X-ray of one MC-B70 (Appendix A.1)."

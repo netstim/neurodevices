@@ -1,0 +1,39 @@
+# NOTE: CM and BM group their contacts in fives or sixes; the long gaps are in the
+# spacing vector.
+schema_version   = 1
+family           = "lead"
+name             = "DIXI D08-15BM"
+vendor           = "DIXI Medical"
+group            = "DIXI Medical (sEEG)"
+source           = [
+  "gudid:03664539000152",
+  "510k:K170959",
+]
+num_contacts     = 15
+contact_spacing  = [1.5, 1.5, 1.5, 1.5, 7.0, 1.5, 1.5, 1.5, 1.5, 7.0, 1.5, 1.5, 1.5, 1.5]
+contact_length   = 2.0
+lead_diameter    = 0.8
+tip_length       = 2.0
+directional      = false
+tip_is_contact   = true
+coords_mm        = [
+  [0.0, 0.0, 1.0],
+  [0.0, 0.0, 4.5],
+  [0.0, 0.0, 8.0],
+  [0.0, 0.0, 11.5],
+  [0.0, 0.0, 15.0],
+  [0.0, 0.0, 24.0],
+  [0.0, 0.0, 27.5],
+  [0.0, 0.0, 31.0],
+  [0.0, 0.0, 34.5],
+  [0.0, 0.0, 38.0],
+  [0.0, 0.0, 47.0],
+  [0.0, 0.0, 50.5],
+  [0.0, 0.0, 54.0],
+  [0.0, 0.0, 57.5],
+  [0.0, 0.0, 61.0],
+]
+head_position    = [0.0, 0.0, 1.0]
+tail_position    = [0.0, 0.0, 11.5]
+x_position       = [0.4, 0.0, 1.0]
+y_position       = [0.0, 0.4, 1.0]

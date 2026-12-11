@@ -1,0 +1,30 @@
+# NOTE: corrected from 3.2.1 (consumers/leads/leaddbs3.toml): 0.625 mm, not 0.3125, which is the
+# radius; x/y move out to match. 3.2.1's mesh is 0.625 mm wide already.
+schema_version   = 1
+family           = "lead"
+name             = "NuMed Mini Lead"
+vendor           = "NuMed"
+group            = "NuMed"
+source           = [
+  "doi:10.1038/srep46675",
+  "doi:10.1038/s42003-025-09483-w",
+  "doi:10.3389/fneur.2022.716046",
+  "doi:10.1038/s41593-026-02301-4",
+]
+num_contacts     = 4
+contact_spacing  = 0.5
+contact_length   = 0.5
+lead_diameter    = 0.625
+tip_length       = 0.5
+directional      = false
+tip_is_contact   = false
+coords_mm        = [
+  [0.0, 0.0, 0.75],
+  [0.0, 0.0, 1.75],
+  [0.0, 0.0, 2.75],
+  [0.0, 0.0, 3.75],
+]
+head_position    = [0.0, 0.0, 0.75]
+tail_position    = [0.0, 0.0, 3.75]
+x_position       = [0.3125, 0.0, 0.75]
+y_position       = [0.0, 0.3125, 0.75]

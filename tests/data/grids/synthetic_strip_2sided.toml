@@ -1,0 +1,39 @@
+# A synthetic test fixture: no product has these values. Four contacts on each face, each
+# back contact behind a front one, numbered on to the tail on the back.
+schema_version = 1
+family = "grid"
+name = "Synthetic Strip Two-sided"
+vendor = "Synthetic"
+kind = "strip"
+
+[layout]
+rows = 1
+cols = 4
+pitch = 10.0
+positions = [
+  [0.0, 0.0], [10.0, 0.0], [20.0, 0.0], [30.0, 0.0],
+  [0.0, 0.0], [10.0, 0.0], [20.0, 0.0], [30.0, 0.0],
+]
+back = [5, 6, 7, 8]
+
+[contact]
+exposed_diameter = 2.3
+diameter = 4.0
+material = "platinum"
+thickness = 0.1
+cover = 0.1
+
+[sheet]
+thickness = 0.9
+size = [45.0, 10.0]
+centre = [17.5, 0.0]
+corner_radius = 1.0
+
+[[tails]]
+edge = "+x"
+
+[sources]
+layout = ["Synthetic test fixture, not a product"]
+contact = ["Synthetic test fixture, not a product"]
+sheet = ["Synthetic test fixture, not a product"]
+tails = ["Synthetic test fixture, not a product"]

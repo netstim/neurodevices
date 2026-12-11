@@ -1,0 +1,192 @@
+# MagVenture MMC-140-II: values read on the documents in _documents.toml.
+schema_version = 1
+family = "coil"
+name = "MagVenture MMC-140-II"
+vendor = "MagVenture"
+models = ["MMC-140-II"]
+catalogue_numbers = ["9016E0631"]
+status = "current"
+shape = "parabolic"
+cooling = "none"
+sham = "none"
+face = "concave"
+stimulators = ["MagPro Compact", "MagPro R20", "MagPro R20+", "MagPro R20+ with Express Solution", "MagPro R30", "MagPro R30 inclusive MagOption", "MagPro X100", "MagPro X100 inclusive MagOption"]
+
+[sources]
+models = ["mv2024: pdf p. 12 (printed p. 23)", "mvweb-mmc-140-ii"]
+catalogue_numbers = ["mv2024: pdf p. 12 (printed p. 23)", "mvweb-mmc-140-ii"]
+status = ["mv2024: pdf p. 12 (printed p. 23)", "mvweb-mmc-140-ii"]
+shape = ["mv2024: pdf p. 12 (printed p. 23)", "mvweb-mmc-140-ii"]
+cooling = ["mv2024: pdf p. 12 (printed p. 23)", "mvweb-mmc-140-ii"]
+sham = ["mv2024: pdf p. 12 (printed p. 23)"]
+face = ["mv2024: pdf p. 12 (printed p. 23)"]
+stimulators = ["mvweb-mmc-140-ii"]
+
+[drawing]
+none = "The face is concave (parabolic); no document states the curve."
+
+[[values]]
+key = "casing.weight"
+value = 0.9
+class = "manufacturer"
+source = "mv2011"
+where = "p. 17"
+quote = "Weight of transducer head 0.9kg"
+
+[[values]]
+key = "casing.cable_length"
+value = 2.5
+class = "manufacturer"
+source = "mv2011"
+where = "p. 17"
+quote = "Cable length 2.5m"
+
+[[values]]
+key = "casing.outline"
+value = "ø143 x 17/39 mm"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 17"
+quote = "Dimensions of transducer head ø143 x 17/39 mm"
+
+[[values]]
+key = "casing.diameter"
+value = 143.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 17"
+quote = "Dimensions of transducer head ø143 x 17/39 mm"
+
+[[values]]
+key = "casing.thickness_min"
+value = 17.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 17"
+quote = "Dimensions of transducer head ø143 x 17/39 mm"
+
+[[values]]
+key = "casing.thickness_max"
+value = 39.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 17"
+quote = "Dimensions of transducer head ø143 x 17/39 mm"
+
+[[values]]
+key = "winding.inner_diameter"
+value = 25.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 17"
+quote = "Inner diameter 25mm"
+
+[[values]]
+key = "winding.outer_diameter"
+value = 126.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 17"
+quote = "Outer diameter 126mm"
+
+[[values]]
+key = "winding.height"
+value = 6.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 17"
+quote = "Winding height 6mm"
+
+[[values]]
+key = "winding.turns"
+value = "15"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 17"
+quote = "Number of windings 15"
+
+[[values]]
+key = "performance.dbdt_near_surface"
+value = 33.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 17"
+quote = "Max initial dB/dt 33 kT/s near the coil surface"
+
+[[values]]
+key = "performance.pulse_width"
+value = 280.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 17"
+quote = "Active pulse width 280μs (Biphasic)"
+note = "biphasic"
+
+[[values]]
+key = "casing.outline"
+value = "ø143 x 17 mm / 5.63 x 0.67 in"
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 12 (printed p. 23)"
+quote = "Outer diameter ø143 x 17 mm / 5.63 x 0.67 in"
+
+[[values]]
+key = "casing.diameter"
+value = 143.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 12 (printed p. 23)"
+quote = "Outer diameter ø143 x 17 mm / 5.63 x 0.67 in"
+
+[[values]]
+key = "casing.thickness"
+value = 17.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 12 (printed p. 23)"
+quote = "Outer diameter ø143 x 17 mm / 5.63 x 0.67 in"
+
+[[values]]
+key = "performance.penetration_depth"
+value = 44.3
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 12 (printed p. 23)"
+quote = "Penetration depth (70 V/m) 44.3 mm/ 1.74 in."
+
+[[values]]
+key = "performance.gradient_20mm"
+value = 20.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 12 (printed p. 23)"
+quote = "Gradient at 20 mm: 20 kT/s"
+
+[[values]]
+key = "performance.pulse_width"
+value = 335.5
+class = "measured"
+source = "drakaki2022"
+where = "Table 2, row 20"
+quote = "(SN: 1287) 335.5 124.4 124 32.7"
+note = "one unit, SN 1287"
+
+[[values]]
+key = "performance.didt_max"
+value = 124.4
+class = "measured"
+source = "drakaki2022"
+where = "Table 2, row 20"
+quote = "(SN: 1287) 335.5 124.4 124 32.7"
+note = "one unit, SN 1287; calculated dI/dtmax at 100 % output of the stimulator used"
+
+[[field_models]]
+project = "SimNIBS coil models of Drakaki et al. 2022 (dipole expansion fitted to field measurements)"
+format = "ccd"
+licence = "GPL-3.0 (the repository's licence; the file states none of its own)"
+repository = "https://github.com/simnibs/simnibs"
+commit = "fde509f6f8de38a4b03947944cf7ee93b8bebabe"
+path = "simnibs/resources/coil_models/Drakaki_BrainStim_2022/MagVenture_MMC-140-II.ccd"
+sha256 = "c6f5b322c84fd6b412fa8aaa986fb2f5d3e1e728fdc04f7a1f06d356f11d0a60"
+reference = "doi:10.1016/j.brs.2022.04.017"
+unit = "SN 1287"

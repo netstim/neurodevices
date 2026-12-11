@@ -1,0 +1,27 @@
+schema_version   = 1
+family           = "lead"
+name             = "SceneRay SR1210"
+vendor           = "SceneRay"
+group            = "SceneRay"
+source           = [
+  "NMPA 国械注准20153210971",
+  "https://web.archive.org/web/20200809060914/https://sceneray.com/product/45.html",
+  "https://web.archive.org/web/20210421081628/https://sceneray.com/en/product/45.html",
+]
+num_contacts     = 4
+contact_spacing  = 1.5
+contact_length   = 1.5
+lead_diameter    = 1.27
+tip_length       = 1.5
+directional      = false
+tip_is_contact   = false
+coords_mm        = [
+  [0.0, 0.0, 2.25],
+  [0.0, 0.0, 5.25],
+  [0.0, 0.0, 8.25],
+  [0.0, 0.0, 11.25],
+]
+head_position    = [0.0, 0.0, 2.25]
+tail_position    = [0.0, 0.0, 11.25]
+x_position       = [0.635, 0.0, 2.25]
+y_position       = [0.0, 0.635, 2.25]

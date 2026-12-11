@@ -1,0 +1,41 @@
+# A synthetic test fixture: no product has these values.
+schema_version = 1
+family = "grid"
+name = "Synthetic Strip 1x6"
+vendor = "Synthetic"
+models = ["SYN-S6"]
+kind = "strip"
+note = "A test fixture, not a product."
+
+[layout]
+rows = 1
+cols = 6
+pitch = 10.0
+order = "rows"
+
+[contact]
+exposed_diameter = 2.3
+diameter = 4.0
+material = "platinum"
+thickness = { drawn = 0.1, convention = "fixture: a thin disc" }
+cover = { drawn = 0.1, convention = "fixture: a thin cover over the rim" }
+
+[sheet]
+thickness = 0.7
+material = "silicone"
+margin = [5.0, 8.0, 4.0, 4.0]
+corner_radius = { drawn = [4.0, 2.0, 2.0, 4.0], convention = "fixture: a round end at -x" }
+
+[[tails]]
+edge = "+x"
+at = { drawn = [58.0, 0.0], convention = "fixture: the middle of the end" }
+diameter = 1.5
+length = 375.0
+
+[sources]
+layout = ["Synthetic test fixture, not a product"]
+contact = ["Synthetic test fixture, not a product"]
+"sheet.thickness" = ["Synthetic test fixture, not a product"]
+"sheet.material" = ["Synthetic test fixture, not a product"]
+"sheet.margin" = ["Synthetic test fixture, not a product"]
+tails = ["Synthetic test fixture, not a product"]

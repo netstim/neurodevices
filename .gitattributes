@@ -1,0 +1,4 @@
+# LF everywhere, so pinned hashes of text fixtures and the data digest hold on any checkout.
+* text=auto eol=lf
+*.png binary
+*.webp binary

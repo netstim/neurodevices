@@ -1,0 +1,32 @@
+schema_version   = 1
+family           = "lead"
+name             = "DIXI MM08-06B40"
+vendor           = "DIXI Medical"
+group            = "DIXI Medical (sEEG)"
+source           = [
+  "gudid:03664539003436",
+  "gudid:03664539003887",
+  "510k:K202087",
+  "doi:10.1016/j.jneumeth.2020.108759",
+  "hal:tel-02894057",
+]
+note             = "Macro contacts only, no micro wires (covers MM08-06B40D12 and -P12); its 5 unwired middle rings show on CT but are not modelled, and the ring layout is from Despouy et al. 2020, not DIXI."
+num_contacts     = 6
+contact_spacing  = [2.0, 2.0, 22.0, 2.0, 2.0]
+contact_length   = 2.0
+lead_diameter    = 0.8
+tip_length       = 2.0
+directional      = false
+tip_is_contact   = true
+coords_mm        = [
+  [0.0, 0.0, 1.0],
+  [0.0, 0.0, 5.0],
+  [0.0, 0.0, 9.0],
+  [0.0, 0.0, 33.0],
+  [0.0, 0.0, 37.0],
+  [0.0, 0.0, 41.0],
+]
+head_position    = [0.0, 0.0, 1.0]
+tail_position    = [0.0, 0.0, 33.0]
+x_position       = [0.4, 0.0, 1.0]
+y_position       = [0.0, 0.4, 1.0]

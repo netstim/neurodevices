@@ -1,0 +1,37 @@
+# NeuroPace Cortical Strip Lead CL-315-10 / CL-325-10 / CL-335-10: RNS System Physician Manual
+# DN 1019727 Rev. 3 and FDA SSED P100026, read on the documents.
+schema_version = 1
+family = "grid"
+name = "NeuroPace Cortical Strip Lead"
+vendor = "NeuroPace"
+kind = "strip"
+models = ["CL-315-10", "CL-325-10", "CL-335-10"]
+note = "The three models differ only in lead length (15, 25, 35 cm). NeuroPace states no paddle outline, thickness or contact diameter: the sheet and the contact diameter are drawn."
+
+[layout]
+rows = 1
+cols = 4
+pitch = 10.0
+order = "rows"
+
+[contact]
+exposed_diameter = { drawn = 3.17, convention = "not stated; the disc of the stated 0.079 cm² (DECISIONS.md, D9)" }
+exposed_area = 7.9
+material = "platinum/iridium"
+thickness = { drawn = 0.1, convention = "not stated; a 0.1 mm disc (DECISIONS.md, D8)" }
+
+[sheet]
+thickness = { drawn = 0.7, convention = "not stated; drawn at 0.7 mm, the thickness most strips of the collection state (DECISIONS.md, D12)" }
+margin = { drawn = 3.585, convention = "not stated; the edge 2 mm beyond the contact discs (DECISIONS.md, D6)" }
+corner_radius = { drawn = 3.585, convention = "not stated; a strip is drawn with round ends, half circles of its width (DECISIONS.md, D7)" }
+
+[[tails]]
+edge = "+x"
+contacts = [1, 2, 3, 4]
+diameter = 1.27
+
+[sources]
+layout = ["NeuroPace RNS System Physician Manual DN 1019727 Rev. 3 (2024-11), PDF p. 23", "NeuroPace RNS System Physician Manual DN 1019727 Rev. 3 (2024-11), PDF p. 52 (Figure 23)", "NeuroPace RNS System Physician Manual DN 1019727 Rev. 3 (2024-11), PDF p. 68 (Table 7)", "FDA SSED P100026 (RNS System), Table 2, PDF p. 3"]
+"contact.exposed_area" = ["FDA SSED P100026 (RNS System), Table 2, PDF p. 3", "pma:P100026"]
+"contact.material" = ["NeuroPace RNS System Physician Manual DN 1019727 Rev. 3 (2024-11), PDF p. 68 (Table 7)"]
+tails = ["NeuroPace RNS System Physician Manual DN 1019727 Rev. 3 (2024-11), PDF p. 52 (Figure 23)", "NeuroPace RNS System Physician Manual DN 1019727 Rev. 3 (2024-11), PDF p. 68 (Table 7)", "FDA SSED P100026 (RNS System), Table 2, PDF p. 3"]

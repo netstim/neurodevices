@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: >-
+  If you use these device specifications or the software, please cite them as below, and
+  state the data digests of the version you used (neurodevices.data_digest() for the leads,
+  data_digest("grids") and data_digest("coils"); also in every build's manifest.json).
+type: software
+title: "NeuroDevices: open, sourced specifications of neurotechnology devices"
+abstract: >-
+  Open, sourced specifications of neurotechnology devices, such as DBS, sEEG and ECoG electrodes
+  and TMS coils: one reviewed file per device model with its sources, a Python and an npm
+  package, and a build that exports every device in the formats other tools need. Research and
+  education only, not for clinical use.
+authors:
+  - given-names: Jan Philipp
+    family-names: Payonk
+version: 0.2.0
+date-released: 2026-12-11
+license: BSD-3-Clause
+repository-code: "https://github.com/netstim/neurodevices"
+keywords:
+  - deep brain stimulation
+  - stereo-EEG
+  - electrocorticography
+  - ECoG
+  - transcranial magnetic stimulation
+  - TMS coil
+  - electrode
+  - lead
+  - neuroimaging

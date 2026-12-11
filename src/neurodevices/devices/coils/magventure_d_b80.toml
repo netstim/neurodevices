@@ -1,0 +1,156 @@
+# MagVenture D-B80: values read on the documents in _documents.toml.
+schema_version = 1
+family = "coil"
+name = "MagVenture D-B80"
+vendor = "MagVenture"
+models = ["D-B80"]
+catalogue_numbers = ["9016E0431"]
+status = "current"
+shape = "double-cone"
+cooling = "none"
+sham = "none"
+face = "bent"
+stimulators = ["MagPro R20", "MagPro R20+", "MagPro R20+ with Express Solution", "MagPro R30", "MagPro R30 inclusive MagOption", "MagPro X100", "MagPro X100 inclusive MagOption"]
+note = "MV2008 names it 'DB-80'."
+
+[sources]
+models = ["mv2024: pdf p. 14 (printed p. 26)", "mvweb-d-b80"]
+catalogue_numbers = ["mv2024: pdf p. 14 (printed p. 26)", "mvweb-d-b80"]
+status = ["mv2024: pdf p. 14 (printed p. 26)", "mvweb-d-b80"]
+shape = ["mv2024: pdf p. 14 (printed p. 26)", "mvweb-d-b80"]
+cooling = ["mv2024: pdf p. 14 (printed p. 26)", "mvweb-d-b80"]
+sham = ["mv2024: pdf p. 14 (printed p. 26)"]
+face = ["mv2011: p. 20", "mv2024: pdf p. 14 (printed p. 26)", "mvweb-d-b80"]
+stimulators = ["mvweb-d-b80"]
+
+[drawing]
+none = "No document states the inner winding diameter or the casing's thickness."
+
+[[values]]
+key = "casing.weight"
+value = 0.9
+class = "manufacturer"
+source = "mv2011"
+where = "p. 20"
+quote = "Weight of transducer head 0.9kg"
+
+[[values]]
+key = "casing.cable_length"
+value = 1.7
+class = "manufacturer"
+source = "mv2011"
+where = "p. 20"
+quote = "Cable length 1.7m"
+
+[[values]]
+key = "face.angle"
+value = 120.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 20"
+quote = "Angle 120°"
+
+[[values]]
+key = "winding.height"
+value = 12.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 20"
+quote = "Winding height 12mm"
+
+[[values]]
+key = "winding.turns"
+value = "2x7"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 20"
+quote = "Number of windings 2x7"
+
+[[values]]
+key = "performance.dbdt_near_surface"
+value = 31.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 20"
+quote = "Max initial dB/dt 31 kT/s near the coil surface"
+
+[[values]]
+key = "performance.pulse_width"
+value = 280.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 20"
+quote = "Active pulse width 280μs (Biphasic)"
+note = "biphasic"
+
+[[values]]
+key = "winding.diameter"
+value = "2 x ø80mm"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 20"
+quote = "Diameter 2 x ø80mm"
+
+[[values]]
+key = "casing.weight"
+value = 0.5
+class = "manufacturer"
+source = "mv2008"
+where = "p. 22"
+quote = "Weight of transducer head 0.5kg"
+
+[[values]]
+key = "casing.cable_length"
+value = 2.0
+class = "manufacturer"
+source = "mv2008"
+where = "p. 22"
+quote = "Cable length 2m"
+
+[[values]]
+key = "casing.outline"
+value = "196 x 106 mm / 7.7 x 4.17 in."
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 26)"
+quote = "Outer dimensions 196 x 106 mm / 7.7 x 4.17 in."
+
+[[values]]
+key = "casing.length"
+value = 196.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 26)"
+quote = "Outer dimensions 196 x 106 mm / 7.7 x 4.17 in."
+
+[[values]]
+key = "casing.width"
+value = 106.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 26)"
+quote = "Outer dimensions 196 x 106 mm / 7.7 x 4.17 in."
+
+[[values]]
+key = "face.angle"
+value = 120.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 26)"
+quote = "Angle 120°"
+
+[[values]]
+key = "performance.penetration_depth"
+value = 42.7
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 26)"
+quote = "Penetration depth (70 V/m) 42.7 mm / 1.68 in."
+
+[[values]]
+key = "performance.gradient_20mm"
+value = 12.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 26)"
+quote = "Gradient at 20 mm: 12 kT/s"

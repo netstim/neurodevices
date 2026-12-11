@@ -1,0 +1,59 @@
+# NOTE: corrected from 3.2.1 per Boston's manual (consumers/leads/leaddbs3.toml): contact 2 of each
+# segmented level (1A, 2A, ...) faces the marker (+y), not contact 1, with 1 (nC) at 330 deg and
+# 3 (nB) at 210 deg. The marker (longer, starting where 3.2.1's does) and the segment arc also
+# differ from 3.2.1; see below.
+schema_version   = 1
+family           = "lead"
+name             = "Boston Scientific Vercise Cartesia HX"
+vendor           = "Boston Scientific"
+group            = "Boston Scientific Vercise"
+source           = [
+  "gudid:08714729966357",
+  "pma:P150031",
+  "Boston Scientific Vercise DBS Surgical Implant Manual 92328632-09 Rev B",
+  "https://web.archive.org/web/20260312180909/https://www.bostonscientific.com/content/dam/elabeling/nm/92328632-09B_VERCISE_DBS_IFU_EN_s.pdf",
+]
+num_contacts     = 16
+contact_spacing  = 0.5
+contact_length   = 1.5
+lead_diameter    = 1.3
+tip_length       = 1.1
+directional      = true
+tip_is_contact   = false
+marker_position  = 20.0
+levels           = [[1, 2, 3], [4, 5, 6], [7, 8, 9], [10, 11, 12], [13], [14], [15], [16]]
+coords_mm        = [
+  [0.5629165124598852, -0.32499999999999996, 1.85],
+  [0.0, 0.65, 1.85],
+  [-0.5629165124598852, -0.32499999999999996, 1.85],
+  [0.5629165124598852, -0.32499999999999996, 3.85],
+  [0.0, 0.65, 3.85],
+  [-0.5629165124598852, -0.32499999999999996, 3.85],
+  [0.5629165124598852, -0.32499999999999996, 5.85],
+  [0.0, 0.65, 5.85],
+  [-0.5629165124598852, -0.32499999999999996, 5.85],
+  [0.5629165124598852, -0.32499999999999996, 7.85],
+  [0.0, 0.65, 7.85],
+  [-0.5629165124598852, -0.32499999999999996, 7.85],
+  [0.0, 0.0, 9.85],
+  [0.0, 0.0, 11.85],
+  [0.0, 0.0, 13.85],
+  [0.0, 0.0, 15.85],
+]
+head_position    = [0.0, 0.0, 1.85]
+tail_position    = [0.0, 0.0, 7.85]
+x_position       = [0.65, 0.0, 1.85]
+y_position       = [0.0, 0.65, 1.85]
+# segment_arc: no Boston document states it, and Lead-DBS 3.2.1's mesh draws 100 deg; an open
+# question.
+segment_arc      = 90.0
+# marker: its length and ring widths from Boston's to-scale drawing (manual Table 24),
+# where the printed Distal Length (24.5 mm) ends at the band; Lead-DBS 3.2.1's mesh draws
+# 18.5 to 21.5 mm with 0.2 mm rings. marker_position is 3.2.1's value, kept until
+# checked on a CT (it feeds DiODe's roll detection and still lies inside the band).
+marker           = [
+  { z = [18.5, 19.0] },
+  { z = [19.0, 24.0], facing = 2, arc = 120.0 },
+  { z = [24.0, 24.5] },
+]
+marker_source    = "End rings and a band whose solid part faces contact 2 (1A) per Boston's implant manual 92328632-09 Rev B (Table 24 drawing; Fig. 11; p. 11); the 6.0 mm length from 18.5 to 24.5 mm and the 0.5 mm rings measured on that to-scale drawing, whose printed Distal Length (24.5 mm) ends at the band, the same in Boston's Cartesia X & HX brochure NM-1955701-AA; the 120 deg solid arc (240 deg window) measured from the Lead-DBS 3.2.1 mesh"

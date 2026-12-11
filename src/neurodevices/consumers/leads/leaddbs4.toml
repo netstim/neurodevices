@@ -1,0 +1,135 @@
+# Lead-DBS 4.0: what 4.0 does with a lead that is not the lead's geometry.
+#
+# model_order    -- the order 4.0 lists the models in (menus, frontend contract, docs page). A
+#                   lead it leaves out follows the listed ones, by id.
+# diode_solver   -- which DiODe roll-detection solver a directional lead needs, from Lead-DBS
+#                   3.2.1's ea_diode_main.m dispatch: "auto" (ea_diode_auto: Boston/Abbott) or
+#                   "medtronic" (ea_diode_medtronic: SenSight). A lead without a table has
+#                   none; a directional lead without one gets no DiODe roll detection.
+
+table_version = 1
+model_order = [
+  "medtronic_3389",
+  "medtronic_3387",
+  "medtronic_3391",
+  "medtronic_b33005",
+  "medtronic_b33015",
+  "boston_vercise",
+  "boston_vercise_directed",
+  "boston_vercise_cartesia_hx",
+  "boston_vercise_cartesia_x",
+  "abbott_activetip_2mm",
+  "abbott_activetip_3mm",
+  "abbott_directed_05",
+  "abbott_directed_15",
+  "pins_l301",
+  "pins_l302",
+  "pins_l303",
+  "sceneray_sr1200",
+  "sceneray_sr1202",
+  "sceneray_sr1210",
+  "sceneray_sr1211",
+  "sceneray_sr1212",
+  "sceneray_sr1242",
+  "neuropace_dl_344_35",
+  "neuropace_dl_344_10",
+  "neuropace_dl_330_35",
+  "neuropace_dl_330_10",
+  "aleva_directstim_directed",
+  "numed_minilead",
+  "dixi_d08_05am",
+  "dixi_d08_08am",
+  "dixi_d08_10am",
+  "dixi_d08_12am",
+  "dixi_d08_15am",
+  "dixi_d08_18am",
+  "dixi_d08_05at",
+  "dixi_d08_08at",
+  "dixi_d08_10at",
+  "dixi_d08_12at",
+  "dixi_d08_15at",
+  "dixi_d08_18at",
+  "dixi_d08_15cm",
+  "dixi_d08_18cm",
+  "dixi_d08_15bm",
+  "dixi_mm08_09a33",
+  "dixi_mm08_09a40",
+  "dixi_mm08_09a51",
+  "dixi_mm08_06b33",
+  "dixi_mm08_06b40",
+  "dixi_mm08_06b51",
+  "dixi_mm08_08l27",
+  "dixi_mm08_12l41",
+  "pmt_2102_04_091",
+  "pmt_2102_06_091",
+  "pmt_2102_08_091",
+  "pmt_2102_10_091",
+  "pmt_2102_12_091",
+  "pmt_2102_14_091",
+  "pmt_2102_16_091",
+  "pmt_2102_16_092",
+  "pmt_2102_16_093",
+  "pmt_2102_16_131",
+  "pmt_2102_16_142",
+  "pmt_2102_08_094",
+  "pmt_2102_10_094",
+  "pmt_2102_12_094",
+  "pmt_2102_14_094",
+  "pmt_2102_16_094",
+  "sde_08_s8",
+  "sde_08_s10",
+  "sde_08_s12",
+  "sde_08_s14",
+  "sde_08_s16",
+  "sde_08_s8_legacy",
+  "sde_08_s10_legacy",
+  "sde_08_s12_legacy",
+  "sde_08_s16_legacy",
+  "epc_05c",
+  "epc_15c",
+  "adtech_bf08r_sp05x",
+  "adtech_bf08r_sp21x",
+  "adtech_bf08r_sp61x",
+  "adtech_bf09r_sp61x_0bb",
+  "adtech_bf10r_sp21x",
+  "adtech_bf12r_sp21x",
+  "adtech_bf10r_sp05x",
+  "adtech_bf12r_sp05x",
+  "adtech_rd06r_sp05x",
+  "adtech_rd08r_sp05x",
+  "adtech_rd10r_sp03x",
+  "adtech_rd10r_sp05x",
+  "adtech_rd10r_sp06x",
+  "adtech_rd10r_sp07x",
+  "adtech_rd10r_sp08x",
+  "adtech_sd06r_sp26x",
+  "adtech_sd08r_sp05x",
+  "adtech_sd10r_sp05x",
+  "adtech_sd10r_sp05x_choi",
+  "adtech_sd14r_sp05x",
+  "elaine_rat_electrode",
+  "fhc_wu_rat_electrode",
+  "microprobes_snex_100",
+  "smartflow_ngs_nc_06",
+]
+
+[medtronic_b33005]
+diode_solver = "medtronic"
+
+[medtronic_b33015]
+diode_solver = "medtronic"
+
+[boston_vercise_directed]
+diode_solver = "auto"
+
+[boston_vercise_cartesia_hx]
+diode_solver = "auto"
+
+[boston_vercise_cartesia_x]
+diode_solver = "auto"
+
+[abbott_directed_05]
+diode_solver = "auto"
+
+[abbott_directed_15]
+diode_solver = "auto"

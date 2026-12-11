@@ -1,0 +1,55 @@
+name: New device
+description: Ask for a lead, cortical array or TMS coil the repository does not have yet.
+title: "New device: <manufacturer> <model>"
+labels: ["new device"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A device is added from primary sources only: the manufacturer's documents or FDA
+        records. A value no source states is never guessed (CONTRIBUTING.md). Please do not
+        attach copyrighted documents; cite them so that others can find them.
+  - type: input
+    id: manufacturer
+    attributes:
+      label: Manufacturer
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model name and number
+      description: As the manufacturer prints it, with the variants it covers.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of device
+      options:
+        - DBS lead, ring contacts
+        - DBS lead, directional (segmented contacts)
+        - stereo-EEG lead
+        - cortical array (grid or strip)
+        - TMS coil
+        - research or animal
+        - other
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Primary sources
+      description: For each document, its title and number, revision or date, and the pages with the dimensions; or the FDA number, GUDID device identifier or DOI.
+    validations:
+      required: true
+  - type: textarea
+    id: values
+    attributes:
+      label: Values you found
+      description: "Each with its page. A lead: diameter, contacts, their length and spacing, tip, marker. A cortical array: contact layout, diameter and pitch, outline, thickness. A TMS coil: winding and casing dimensions, electrical values."
+  - type: textarea
+    id: use
+    attributes:
+      label: Where it is used
+      description: Optional. The tool or study that needs it, so the model's name can be matched (for example the name a reconstruction stores).

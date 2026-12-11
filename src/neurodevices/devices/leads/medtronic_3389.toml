@@ -1,0 +1,27 @@
+schema_version   = 1
+family           = "lead"
+name             = "Medtronic 3389"
+vendor           = "Medtronic"
+group            = "Medtronic (non-directional)"
+source           = [
+  "gudid:00643169752276",
+  "pma:P960009",
+  "Medtronic DBS Lead Kit 3387/3389 implant manual M927780A043 Rev A (2019)",
+]
+num_contacts     = 4
+contact_spacing  = 0.5
+contact_length   = 1.5
+lead_diameter    = 1.27
+tip_length       = 1.5
+directional      = false
+tip_is_contact   = false
+coords_mm        = [
+  [0.0, 0.0, 2.25],
+  [0.0, 0.0, 4.25],
+  [0.0, 0.0, 6.25],
+  [0.0, 0.0, 8.25],
+]
+head_position    = [0.0, 0.0, 2.25]
+tail_position    = [0.0, 0.0, 8.25]
+x_position       = [0.635, 0.0, 2.25]
+y_position       = [0.0, 0.635, 2.25]

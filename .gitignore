@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv
+venv
+*.egg-info/
+# Outputs of the build scripts; never committed.
+/build/
+/dist/
+/out/
+*.tgz
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/

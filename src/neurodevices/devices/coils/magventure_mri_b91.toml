@@ -1,0 +1,103 @@
+# MagVenture MRI-B91: values read on the documents in _documents.toml.
+schema_version = 1
+family = "coil"
+name = "MagVenture MRI-B91"
+vendor = "MagVenture"
+models = ["MRI-B91"]
+catalogue_numbers = ["9016E0661"]
+status = "current"
+shape = "figure-of-eight"
+cooling = "none"
+sham = "none"
+stimulators = ["MagPro R30", "MagPro R30 inclusive MagOption", "MagPro X100", "MagPro X100 inclusive MagOption"]
+note = "For MRI scanners up to 4 T. No document found states its winding; the drawing shows the casing's outline only. Its predecessor MRi-B90 II has its own file."
+
+[sources]
+models = ["mv2024: pdf p. 17 (printed p. 33)", "mvweb-mri-b91"]
+catalogue_numbers = ["mv2024: pdf p. 17 (printed p. 33)", "mvweb-mri-b91"]
+status = ["mv2024: pdf p. 17 (printed p. 33)", "mvweb-mri-b91"]
+shape = ["mv2024: pdf p. 17 (printed p. 33)", "mvweb-mri-b91"]
+cooling = ["mv2024: pdf p. 17 (printed p. 33)", "mvweb-mri-b91"]
+sham = ["mv2024: pdf p. 17 (printed p. 33)"]
+stimulators = ["mvweb-mri-b91"]
+
+[drawing]
+source = "mv2024"
+reason = "MV2024 is the one document that states this coil's casing; it states no winding, so no ring is drawn"
+
+[[values]]
+key = "casing.outline"
+value = "175 x 142 x 30 mm / 6.89 x 5.59 x 1.18 in."
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 17 (printed p. 33)"
+quote = "Outer dimensions 175 x 142 x 30 mm / 6.89 x 5.59 x 1.18 in."
+
+[[values]]
+key = "casing.length"
+value = 175.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 17 (printed p. 33)"
+quote = "Outer dimensions 175 x 142 x 30 mm / 6.89 x 5.59 x 1.18 in."
+
+[[values]]
+key = "casing.width"
+value = 142.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 17 (printed p. 33)"
+quote = "Outer dimensions 175 x 142 x 30 mm / 6.89 x 5.59 x 1.18 in."
+
+[[values]]
+key = "casing.thickness"
+value = 30.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 17 (printed p. 33)"
+quote = "Outer dimensions 175 x 142 x 30 mm / 6.89 x 5.59 x 1.18 in."
+
+[[values]]
+key = "performance.penetration_depth"
+value = 31.5
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 17 (printed p. 33)"
+quote = "Penetration depth (70 V/m) 31.5 mm / 1.22 in."
+
+[[values]]
+key = "performance.gradient_20mm"
+value = 8.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 17 (printed p. 33)"
+quote = "Gradient at 20 mm: 8 kT/s"
+
+[[values]]
+key = "performance.pulse_width"
+value = 263.5
+class = "measured"
+source = "drakaki2022"
+where = "Table 2, row 10"
+quote = "(SN: 1075) 263.5 194.3 203 72.7"
+note = "one unit, SN 1075"
+
+[[values]]
+key = "performance.didt_max"
+value = 194.3
+class = "measured"
+source = "drakaki2022"
+where = "Table 2, row 10"
+quote = "(SN: 1075) 263.5 194.3 203 72.7"
+note = "one unit, SN 1075; calculated dI/dtmax at 100 % output of the stimulator used"
+
+[[field_models]]
+project = "SimNIBS coil models of Drakaki et al. 2022 (dipole expansion fitted to field measurements)"
+format = "ccd"
+licence = "GPL-3.0 (the repository's licence; the file states none of its own)"
+repository = "https://github.com/simnibs/simnibs"
+commit = "fde509f6f8de38a4b03947944cf7ee93b8bebabe"
+path = "simnibs/resources/coil_models/Drakaki_BrainStim_2022/MagVenture_MRI-B91.ccd"
+sha256 = "265b71dc512095b8e2a73023f743dd5fe24c7a827a1b8cd7f5dd6006d21d8e8d"
+reference = "doi:10.1016/j.brs.2022.04.017"
+unit = "SN 1075"

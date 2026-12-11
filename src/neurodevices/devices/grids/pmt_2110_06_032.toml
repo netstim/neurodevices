@@ -1,0 +1,37 @@
+# PMT 2110-06-032: catalogue PN 12876 Rev. 3 (2015-06), p. 9, and AccessGUDID 00650551048114.
+schema_version = 1
+family = "grid"
+name = "PMT 2110-06-032"
+vendor = "PMT"
+kind = "strip"
+models = ["2110-06-032", "2111-06-032"]
+note = "PMT calls every catalogue dimension approximate; it states no outline. 2111-06-032 has stainless steel contacts; the file states the platinum model's."
+
+[layout]
+rows = 1
+cols = 6
+pitch = 10.0
+order = "rows"
+
+[contact]
+exposed_diameter = { drawn = 3.0, convention = "not stated; drawn as the whole stated 3.0 mm disc (DECISIONS.md, D9)" }
+diameter = 3.0
+material = "platinum"
+thickness = { drawn = 0.1, convention = "not stated; a 0.1 mm disc (DECISIONS.md, D8)" }
+
+[sheet]
+thickness = 0.76
+material = "silicone"
+margin = { drawn = 3.5, convention = "not stated; the edge 2 mm beyond the contact discs (DECISIONS.md, D6)" }
+corner_radius = { drawn = 3.5, convention = "not stated; a strip is drawn with round ends, half circles of its width (DECISIONS.md, D7)" }
+
+[[tails]]
+edge = "+x"
+contacts = [1, 2, 3, 4, 5, 6]
+
+[sources]
+layout = ["PMT catalogue PN 12876 Rev. 3 (2015-06), p. 9", "gudid:00650551048114"]
+contact = ["PMT catalogue PN 12876 Rev. 3 (2015-06), p. 9", "gudid:00650551048114"]
+"sheet.thickness" = ["gudid:00650551048114", "PMT catalogue PN 12876 Rev. 3 (2015-06), p. 9"]
+"sheet.material" = ["FDA 510(k) summary K082474 (PMT Subdural Cortical Electrodes, 2009), PDF p. 2", "510k:K082474"]
+tails = ["PMT catalogue PN 12876 Rev. 3 (2015-06), p. 9"]

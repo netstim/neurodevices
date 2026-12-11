@@ -1,0 +1,51 @@
+# PMT 2110TX-64-051: catalogue PN 12876 Rev. 3 (2015-06), p. 13, and AccessGUDID 00650551056171.
+schema_version = 1
+family = "grid"
+name = "PMT 2110TX-64-051"
+vendor = "PMT"
+kind = "grid"
+models = ["2110TX-64-051", "2111TX-64-051"]
+note = "PMT calls every catalogue dimension approximate; it states no outline. 2111TX-64-051 has stainless steel contacts; the file states the platinum model's. Sheet thickness: AccessGUDID 0.76 mm, the catalogue's series header 0.5 mm."
+
+[layout]
+rows = 8
+cols = 8
+pitch = 10.0
+row_pitch = 10.0
+order = "rows"
+next_row = { drawn = "-y", convention = "the catalogue does not say which side its drawing shows (the next row above contact 1's); drawn as seen from the contact side (DECISIONS.md, D10)" }
+
+[contact]
+exposed_diameter = { drawn = 3.0, convention = "not stated; drawn as the whole stated 3.0 mm disc (DECISIONS.md, D9)" }
+diameter = 3.0
+material = "platinum"
+thickness = { drawn = 0.1, convention = "not stated; a 0.1 mm disc (DECISIONS.md, D8)" }
+
+[sheet]
+thickness = 0.76
+material = "silicone"
+margin = { drawn = 3.5, convention = "not stated; the edge 2 mm beyond the contact discs (DECISIONS.md, D6)" }
+corner_radius = { drawn = 2.0, convention = "not stated; the drawing shows rounded corners, drawn at 2 mm (DECISIONS.md, D7)" }
+
+[[tails]]
+edge = "+x"
+contacts = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+
+[[tails]]
+edge = "+x"
+contacts = [17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32]
+
+[[tails]]
+edge = "+x"
+contacts = [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48]
+
+[[tails]]
+edge = "+x"
+contacts = [49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64]
+
+[sources]
+layout = ["PMT catalogue PN 12876 Rev. 3 (2015-06), p. 12 (series header; table and drawing p. 13)", "PMT catalogue PN 12876 Rev. 3 (2015-06), p. 13", "gudid:00650551056171"]
+contact = ["PMT catalogue PN 12876 Rev. 3 (2015-06), p. 12", "gudid:00650551056171"]
+"sheet.thickness" = ["gudid:00650551056171"]
+"sheet.material" = ["FDA 510(k) summary K082474 (PMT Subdural Cortical Electrodes, 2009), PDF p. 2", "510k:K082474"]
+tails = ["PMT catalogue PN 12876 Rev. 3 (2015-06), p. 13"]

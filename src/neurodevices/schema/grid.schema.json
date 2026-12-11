@@ -1,0 +1,557 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "neurodevices cortical array file, schema version 1",
+ "description": "One cortical array model (ECoG strip or grid), devices/grids/<id>.toml, as parsed from TOML. SCHEMA.md next to the array files is the field reference; this schema checks the form of each field. The loader (neurodevices.grids.array_from_toml) checks more: that the layout keys fit together, that discs do not overlap and lie inside the outline, that the metal fits in the sheet, that every stated value has a source, that names are unique. A value marked drawn is an inline table { drawn, convention, at_least?, at_most? }. All lengths are millimetres, areas mm^2.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schema_version",
+  "family",
+  "name",
+  "vendor",
+  "kind",
+  "layout",
+  "contact",
+  "sheet",
+  "sources"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": 1,
+   "description": "The array file schema's version."
+  },
+  "family": {
+   "const": "grid"
+  },
+  "name": {
+   "$ref": "#/$defs/text",
+   "description": "Display name, unique across arrays after normalizing."
+  },
+  "vendor": {
+   "$ref": "#/$defs/text",
+   "description": "Manufacturer."
+  },
+  "kind": {
+   "enum": [
+    "strip",
+    "grid"
+   ],
+   "description": "strip: one row; grid: more."
+  },
+  "models": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "$ref": "#/$defs/text"
+   },
+   "description": "Model or catalogue numbers."
+  },
+  "note": {
+   "$ref": "#/$defs/text",
+   "description": "One or two short sentences for users."
+  },
+  "layout": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "rows",
+    "cols",
+    "pitch"
+   ],
+   "properties": {
+    "rows": {
+     "type": "integer",
+     "minimum": 1,
+     "description": "Rows; a row runs along x."
+    },
+    "cols": {
+     "type": "integer",
+     "minimum": 1,
+     "description": "Places per row."
+    },
+    "pitch": {
+     "type": "number",
+     "exclusiveMinimum": 0,
+     "description": "Centre-to-centre along a row."
+    },
+    "row_pitch": {
+     "anyOf": [
+      {
+       "type": "number",
+       "exclusiveMinimum": 0
+      },
+      {
+       "$ref": "#/$defs/drawn"
+      }
+     ],
+     "description": "Centre-to-centre between rows; grids only."
+    },
+    "order": {
+     "enum": [
+      "rows",
+      "rows-serpentine",
+      "columns",
+      "columns-serpentine"
+     ]
+    },
+    "next_row": {
+     "anyOf": [
+      {
+       "enum": [
+        "+y",
+        "-y"
+       ]
+      },
+      {
+       "$ref": "#/$defs/drawn"
+      }
+     ],
+     "description": "The side of contact 1's row the next row lies on."
+    },
+    "positions": {
+     "anyOf": [
+      {
+       "type": "array",
+       "minItems": 1,
+       "items": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "items": {
+         "type": "number"
+        }
+       }
+      },
+      {
+       "$ref": "#/$defs/drawn"
+      }
+     ],
+     "description": "Every contact's [x, y] centre, contact 1 first at [0, 0]."
+    },
+    "back": {
+     "type": "array",
+     "minItems": 1,
+     "uniqueItems": true,
+     "items": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "description": "The contacts on the sheet's back; with positions only."
+    }
+   }
+  },
+  "contact": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "exposed_diameter",
+    "material",
+    "thickness"
+   ],
+   "properties": {
+    "exposed_diameter": {
+     "anyOf": [
+      {
+       "type": "number",
+       "exclusiveMinimum": 0
+      },
+      {
+       "$ref": "#/$defs/drawn"
+      }
+     ],
+     "description": "Diameter of the exposed metal."
+    },
+    "diameter": {
+     "type": "number",
+     "exclusiveMinimum": 0,
+     "description": "Diameter of the metal disc."
+    },
+    "exposed_area": {
+     "type": "number",
+     "exclusiveMinimum": 0,
+     "description": "Exposed area as stated, mm^2."
+    },
+    "material": {
+     "$ref": "#/$defs/text"
+    },
+    "thickness": {
+     "anyOf": [
+      {
+       "type": "number",
+       "exclusiveMinimum": 0
+      },
+      {
+       "$ref": "#/$defs/drawn"
+      }
+     ],
+     "description": "Thickness of the metal disc."
+    },
+    "cover": {
+     "anyOf": [
+      {
+       "type": "number",
+       "exclusiveMinimum": 0
+      },
+      {
+       "$ref": "#/$defs/drawn"
+      }
+     ],
+     "description": "Sheet over the disc's rim; set exactly when diameter > exposed_diameter."
+    }
+   }
+  },
+  "sheet": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "thickness"
+   ],
+   "properties": {
+    "thickness": {
+     "anyOf": [
+      {
+       "type": "number",
+       "exclusiveMinimum": 0
+      },
+      {
+       "$ref": "#/$defs/drawn"
+      }
+     ]
+    },
+    "material": {
+     "$ref": "#/$defs/text"
+    },
+    "margin": {
+     "anyOf": [
+      {
+       "oneOf": [
+        {
+         "type": "number",
+         "exclusiveMinimum": 0
+        },
+        {
+         "type": "array",
+         "minItems": 4,
+         "maxItems": 4,
+         "items": {
+          "type": "number",
+          "exclusiveMinimum": 0
+         }
+        }
+       ]
+      },
+      {
+       "$ref": "#/$defs/drawn"
+      }
+     ],
+     "description": "Out from the contact centres' bounding box: one value, or [-x, +x, -y, +y]."
+    },
+    "size": {
+     "anyOf": [
+      {
+       "type": "array",
+       "minItems": 2,
+       "maxItems": 2,
+       "items": {
+        "type": "number",
+        "exclusiveMinimum": 0
+       }
+      },
+      {
+       "$ref": "#/$defs/drawn"
+      }
+     ],
+     "description": "[width along x, length along y]."
+    },
+    "centre": {
+     "anyOf": [
+      {
+       "type": "array",
+       "minItems": 2,
+       "maxItems": 2,
+       "items": {
+        "type": "number"
+       }
+      },
+      {
+       "$ref": "#/$defs/drawn"
+      }
+     ],
+     "description": "The rectangle's centre; with size only."
+    },
+    "corner_radius": {
+     "anyOf": [
+      {
+       "oneOf": [
+        {
+         "$ref": "#/$defs/non_negative"
+        },
+        {
+         "type": "array",
+         "minItems": 4,
+         "maxItems": 4,
+         "items": {
+          "$ref": "#/$defs/non_negative"
+         }
+        }
+       ]
+      },
+      {
+       "$ref": "#/$defs/drawn"
+      }
+     ],
+     "description": "One radius, or one per corner counterclockwise from (-x, -y)."
+    },
+    "outline": {
+     "anyOf": [
+      {
+       "type": "array",
+       "minItems": 3,
+       "items": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "items": {
+         "type": "number"
+        }
+       }
+      },
+      {
+       "$ref": "#/$defs/drawn"
+      }
+     ],
+     "description": "A convex polygon, counterclockwise seen from +z."
+    }
+   },
+   "oneOf": [
+    {
+     "required": [
+      "margin",
+      "corner_radius"
+     ],
+     "not": {
+      "anyOf": [
+       {
+        "required": [
+         "size"
+        ]
+       },
+       {
+        "required": [
+         "outline"
+        ]
+       },
+       {
+        "required": [
+         "centre"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "required": [
+      "size",
+      "centre",
+      "corner_radius"
+     ],
+     "not": {
+      "anyOf": [
+       {
+        "required": [
+         "margin"
+        ]
+       },
+       {
+        "required": [
+         "outline"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "required": [
+      "outline"
+     ],
+     "not": {
+      "anyOf": [
+       {
+        "required": [
+         "margin"
+        ]
+       },
+       {
+        "required": [
+         "size"
+        ]
+       },
+       {
+        "required": [
+         "centre"
+        ]
+       },
+       {
+        "required": [
+         "corner_radius"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "tails": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "edge"
+    ],
+    "properties": {
+     "edge": {
+      "anyOf": [
+       {
+        "enum": [
+         "-x",
+         "+x",
+         "-y",
+         "+y",
+         "+z"
+        ]
+       },
+       {
+        "$ref": "#/$defs/drawn"
+       }
+      ]
+     },
+     "at": {
+      "anyOf": [
+       {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "items": {
+         "type": "number"
+        }
+       },
+       {
+        "$ref": "#/$defs/drawn"
+       }
+      ]
+     },
+     "contacts": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+       "type": "integer",
+       "minimum": 1
+      }
+     },
+     "diameter": {
+      "type": "number",
+      "exclusiveMinimum": 0
+     },
+     "length": {
+      "type": "number",
+      "exclusiveMinimum": 0
+     }
+    }
+   }
+  },
+  "sources": {
+   "type": "object",
+   "minProperties": 1,
+   "additionalProperties": {
+    "type": "array",
+    "minItems": 1,
+    "items": {
+     "$ref": "#/$defs/source"
+    }
+   },
+   "propertyNames": {
+    "pattern": "^(layout|contact|sheet|tails)(\\.[a-z_]+)?$"
+   },
+   "description": "Dotted key or table name -> source items."
+  }
+ },
+ "$defs": {
+  "text": {
+   "type": "string",
+   "pattern": "\\S"
+  },
+  "non_negative": {
+   "type": "number",
+   "minimum": 0
+  },
+  "source": {
+   "type": "string",
+   "description": "gudid:/510k:/pma:/doi:/hal: identifier, a Wayback Machine capture, or a plain citation (no other URL, no other prefix).",
+   "anyOf": [
+    {
+     "pattern": "^gudid:\\d{14}$"
+    },
+    {
+     "pattern": "^510k:K\\d{6}$"
+    },
+    {
+     "pattern": "^pma:P\\d{6}$"
+    },
+    {
+     "pattern": "^doi:10\\.\\d{4,9}/\\S+$"
+    },
+    {
+     "pattern": "^hal:[a-z]+-\\d{8}$"
+    },
+    {
+     "pattern": "^https://web\\.archive\\.org/web/\\d{14}/https?://\\S+$"
+    },
+    {
+     "allOf": [
+      {
+       "pattern": "\\S"
+      },
+      {
+       "not": {
+        "pattern": "://"
+       }
+      },
+      {
+       "not": {
+        "pattern": "^[a-z0-9]+:(?!//)"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "drawn": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "drawn",
+    "convention"
+   ],
+   "properties": {
+    "drawn": {
+     "description": "The value the drawing uses."
+    },
+    "convention": {
+     "$ref": "#/$defs/text",
+     "description": "What was assumed and why."
+    },
+    "at_least": {
+     "type": "number",
+     "description": "A stated lower bound."
+    },
+    "at_most": {
+     "type": "number",
+     "description": "A stated upper bound."
+    }
+   }
+  }
+ }
+}

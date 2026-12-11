@@ -1,0 +1,30 @@
+schema_version   = 1
+family           = "lead"
+name             = "SceneRay SR1202"
+vendor           = "SceneRay"
+group            = "SceneRay"
+source           = [
+  "NMPA 国械注准20233121850",
+  "https://web.archive.org/web/20240721202618/https://sceneray.com/product/109.html",
+]
+num_contacts     = 8
+contact_spacing  = 0.5
+contact_length   = 1.5
+lead_diameter    = 1.27
+tip_length       = 1.5
+directional      = false
+tip_is_contact   = false
+coords_mm        = [
+  [0.0, 0.0, 2.25],
+  [0.0, 0.0, 4.25],
+  [0.0, 0.0, 6.25],
+  [0.0, 0.0, 8.25],
+  [0.0, 0.0, 10.25],
+  [0.0, 0.0, 12.25],
+  [0.0, 0.0, 14.25],
+  [0.0, 0.0, 16.25],
+]
+head_position    = [0.0, 0.0, 2.25]
+tail_position    = [0.0, 0.0, 16.25]
+x_position       = [0.635, 0.0, 2.25]
+y_position       = [0.0, 0.635, 2.25]

@@ -1,0 +1,136 @@
+[project]
+name = "neurodevices"
+# The readme is README.md with its relative links made absolute for PyPI (below).
+dynamic = ["version", "readme"]
+description = "Open, sourced specifications of neurotechnology devices (DBS, sEEG and ECoG electrodes, TMS coils and more) in every format you need. Research and education only, not for clinical use."
+requires-python = ">=3.11"
+# The code, the device data and what is built from them: BSD 3-Clause.
+license = "BSD-3-Clause"
+license-files = ["LICENSE"]
+# The loader is standard library only; the mesh and placement modules need numpy.
+dependencies = ["numpy>=1.24"]
+authors = [{ name = "Jan Philipp Payonk" }]
+maintainers = [{ name = "Jan Philipp Payonk" }]
+keywords = [
+    "deep brain stimulation", "DBS", "stereo-EEG", "sEEG", "electrode", "lead",
+    "electrocorticography", "ECoG", "cortical array", "TMS", "coil",
+    "neuroimaging", "mesh", "STEP", "Lead-DBS",
+]  # fmt: skip
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/netstim/neurodevices"
+Source = "https://github.com/netstim/neurodevices"
+Issues = "https://github.com/netstim/neurodevices/issues"
+Documentation = "https://github.com/netstim/neurodevices/tree/main/docs"
+
+[project.optional-dependencies]
+# Reading Lead-DBS 3.2.1's .mat meshes for the comparison with them (tools/v3meshes/).
+v3meshes = ["h5py>=3.8", "scipy>=1.10"]
+# tools/render/ and the site's WebP pictures (Blender itself is not a Python package).
+render = ["pillow>=10"]
+# neurodevices.leads.cad: exact solids and STEP files (OpenCascade through build123d).
+cad = ["build123d>=0.13"]
+# neurodevices.leads.fem: tetrahedral meshes of the STEP solids (Gmsh).
+fem = ["neurodevices[cad]", "gmsh>=4.11"]
+# Independent readers of the build's formats, for the tests (tests/test_formats.py, test_site.py):
+# OBJ, VTP, GIFTI, the JSON schemas, the GLB example on the site's Python page.
+readers = ["meshio>=5.3", "vtk>=9.3", "nibabel>=5.2", "jsonschema>=4.21", "trimesh>=4"]
+# The test and lint tools; CI installs them with the extras each job needs.
+test = [
+    # numpy 2.5's stubs reject ndarray.min() and .max() without arguments (mypy call-overload,
+    # 2.5.0 to 2.5.5); only here, not in the package's own dependency.
+    "numpy<2.5",
+    "pytest>=8",
+    "pytest-xdist>=3",
+    "ruff>=0.6",
+    "mypy>=1.10",
+    # The build backend, so the wheel-content test runs instead of skipping.
+    "hatchling>=1.27",
+    "hatch-fancy-pypi-readme>=24",
+]
+dev = ["neurodevices[v3meshes,render,cad,fem,readers,test]"]
+
+[build-system]
+requires = ["hatchling>=1.27", "hatch-fancy-pypi-readme>=24"]
+build-backend = "hatchling.build"
+
+[tool.hatch.version]
+path = "src/neurodevices/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+# The device and consumer TOML files live inside the package, so the wheel and an editable
+# install read them the same way (importlib.resources).
+packages = ["src/neurodevices"]
+
+[tool.hatch.metadata.hooks.fancy-pypi-readme]
+content-type = "text/markdown"
+
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.fragments]]
+path = "README.md"
+
+# PyPI shows the readme without the repository's files: pictures and links to them point to the
+# repository instead.
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
+pattern = '(src="|\]\()(docs/img/[^")]+)'
+replacement = '\1https://raw.githubusercontent.com/netstim/neurodevices/main/\2'
+
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
+pattern = '\]\(((?:docs/|src/)[^)]*|[A-Z][A-Za-z-]*\.(?:md|cff)|LICENSE)\)'
+replacement = '](https://github.com/netstim/neurodevices/blob/main/\1)'
+
+# PyPI has no GitHub alerts: the notice is a plain quote there.
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
+pattern = '> \[!CAUTION\]\n> '
+replacement = '> '
+
+[tool.hatch.build.targets.sdist]
+# The site's vendored viewer (Apache-2.0) is left out: an sdist needs no site.
+exclude = ["tools/site/vendor/"]
+include = [
+    "src/", "tests/", "tools/", "docs/", "README.md", "LICENSE",
+    "CITATION.cff", "CONTRIBUTING.md", ".github/CODE_OF_CONDUCT.md",
+    # The issue forms the site links to (tests/test_site.py).
+    ".github/ISSUE_TEMPLATE/",
+]  # fmt: skip
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests", "tools"]
+
+[tool.ruff.lint]
+# pycodestyle, pyflakes, isort, pyupgrade, bugbear, simplify, invalid escape sequences, banned APIs
+select = ["E", "F", "I", "UP", "B", "SIM", "W605", "TID251"]
+
+[tool.ruff.lint.flake8-tidy-imports.banned-api]
+# A skip must name what is missing (tests/_resources.py), or NEURODEVICES_REQUIRE_ALL fails it.
+"pytest.importorskip".msg = "use _resources.importorskip(module, resource)"
+"pytest.skip".msg = "use _resources.skip(resource)"
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_unused_ignores = true
+ignore_missing_imports = true
+files = ["src", "tests", "tools"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+# Slow tests are left out unless asked for: pytest -m slow
+addopts = ["--strict-markers", "-ra", "-m", "not slow"]
+markers = ["slow: long checks of every lead (minutes); run with -m slow"]

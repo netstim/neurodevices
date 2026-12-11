@@ -1,0 +1,213 @@
+# OSS-DBS: the electrode class that models each lead, by device id.
+#
+# The "Custom" class name OSS-DBS registers (ossdbs.electrodes.ELECTRODE_MODELS). A lead without a
+# table here has no OSS-DBS class. Most entries follow the `electrode_names` map Lead-DBS 3.2.1
+# ships at ext_libs/OSS-DBS/sEEG/run_OSS4SEEG_Stim_no_shift.py; entries for leads that map lacks
+# are 4.0's own: the SceneRay SR1202/SR1211/SR1212/SR1242, NeuroPace DL-330, DIXI AT and MM08,
+# Ad-Tech Behnke-Fried and MicroProbes SNEX-100 entries.
+# OSS-DBS meshes the lead from its own defaults for the class; the device file fills the values
+# those defaults lack, and the parameters a lead's `overrides` lists: there the device file has a
+# primary source that OSS-DBS 0.5.9's default contradicts, so a tool sends the device file's
+# value. Each override names an OSS-DBS CustomParameters key (tip_length, contact_length,
+# contact_spacing, lead_diameter), why in one line, and the source in a lead file's `source` form.
+
+table_version = 1
+
+[medtronic_3389]
+ossdbs_name = "Medtronic3389Custom"
+
+[medtronic_3387]
+ossdbs_name = "Medtronic3387Custom"
+
+[medtronic_3391]
+ossdbs_name = "Medtronic3391Custom"
+
+[medtronic_b33005]
+ossdbs_name = "MedtronicSenSightB33005Custom"
+[medtronic_b33005.overrides]
+tip_length = { reason = "Distal tip distance 1.0 mm; OSS-DBS 0.5.9 has 0.9 (Lead-DBS 3.2.1, no source)", source = "Medtronic SenSight B33005/B33015 implant manual M982097A013 Rev A (2021), Table 1" }
+
+[medtronic_b33015]
+ossdbs_name = "MedtronicSenSightB33015Custom"
+[medtronic_b33015.overrides]
+tip_length = { reason = "Distal tip distance 1.0 mm; OSS-DBS 0.5.9 has 0.9 (Lead-DBS 3.2.1, no source)", source = "Medtronic SenSight B33005/B33015 implant manual M982097A013 Rev A (2021), Table 1" }
+
+[boston_vercise]
+ossdbs_name = "BostonScientificVerciseCustom"
+
+[boston_vercise_directed]
+ossdbs_name = "BostonScientificVerciseDirectedCustom"
+
+# NOTE: its OSS-DBS class needs a 6th CustomParameter, `contacts_skipped`; a tool derives it
+# from `levels`.
+[boston_vercise_cartesia_hx]
+ossdbs_name = "BostonScientificCartesiaHXCustom"
+
+# NOTE: same derived `contacts_skipped` as boston_vercise_cartesia_hx.
+[boston_vercise_cartesia_x]
+ossdbs_name = "BostonScientificCartesiaXCustom"
+
+[abbott_activetip_2mm]
+ossdbs_name = "AbbottStJudeActiveTip6146_6149Custom"
+
+[abbott_activetip_3mm]
+ossdbs_name = "AbbottStJudeActiveTip6142_6145Custom"
+
+[abbott_directed_05]
+ossdbs_name = "AbbottStJudeDirected6172Custom"
+[abbott_directed_05.overrides]
+lead_diameter = { reason = "1.27 mm in Abbott's current manual; OSS-DBS 0.5.9 has 1.29 (St. Jude's 2018-2019 documents)", source = "Abbott Lead and Extension Kits DBS clinician's manual ARTEN600237278 A (2024-08), Table 13" }
+
+[abbott_directed_15]
+ossdbs_name = "AbbottStJudeDirected6173Custom"
+[abbott_directed_15.overrides]
+lead_diameter = { reason = "1.27 mm in Abbott's current manual; OSS-DBS 0.5.9 has 1.29 (St. Jude's 2018-2019 documents)", source = "Abbott Lead and Extension Kits DBS clinician's manual ARTEN600237278 A (2024-08), Table 13" }
+
+[pins_l301]
+ossdbs_name = "PINSMedicalL301Custom"
+
+[pins_l302]
+ossdbs_name = "PINSMedicalL302Custom"
+
+[pins_l303]
+ossdbs_name = "PINSMedicalL303Custom"
+[pins_l303.overrides]
+contact_spacing = { reason = "4.0 mm between the four 3.0 mm contacts (a 24.0 mm span); OSS-DBS 0.5.9 has 3.0", source = "doi:10.5334/tohm.551" }
+
+[sceneray_sr1200]
+ossdbs_name = "Medtronic3389Custom"
+
+[sceneray_sr1202]
+ossdbs_name = "SceneRay1202Custom"
+
+[sceneray_sr1210]
+ossdbs_name = "Medtronic3387Custom"
+
+[sceneray_sr1211]
+ossdbs_name = "SceneRay1211Custom"
+
+[sceneray_sr1212]
+ossdbs_name = "SceneRay1212Custom"
+
+[sceneray_sr1242]
+ossdbs_name = "SceneRay1242Custom"
+
+[neuropace_dl_344_35]
+ossdbs_name = "NeuroPaceDL344_3_5Custom"
+
+[neuropace_dl_344_10]
+ossdbs_name = "NeuroPaceDL344_10Custom"
+
+[neuropace_dl_330_35]
+ossdbs_name = "NeuroPaceDL344_3_5Custom"
+
+[neuropace_dl_330_10]
+ossdbs_name = "NeuroPaceDL344_10Custom"
+
+[dixi_d08_05am]
+ossdbs_name = "DixiSEEG5Custom"
+
+[dixi_d08_08am]
+ossdbs_name = "DixiSEEG8Custom"
+
+[dixi_d08_10am]
+ossdbs_name = "DixiSEEG10Custom"
+
+[dixi_d08_12am]
+ossdbs_name = "DixiSEEG12Custom"
+
+[dixi_d08_15am]
+ossdbs_name = "DixiSEEG15Custom"
+
+[dixi_d08_18am]
+ossdbs_name = "DixiSEEG18Custom"
+
+[dixi_d08_05at]
+ossdbs_name = "DixiSEEG5Custom"
+
+[dixi_d08_08at]
+ossdbs_name = "DixiSEEG8Custom"
+
+[dixi_d08_10at]
+ossdbs_name = "DixiSEEG10Custom"
+
+[dixi_d08_12at]
+ossdbs_name = "DixiSEEG12Custom"
+
+[dixi_d08_15at]
+ossdbs_name = "DixiSEEG15Custom"
+
+[dixi_d08_18at]
+ossdbs_name = "DixiSEEG18Custom"
+
+[dixi_mm08_08l27]
+ossdbs_name = "DixiSEEG8Custom"
+
+[dixi_mm08_12l41]
+ossdbs_name = "DixiSEEG12Custom"
+
+[pmt_2102_08_091]
+ossdbs_name = "PMTsEEG2102_08Custom"
+
+[pmt_2102_10_091]
+ossdbs_name = "PMTsEEG2102_10Custom"
+
+[pmt_2102_12_091]
+ossdbs_name = "PMTsEEG2102_12Custom"
+
+[pmt_2102_14_091]
+ossdbs_name = "PMTsEEG2102_14Custom"
+
+[pmt_2102_16_091]
+ossdbs_name = "PMTsEEG2102_16Custom"
+
+[pmt_2102_08_094]
+ossdbs_name = "PMTsEEG2102_08Custom"
+
+[pmt_2102_10_094]
+ossdbs_name = "PMTsEEG2102_10Custom"
+
+[pmt_2102_12_094]
+ossdbs_name = "PMTsEEG2102_12Custom"
+
+[pmt_2102_14_094]
+ossdbs_name = "PMTsEEG2102_14Custom"
+
+[pmt_2102_16_094]
+ossdbs_name = "PMTsEEG2102_16Custom"
+
+[adtech_bf08r_sp05x]
+ossdbs_name = "BF08R_SP05X_0BHCustom"
+[adtech_bf08r_sp05x.overrides]
+tip_length = { reason = "contact 1 starts 1.0 mm from the tip in Ad-Tech's 2016 catalogue (p. 21, Behnke-Fried depth electrodes); OSS-DBS 0.5.9 has 1.28", source = "https://web.archive.org/web/20210114215134/https://www.cephalon.eu/wp-content/uploads/2018/01/AdTech-2016-product-catalog.pdf" }
+
+[adtech_bf08r_sp21x]
+ossdbs_name = "BF08R_SP21X_0C3Custom"
+[adtech_bf08r_sp21x.overrides]
+tip_length = { reason = "contact 1 starts 1.0 mm from the tip in Ad-Tech's 2016 catalogue (p. 21, Behnke-Fried depth electrodes); OSS-DBS 0.5.9 has 1.28", source = "https://web.archive.org/web/20210114215134/https://www.cephalon.eu/wp-content/uploads/2018/01/AdTech-2016-product-catalog.pdf" }
+
+[adtech_bf10r_sp21x]
+ossdbs_name = "BF10R_SP21X_0C3Custom"
+[adtech_bf10r_sp21x.overrides]
+tip_length = { reason = "contact 1 starts 1.0 mm from the tip in Ad-Tech's 2016 catalogue (p. 21, Behnke-Fried depth electrodes, drawn for the BF08R, same design); OSS-DBS 0.5.9 has 1.28", source = "https://web.archive.org/web/20210114215134/https://www.cephalon.eu/wp-content/uploads/2018/01/AdTech-2016-product-catalog.pdf" }
+
+[adtech_bf12r_sp21x]
+ossdbs_name = "BF12R_SP21X_0C3Custom"
+[adtech_bf12r_sp21x.overrides]
+tip_length = { reason = "contact 1 starts 1.0 mm from the tip in Ad-Tech's 2016 catalogue (p. 21, Behnke-Fried depth electrodes, drawn for the BF08R, same design); OSS-DBS 0.5.9 has 1.28", source = "https://web.archive.org/web/20210114215134/https://www.cephalon.eu/wp-content/uploads/2018/01/AdTech-2016-product-catalog.pdf" }
+
+[adtech_bf10r_sp05x]
+ossdbs_name = "BF10R_SP05X_0BHCustom"
+[adtech_bf10r_sp05x.overrides]
+tip_length = { reason = "contact 1 starts 1.0 mm from the tip in Ad-Tech's 2016 catalogue (p. 21, Behnke-Fried depth electrodes, drawn for the BF08R, same design); OSS-DBS 0.5.9 has 1.28", source = "https://web.archive.org/web/20210114215134/https://www.cephalon.eu/wp-content/uploads/2018/01/AdTech-2016-product-catalog.pdf" }
+
+[adtech_bf12r_sp05x]
+ossdbs_name = "BF12R_SP05X_0BHCustom"
+[adtech_bf12r_sp05x.overrides]
+tip_length = { reason = "contact 1 starts 1.0 mm from the tip in Ad-Tech's 2016 catalogue (p. 21, Behnke-Fried depth electrodes, drawn for the BF08R, same design); OSS-DBS 0.5.9 has 1.28", source = "https://web.archive.org/web/20210114215134/https://www.cephalon.eu/wp-content/uploads/2018/01/AdTech-2016-product-catalog.pdf" }
+
+[elaine_rat_electrode]
+ossdbs_name = "MicroProbesRodentElectrodeCustom"
+
+[microprobes_snex_100]
+ossdbs_name = "MicroProbesSNEX100Custom"

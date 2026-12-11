@@ -1,0 +1,29 @@
+schema_version   = 1
+family           = "lead"
+name             = "NeuroPace DL-330-10"
+vendor           = "NeuroPace"
+group            = "NeuroPace (RNS depth leads)"
+source           = [
+  "gudid:00855547005045",
+  "gudid:00855547005335",
+  "pma:P100026",
+  "NeuroPace RNS System Physician Manual DN 1019727 Rev. 3",
+]
+note             = "The DL-344-10 at 30 cm length; the 1.1 mm tip is Lead-DBS 3.2.1's DL-344 value, as no NeuroPace document states it."
+num_contacts     = 4
+contact_spacing  = 8.0
+contact_length   = 2.0
+lead_diameter    = 1.27
+tip_length       = 1.1
+directional      = false
+tip_is_contact   = false
+coords_mm        = [
+  [0.0, 0.0, 2.1],
+  [0.0, 0.0, 12.1],
+  [0.0, 0.0, 22.1],
+  [0.0, 0.0, 32.1],
+]
+head_position    = [0.0, 0.0, 2.1]
+tail_position    = [0.0, 0.0, 32.1]
+x_position       = [0.635, 0.0, 2.1]
+y_position       = [0.0, 0.635, 2.1]

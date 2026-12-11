@@ -1,0 +1,10499 @@
+{
+ "leaddbs_py_commit": "832e299eaa5636701a8346ed7c7d8c1d5fecf151",
+ "entries": [
+  {
+   "elmodel": "Medtronic 3389",
+   "matfname": "medtronic_3389",
+   "num_contacts": 4,
+   "contact_spacing": 0.5,
+   "contact_length": 1.5,
+   "lead_diameter": 1.27,
+   "tip_length": 1.5,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "Medtronic3389Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "Medtronic 3387",
+   "matfname": "medtronic_3387",
+   "num_contacts": 4,
+   "contact_spacing": 1.5,
+   "contact_length": 1.5,
+   "lead_diameter": 1.27,
+   "tip_length": 1.5,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "Medtronic3387Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "Medtronic 3391",
+   "matfname": "medtronic_3391",
+   "num_contacts": 4,
+   "contact_spacing": 4.0,
+   "contact_length": 3.0,
+   "lead_diameter": 1.27,
+   "tip_length": 1.5,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "Medtronic3391Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "Medtronic B33005",
+   "matfname": "medtronic_b33005",
+   "num_contacts": 8,
+   "contact_spacing": 0.5,
+   "contact_length": 1.5,
+   "lead_diameter": 1.36,
+   "tip_length": 1.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": true,
+   "tip_is_contact": false,
+   "marker_position": 14.5,
+   "levels": [
+    [
+     1
+    ],
+    [
+     2,
+     3,
+     4
+    ],
+    [
+     5,
+     6,
+     7
+    ],
+    [
+     8
+    ]
+   ],
+   "diode_solver": "medtronic",
+   "ossdbs_name": "MedtronicSenSightB33005Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "Medtronic B33015",
+   "matfname": "medtronic_b33015",
+   "num_contacts": 8,
+   "contact_spacing": 1.5,
+   "contact_length": 1.5,
+   "lead_diameter": 1.36,
+   "tip_length": 1.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": true,
+   "tip_is_contact": false,
+   "marker_position": 17.5,
+   "levels": [
+    [
+     1
+    ],
+    [
+     2,
+     3,
+     4
+    ],
+    [
+     5,
+     6,
+     7
+    ],
+    [
+     8
+    ]
+   ],
+   "diode_solver": "medtronic",
+   "ossdbs_name": "MedtronicSenSightB33015Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "Boston Scientific Vercise",
+   "matfname": "boston_vercise",
+   "num_contacts": 8,
+   "contact_spacing": 0.5,
+   "contact_length": 1.5,
+   "lead_diameter": 1.3,
+   "tip_length": 1.1,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "BostonScientificVerciseCustom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "Boston Scientific Vercise Directed",
+   "matfname": "boston_vercise_directed",
+   "num_contacts": 8,
+   "contact_spacing": 0.5,
+   "contact_length": 1.5,
+   "lead_diameter": 1.3,
+   "tip_length": 1.5,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": true,
+   "tip_is_contact": true,
+   "marker_position": 11.0,
+   "levels": [
+    [
+     1
+    ],
+    [
+     2,
+     3,
+     4
+    ],
+    [
+     5,
+     6,
+     7
+    ],
+    [
+     8
+    ]
+   ],
+   "diode_solver": "auto",
+   "ossdbs_name": "BostonScientificVerciseDirectedCustom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "Boston Scientific Vercise Cartesia HX",
+   "matfname": "boston_vercise_cartesia_hx",
+   "num_contacts": 16,
+   "contact_spacing": 0.5,
+   "contact_length": 1.5,
+   "lead_diameter": 1.3,
+   "tip_length": 1.1,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": true,
+   "tip_is_contact": false,
+   "marker_position": 20.0,
+   "levels": [
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     7,
+     8,
+     9
+    ],
+    [
+     10,
+     11,
+     12
+    ],
+    [
+     13
+    ],
+    [
+     14
+    ],
+    [
+     15
+    ],
+    [
+     16
+    ]
+   ],
+   "diode_solver": "auto",
+   "ossdbs_name": "BostonScientificCartesiaHXCustom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "Boston Scientific Vercise Cartesia X",
+   "matfname": "boston_vercise_cartesia_x",
+   "num_contacts": 16,
+   "contact_spacing": 0.5,
+   "contact_length": 1.5,
+   "lead_diameter": 1.3,
+   "tip_length": 1.1,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": true,
+   "tip_is_contact": false,
+   "marker_position": 16.0,
+   "levels": [
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     7,
+     8,
+     9
+    ],
+    [
+     10,
+     11,
+     12
+    ],
+    [
+     13,
+     14,
+     15
+    ],
+    [
+     16
+    ]
+   ],
+   "diode_solver": "auto",
+   "ossdbs_name": "BostonScientificCartesiaXCustom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "Abbott ActiveTip (6146-6149)",
+   "matfname": "abbott_activetip_2mm",
+   "num_contacts": 4,
+   "contact_spacing": 0.5,
+   "contact_length": 1.5,
+   "lead_diameter": 1.4,
+   "tip_length": 3.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "AbbottStJudeActiveTip6146_6149Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "Abbott ActiveTip (6142-6145)",
+   "matfname": "abbott_activetip_3mm",
+   "num_contacts": 4,
+   "contact_spacing": 1.5,
+   "contact_length": 1.5,
+   "lead_diameter": 1.4,
+   "tip_length": 3.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "AbbottStJudeActiveTip6142_6145Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "Abbott Directed 6172 (short)",
+   "matfname": "abbott_directed_05",
+   "num_contacts": 8,
+   "contact_spacing": 0.5,
+   "contact_length": 1.5,
+   "lead_diameter": 1.27,
+   "tip_length": 1.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": true,
+   "tip_is_contact": false,
+   "marker_position": 10.75,
+   "levels": [
+    [
+     1
+    ],
+    [
+     2,
+     3,
+     4
+    ],
+    [
+     5,
+     6,
+     7
+    ],
+    [
+     8
+    ]
+   ],
+   "diode_solver": "auto",
+   "ossdbs_name": "AbbottStJudeDirected6172Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "Abbott Directed 6173 (long)",
+   "matfname": "abbott_directed_15",
+   "num_contacts": 8,
+   "contact_spacing": 1.5,
+   "contact_length": 1.5,
+   "lead_diameter": 1.27,
+   "tip_length": 1.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": true,
+   "tip_is_contact": false,
+   "marker_position": 13.75,
+   "levels": [
+    [
+     1
+    ],
+    [
+     2,
+     3,
+     4
+    ],
+    [
+     5,
+     6,
+     7
+    ],
+    [
+     8
+    ]
+   ],
+   "diode_solver": "auto",
+   "ossdbs_name": "AbbottStJudeDirected6173Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "PINS Medical L301",
+   "matfname": "pins_l301",
+   "num_contacts": 4,
+   "contact_spacing": 0.5,
+   "contact_length": 1.5,
+   "lead_diameter": 1.3,
+   "tip_length": 1.5,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "PINSMedicalL301Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "PINS Medical L302",
+   "matfname": "pins_l302",
+   "num_contacts": 4,
+   "contact_spacing": 1.5,
+   "contact_length": 1.5,
+   "lead_diameter": 1.3,
+   "tip_length": 1.5,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "PINSMedicalL302Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "PINS Medical L303",
+   "matfname": "pins_l303",
+   "num_contacts": 4,
+   "contact_spacing": 4.0,
+   "contact_length": 3.0,
+   "lead_diameter": 1.3,
+   "tip_length": 1.5,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "PINSMedicalL303Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "SceneRay SR1200",
+   "matfname": "sceneray_sr1200",
+   "num_contacts": 4,
+   "contact_spacing": 0.5,
+   "contact_length": 1.5,
+   "lead_diameter": 1.27,
+   "tip_length": 1.5,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "Medtronic3389Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "SceneRay SR1202",
+   "matfname": "sceneray_sr1202",
+   "num_contacts": 8,
+   "contact_spacing": 0.5,
+   "contact_length": 1.5,
+   "lead_diameter": 1.27,
+   "tip_length": 1.5,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "SceneRay1202Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "SceneRay SR1210",
+   "matfname": "sceneray_sr1210",
+   "num_contacts": 4,
+   "contact_spacing": 1.5,
+   "contact_length": 1.5,
+   "lead_diameter": 1.27,
+   "tip_length": 1.5,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "Medtronic3387Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "SceneRay SR1211",
+   "matfname": "sceneray_sr1211",
+   "num_contacts": 4,
+   "contact_spacing": 1.0,
+   "contact_length": 1.5,
+   "lead_diameter": 1.27,
+   "tip_length": 1.5,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "SceneRay1211Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "SceneRay SR1212",
+   "matfname": "sceneray_sr1212",
+   "num_contacts": 8,
+   "contact_spacing": 1.5,
+   "contact_length": 1.5,
+   "lead_diameter": 1.27,
+   "tip_length": 1.5,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "SceneRay1212Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "SceneRay SR1242",
+   "matfname": "sceneray_sr1242",
+   "num_contacts": 4,
+   "contact_spacing": [
+    2.0,
+    4.0,
+    4.0
+   ],
+   "contact_length": 3.0,
+   "lead_diameter": 1.27,
+   "tip_length": 1.5,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "SceneRay1242Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "NeuroPace DL-344-3.5",
+   "matfname": "neuropace_dl_344_35",
+   "num_contacts": 4,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 1.27,
+   "tip_length": 1.1,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "NeuroPaceDL344_3_5Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "NeuroPace DL-344-10",
+   "matfname": "neuropace_dl_344_10",
+   "num_contacts": 4,
+   "contact_spacing": 8.0,
+   "contact_length": 2.0,
+   "lead_diameter": 1.27,
+   "tip_length": 1.1,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "NeuroPaceDL344_10Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "NeuroPace DL-330-3.5",
+   "matfname": "neuropace_dl_330_35",
+   "num_contacts": 4,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 1.27,
+   "tip_length": 1.1,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "NeuroPaceDL344_3_5Custom",
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "NeuroPace DL-330-10",
+   "matfname": "neuropace_dl_330_10",
+   "num_contacts": 4,
+   "contact_spacing": 8.0,
+   "contact_length": 2.0,
+   "lead_diameter": 1.27,
+   "tip_length": 1.1,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "NeuroPaceDL344_10Custom",
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "Aleva directSTIM Directed",
+   "matfname": "aleva_directstim_directed",
+   "num_contacts": 12,
+   "contact_spacing": 0.5,
+   "contact_length": 1.5,
+   "lead_diameter": 1.4,
+   "tip_length": 1.1,
+   "contact_diameter": null,
+   "tip_diameter": 0.5,
+   "gap_diameter": null,
+   "directional": true,
+   "tip_is_contact": false,
+   "marker_position": 13.0,
+   "levels": [
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     7,
+     8,
+     9
+    ],
+    [
+     10,
+     11,
+     12
+    ]
+   ],
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "NuMed Mini Lead",
+   "matfname": "numed_minilead",
+   "num_contacts": 4,
+   "contact_spacing": 0.5,
+   "contact_length": 0.5,
+   "lead_diameter": 0.625,
+   "tip_length": 0.5,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "DIXI D08-05AM",
+   "matfname": "dixi_d08_05am",
+   "num_contacts": 5,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "DixiSEEG5Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "DIXI D08-08AM",
+   "matfname": "dixi_d08_08am",
+   "num_contacts": 8,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "DixiSEEG8Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "DIXI D08-10AM",
+   "matfname": "dixi_d08_10am",
+   "num_contacts": 10,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "DixiSEEG10Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "DIXI D08-12AM",
+   "matfname": "dixi_d08_12am",
+   "num_contacts": 12,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "DixiSEEG12Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "DIXI D08-15AM",
+   "matfname": "dixi_d08_15am",
+   "num_contacts": 15,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "DixiSEEG15Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "DIXI D08-18AM",
+   "matfname": "dixi_d08_18am",
+   "num_contacts": 18,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "DixiSEEG18Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "DIXI D08-05AT",
+   "matfname": "dixi_d08_05at",
+   "num_contacts": 5,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "DixiSEEG5Custom",
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "DIXI D08-08AT",
+   "matfname": "dixi_d08_08at",
+   "num_contacts": 8,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "DixiSEEG8Custom",
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "DIXI D08-10AT",
+   "matfname": "dixi_d08_10at",
+   "num_contacts": 10,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "DixiSEEG10Custom",
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "DIXI D08-12AT",
+   "matfname": "dixi_d08_12at",
+   "num_contacts": 12,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "DixiSEEG12Custom",
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "DIXI D08-15AT",
+   "matfname": "dixi_d08_15at",
+   "num_contacts": 15,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "DixiSEEG15Custom",
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "DIXI D08-18AT",
+   "matfname": "dixi_d08_18at",
+   "num_contacts": 18,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "DixiSEEG18Custom",
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "DIXI D08-15CM",
+   "matfname": "dixi_d08_15cm",
+   "num_contacts": 15,
+   "contact_spacing": [
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    11.0,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    11.0,
+    1.5,
+    1.5,
+    1.5,
+    1.5
+   ],
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "DIXI D08-18CM",
+   "matfname": "dixi_d08_18cm",
+   "num_contacts": 18,
+   "contact_spacing": [
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    11.0,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    11.0,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5
+   ],
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "DIXI D08-15BM",
+   "matfname": "dixi_d08_15bm",
+   "num_contacts": 15,
+   "contact_spacing": [
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    7.0,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    7.0,
+    1.5,
+    1.5,
+    1.5,
+    1.5
+   ],
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "DIXI MM08-09A33",
+   "matfname": "dixi_mm08_09a33",
+   "num_contacts": 9,
+   "contact_spacing": 1.9,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "DIXI MM08-09A40",
+   "matfname": "dixi_mm08_09a40",
+   "num_contacts": 9,
+   "contact_spacing": 2.8,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "DIXI MM08-09A51",
+   "matfname": "dixi_mm08_09a51",
+   "num_contacts": 9,
+   "contact_spacing": 4.1,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "DIXI MM08-06B33",
+   "matfname": "dixi_mm08_06b33",
+   "num_contacts": 6,
+   "contact_spacing": [
+    2.0,
+    2.0,
+    14.0,
+    2.0,
+    2.0
+   ],
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "DIXI MM08-06B40",
+   "matfname": "dixi_mm08_06b40",
+   "num_contacts": 6,
+   "contact_spacing": [
+    2.0,
+    2.0,
+    22.0,
+    2.0,
+    2.0
+   ],
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "DIXI MM08-06B51",
+   "matfname": "dixi_mm08_06b51",
+   "num_contacts": 6,
+   "contact_spacing": [
+    2.0,
+    2.0,
+    30.0,
+    2.0,
+    2.0
+   ],
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "DIXI MM08-08L27",
+   "matfname": "dixi_mm08_08l27",
+   "num_contacts": 8,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "DixiSEEG8Custom",
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "DIXI MM08-12L41",
+   "matfname": "dixi_mm08_12l41",
+   "num_contacts": 12,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "DixiSEEG12Custom",
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "PMT 2102-04-091",
+   "matfname": "pmt_2102_04_091",
+   "num_contacts": 4,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "PMT 2102-06-091",
+   "matfname": "pmt_2102_06_091",
+   "num_contacts": 6,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "PMT 2102-08-091",
+   "matfname": "pmt_2102_08_091",
+   "num_contacts": 8,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "PMTsEEG2102_08Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "PMT 2102-10-091",
+   "matfname": "pmt_2102_10_091",
+   "num_contacts": 10,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "PMTsEEG2102_10Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "PMT 2102-12-091",
+   "matfname": "pmt_2102_12_091",
+   "num_contacts": 12,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "PMTsEEG2102_12Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "PMT 2102-14-091",
+   "matfname": "pmt_2102_14_091",
+   "num_contacts": 14,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "PMTsEEG2102_14Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "PMT 2102-16-091",
+   "matfname": "pmt_2102_16_091",
+   "num_contacts": 16,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "PMTsEEG2102_16Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "PMT 2102-16-092",
+   "matfname": "pmt_2102_16_092",
+   "num_contacts": 16,
+   "contact_spacing": 1.97,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "PMT 2102-16-093",
+   "matfname": "pmt_2102_16_093",
+   "num_contacts": 16,
+   "contact_spacing": 2.43,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "PMT 2102-16-131",
+   "matfname": "pmt_2102_16_131",
+   "num_contacts": 16,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "PMT 2102-16-142",
+   "matfname": "pmt_2102_16_142",
+   "num_contacts": 16,
+   "contact_spacing": 3.53,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "PMT 2102-08-094",
+   "matfname": "pmt_2102_08_094",
+   "num_contacts": 8,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "PMTsEEG2102_08Custom",
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "PMT 2102-10-094",
+   "matfname": "pmt_2102_10_094",
+   "num_contacts": 10,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "PMTsEEG2102_10Custom",
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "PMT 2102-12-094",
+   "matfname": "pmt_2102_12_094",
+   "num_contacts": 12,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "PMTsEEG2102_12Custom",
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "PMT 2102-14-094",
+   "matfname": "pmt_2102_14_094",
+   "num_contacts": 14,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "PMTsEEG2102_14Custom",
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "PMT 2102-16-094",
+   "matfname": "pmt_2102_16_094",
+   "num_contacts": 16,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "PMTsEEG2102_16Custom",
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "SDE-08 S8",
+   "matfname": "sde_08_s8",
+   "num_contacts": 8,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "SDE-08 S10",
+   "matfname": "sde_08_s10",
+   "num_contacts": 10,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "SDE-08 S12",
+   "matfname": "sde_08_s12",
+   "num_contacts": 12,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "SDE-08 S14",
+   "matfname": "sde_08_s14",
+   "num_contacts": 14,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "SDE-08 S16",
+   "matfname": "sde_08_s16",
+   "num_contacts": 16,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "SDE-08 S8 Legacy",
+   "matfname": "sde_08_s8_legacy",
+   "num_contacts": 8,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 1.5,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "SDE-08 S10 Legacy",
+   "matfname": "sde_08_s10_legacy",
+   "num_contacts": 10,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 1.5,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "SDE-08 S12 Legacy",
+   "matfname": "sde_08_s12_legacy",
+   "num_contacts": 12,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 1.5,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "SDE-08 S16 Legacy",
+   "matfname": "sde_08_s16_legacy",
+   "num_contacts": 16,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 1.5,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "2069-EPC-05C-35",
+   "matfname": "epc_05c",
+   "num_contacts": 5,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "2069-EPC-15C-35",
+   "matfname": "epc_15c",
+   "num_contacts": 15,
+   "contact_spacing": 1.5,
+   "contact_length": 2.0,
+   "lead_diameter": 0.8,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "AdTech BF08R-SP05X",
+   "matfname": "adtech_bf08r_sp05x",
+   "num_contacts": 8,
+   "contact_spacing": 3.43,
+   "contact_length": 1.57,
+   "lead_diameter": 1.28,
+   "tip_length": 1.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "BF08R_SP05X_0BHCustom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "AdTech BF08R-SP21X",
+   "matfname": "adtech_bf08r_sp21x",
+   "num_contacts": 8,
+   "contact_spacing": [
+    1.43,
+    3.93,
+    3.93,
+    3.93,
+    3.93,
+    3.93,
+    3.93
+   ],
+   "contact_length": 1.57,
+   "lead_diameter": 1.28,
+   "tip_length": 1.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "BF08R_SP21X_0C3Custom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "AdTech BF08R-SP61X",
+   "matfname": "adtech_bf08r_sp61x",
+   "num_contacts": 8,
+   "contact_spacing": [
+    1.43,
+    4.43,
+    4.43,
+    4.43,
+    4.43,
+    4.43,
+    4.43
+   ],
+   "contact_length": 1.57,
+   "lead_diameter": 1.28,
+   "tip_length": 1.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "AdTech BF09R-SP61X-0BB",
+   "matfname": "adtech_bf09r_sp61x_0bb",
+   "num_contacts": 9,
+   "contact_spacing": [
+    1.43,
+    4.43,
+    4.43,
+    4.43,
+    4.43,
+    4.43,
+    4.43,
+    4.43
+   ],
+   "contact_length": 1.57,
+   "lead_diameter": 1.28,
+   "tip_length": 1.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "AdTech BF10R-SP21X",
+   "matfname": "adtech_bf10r_sp21x",
+   "num_contacts": 10,
+   "contact_spacing": [
+    1.43,
+    3.93,
+    3.93,
+    3.93,
+    3.93,
+    3.93,
+    3.93,
+    3.93,
+    3.93
+   ],
+   "contact_length": 1.57,
+   "lead_diameter": 1.28,
+   "tip_length": 1.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "BF10R_SP21X_0C3Custom",
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "AdTech BF12R-SP21X",
+   "matfname": "adtech_bf12r_sp21x",
+   "num_contacts": 12,
+   "contact_spacing": [
+    1.43,
+    3.93,
+    3.93,
+    3.93,
+    3.93,
+    3.93,
+    3.93,
+    3.93,
+    3.93,
+    3.93,
+    3.93
+   ],
+   "contact_length": 1.57,
+   "lead_diameter": 1.28,
+   "tip_length": 1.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "BF12R_SP21X_0C3Custom",
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "AdTech BF10R-SP05X",
+   "matfname": "adtech_bf10r_sp05x",
+   "num_contacts": 10,
+   "contact_spacing": 3.43,
+   "contact_length": 1.57,
+   "lead_diameter": 1.28,
+   "tip_length": 1.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "BF10R_SP05X_0BHCustom",
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "AdTech BF12R-SP05X",
+   "matfname": "adtech_bf12r_sp05x",
+   "num_contacts": 12,
+   "contact_spacing": 3.43,
+   "contact_length": 1.57,
+   "lead_diameter": 1.28,
+   "tip_length": 1.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "BF12R_SP05X_0BHCustom",
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "AdTech RD06R-SP05X",
+   "matfname": "adtech_rd06r_sp05x",
+   "num_contacts": 6,
+   "contact_spacing": 2.71,
+   "contact_length": 2.29,
+   "lead_diameter": 0.86,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "AdTech RD08R-SP05X",
+   "matfname": "adtech_rd08r_sp05x",
+   "num_contacts": 8,
+   "contact_spacing": 2.71,
+   "contact_length": 2.29,
+   "lead_diameter": 0.86,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "AdTech RD10R-SP03X",
+   "matfname": "adtech_rd10r_sp03x",
+   "num_contacts": 10,
+   "contact_spacing": 0.71,
+   "contact_length": 2.29,
+   "lead_diameter": 0.86,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "AdTech RD10R-SP05X",
+   "matfname": "adtech_rd10r_sp05x",
+   "num_contacts": 10,
+   "contact_spacing": 2.71,
+   "contact_length": 2.29,
+   "lead_diameter": 0.86,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "AdTech RD10R-SP06X",
+   "matfname": "adtech_rd10r_sp06x",
+   "num_contacts": 10,
+   "contact_spacing": 3.71,
+   "contact_length": 2.29,
+   "lead_diameter": 0.86,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "AdTech RD10R-SP07X",
+   "matfname": "adtech_rd10r_sp07x",
+   "num_contacts": 10,
+   "contact_spacing": 4.71,
+   "contact_length": 2.29,
+   "lead_diameter": 0.86,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "AdTech RD10R-SP08X",
+   "matfname": "adtech_rd10r_sp08x",
+   "num_contacts": 10,
+   "contact_spacing": 5.71,
+   "contact_length": 2.29,
+   "lead_diameter": 0.86,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "AdTech SD06R-SP26X",
+   "matfname": "adtech_sd06r_sp26x",
+   "num_contacts": 6,
+   "contact_spacing": [
+    2.59,
+    2.59,
+    7.59,
+    7.59,
+    7.59
+   ],
+   "contact_length": 2.41,
+   "lead_diameter": 1.12,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "AdTech SD08R-SP05X",
+   "matfname": "adtech_sd08r_sp05x",
+   "num_contacts": 8,
+   "contact_spacing": 2.59,
+   "contact_length": 2.41,
+   "lead_diameter": 1.12,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "AdTech SD10R-SP05X",
+   "matfname": "adtech_sd10r_sp05x",
+   "num_contacts": 10,
+   "contact_spacing": 2.59,
+   "contact_length": 2.41,
+   "lead_diameter": 1.12,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "AdTech SD10R-SP05X Choi",
+   "matfname": "adtech_sd10r_sp05x_choi",
+   "num_contacts": 10,
+   "contact_spacing": 2.4,
+   "contact_length": 2.4,
+   "lead_diameter": 1.1,
+   "tip_length": 1.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "AdTech SD14R-SP05X",
+   "matfname": "adtech_sd14r_sp05x",
+   "num_contacts": 14,
+   "contact_spacing": 2.59,
+   "contact_length": 2.41,
+   "lead_diameter": 1.12,
+   "tip_length": 2.0,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": false,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "ELAINE Rat Electrode",
+   "matfname": "elaine_rat_electrode",
+   "num_contacts": 1,
+   "contact_spacing": 0.0,
+   "contact_length": 0.0,
+   "lead_diameter": 0.225,
+   "tip_length": 0.1125,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "MicroProbesRodentElectrodeCustom",
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "FHC WU Rat Electrode",
+   "matfname": "fhc_wu_rat_electrode",
+   "num_contacts": 1,
+   "contact_spacing": 0.0,
+   "contact_length": 0.0,
+   "lead_diameter": 0.125,
+   "tip_length": 0.25,
+   "contact_diameter": null,
+   "tip_diameter": null,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  },
+  {
+   "elmodel": "MicroProbes SNEX-100",
+   "matfname": "microprobes_snex_100",
+   "num_contacts": 2,
+   "contact_spacing": 0.5,
+   "contact_length": 0.25,
+   "lead_diameter": 0.411,
+   "tip_length": 0.25,
+   "contact_diameter": 0.33,
+   "tip_diameter": 0.1,
+   "gap_diameter": 0.14,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": "MicroProbesSNEX100Custom",
+   "leaddbs3": false
+  },
+  {
+   "elmodel": "SmartFlow Cannula NGS-NC-06",
+   "matfname": "smartflow_ngs-nc-06",
+   "num_contacts": 2,
+   "contact_spacing": 0.0,
+   "contact_length": 10.0,
+   "lead_diameter": 1.65,
+   "tip_length": 3.0,
+   "contact_diameter": 0.27,
+   "tip_diameter": 0.2,
+   "gap_diameter": null,
+   "directional": false,
+   "tip_is_contact": true,
+   "marker_position": null,
+   "levels": null,
+   "diode_solver": null,
+   "ossdbs_name": null,
+   "leaddbs3": true
+  }
+ ],
+ "list_models": [
+  "Medtronic 3389",
+  "Medtronic 3387",
+  "Medtronic 3391",
+  "Medtronic B33005",
+  "Medtronic B33015",
+  "Boston Scientific Vercise",
+  "Boston Scientific Vercise Directed",
+  "Boston Scientific Vercise Cartesia HX",
+  "Boston Scientific Vercise Cartesia X",
+  "Abbott ActiveTip (6146-6149)",
+  "Abbott ActiveTip (6142-6145)",
+  "Abbott Directed 6172 (short)",
+  "Abbott Directed 6173 (long)",
+  "PINS Medical L301",
+  "PINS Medical L302",
+  "PINS Medical L303",
+  "SceneRay SR1200",
+  "SceneRay SR1202",
+  "SceneRay SR1210",
+  "SceneRay SR1211",
+  "SceneRay SR1212",
+  "SceneRay SR1242",
+  "NeuroPace DL-344-3.5",
+  "NeuroPace DL-344-10",
+  "NeuroPace DL-330-3.5",
+  "NeuroPace DL-330-10",
+  "Aleva directSTIM Directed",
+  "NuMed Mini Lead",
+  "DIXI D08-05AM",
+  "DIXI D08-08AM",
+  "DIXI D08-10AM",
+  "DIXI D08-12AM",
+  "DIXI D08-15AM",
+  "DIXI D08-18AM",
+  "DIXI D08-05AT",
+  "DIXI D08-08AT",
+  "DIXI D08-10AT",
+  "DIXI D08-12AT",
+  "DIXI D08-15AT",
+  "DIXI D08-18AT",
+  "DIXI D08-15CM",
+  "DIXI D08-18CM",
+  "DIXI D08-15BM",
+  "DIXI MM08-09A33",
+  "DIXI MM08-09A40",
+  "DIXI MM08-09A51",
+  "DIXI MM08-06B33",
+  "DIXI MM08-06B40",
+  "DIXI MM08-06B51",
+  "DIXI MM08-08L27",
+  "DIXI MM08-12L41",
+  "PMT 2102-04-091",
+  "PMT 2102-06-091",
+  "PMT 2102-08-091",
+  "PMT 2102-10-091",
+  "PMT 2102-12-091",
+  "PMT 2102-14-091",
+  "PMT 2102-16-091",
+  "PMT 2102-16-092",
+  "PMT 2102-16-093",
+  "PMT 2102-16-131",
+  "PMT 2102-16-142",
+  "PMT 2102-08-094",
+  "PMT 2102-10-094",
+  "PMT 2102-12-094",
+  "PMT 2102-14-094",
+  "PMT 2102-16-094",
+  "SDE-08 S8",
+  "SDE-08 S10",
+  "SDE-08 S12",
+  "SDE-08 S14",
+  "SDE-08 S16",
+  "SDE-08 S8 Legacy",
+  "SDE-08 S10 Legacy",
+  "SDE-08 S12 Legacy",
+  "SDE-08 S16 Legacy",
+  "2069-EPC-05C-35",
+  "2069-EPC-15C-35",
+  "AdTech BF08R-SP05X",
+  "AdTech BF08R-SP21X",
+  "AdTech BF08R-SP61X",
+  "AdTech BF09R-SP61X-0BB",
+  "AdTech BF10R-SP21X",
+  "AdTech BF12R-SP21X",
+  "AdTech BF10R-SP05X",
+  "AdTech BF12R-SP05X",
+  "AdTech RD06R-SP05X",
+  "AdTech RD08R-SP05X",
+  "AdTech RD10R-SP03X",
+  "AdTech RD10R-SP05X",
+  "AdTech RD10R-SP06X",
+  "AdTech RD10R-SP07X",
+  "AdTech RD10R-SP08X",
+  "AdTech SD06R-SP26X",
+  "AdTech SD08R-SP05X",
+  "AdTech SD10R-SP05X",
+  "AdTech SD10R-SP05X Choi",
+  "AdTech SD14R-SP05X",
+  "ELAINE Rat Electrode",
+  "FHC WU Rat Electrode",
+  "MicroProbes SNEX-100",
+  "SmartFlow Cannula NGS-NC-06"
+ ],
+ "template_geometry": {
+  "medtronic_3389": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     2.25
+    ],
+    [
+     0.0,
+     0.0,
+     4.25
+    ],
+    [
+     0.0,
+     0.0,
+     6.25
+    ],
+    [
+     0.0,
+     0.0,
+     8.25
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    2.25
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    8.25
+   ],
+   "x_position": [
+    0.635,
+    0.0,
+    2.25
+   ],
+   "y_position": [
+    0.0,
+    0.635,
+    2.25
+   ]
+  },
+  "medtronic_3387": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     2.25
+    ],
+    [
+     0.0,
+     0.0,
+     5.25
+    ],
+    [
+     0.0,
+     0.0,
+     8.25
+    ],
+    [
+     0.0,
+     0.0,
+     11.25
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    2.25
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.25
+   ],
+   "x_position": [
+    0.635,
+    0.0,
+    2.25
+   ],
+   "y_position": [
+    0.0,
+    0.635,
+    2.25
+   ]
+  },
+  "medtronic_3391": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     3.0
+    ],
+    [
+     0.0,
+     0.0,
+     10.0
+    ],
+    [
+     0.0,
+     0.0,
+     17.0
+    ],
+    [
+     0.0,
+     0.0,
+     24.0
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    3.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    24.0
+   ],
+   "x_position": [
+    0.635,
+    0.0,
+    3.0
+   ],
+   "y_position": [
+    0.0,
+    0.635,
+    3.0
+   ]
+  },
+  "medtronic_b33005": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.75
+    ],
+    [
+     0.0,
+     0.68,
+     3.75
+    ],
+    [
+     -0.588897274573,
+     -0.34,
+     3.75
+    ],
+    [
+     0.588897274573,
+     -0.34,
+     3.75
+    ],
+    [
+     0.0,
+     0.68,
+     5.75
+    ],
+    [
+     -0.588897274573,
+     -0.34,
+     5.75
+    ],
+    [
+     0.588897274573,
+     -0.34,
+     5.75
+    ],
+    [
+     0.0,
+     0.0,
+     7.75
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.75
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    7.75
+   ],
+   "x_position": [
+    0.68,
+    0.0,
+    1.75
+   ],
+   "y_position": [
+    0.0,
+    0.68,
+    1.75
+   ]
+  },
+  "medtronic_b33015": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.75
+    ],
+    [
+     0.0,
+     0.68,
+     4.75
+    ],
+    [
+     -0.588897274573,
+     -0.34,
+     4.75
+    ],
+    [
+     0.588897274573,
+     -0.34,
+     4.75
+    ],
+    [
+     0.0,
+     0.68,
+     7.75
+    ],
+    [
+     -0.588897274573,
+     -0.34,
+     7.75
+    ],
+    [
+     0.588897274573,
+     -0.34,
+     7.75
+    ],
+    [
+     0.0,
+     0.0,
+     10.75
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.75
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    10.75
+   ],
+   "x_position": [
+    0.68,
+    0.0,
+    1.75
+   ],
+   "y_position": [
+    0.0,
+    0.68,
+    1.75
+   ]
+  },
+  "boston_vercise": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.85
+    ],
+    [
+     0.0,
+     0.0,
+     3.85
+    ],
+    [
+     0.0,
+     0.0,
+     5.85
+    ],
+    [
+     0.0,
+     0.0,
+     7.85
+    ],
+    [
+     0.0,
+     0.0,
+     9.85
+    ],
+    [
+     0.0,
+     0.0,
+     11.85
+    ],
+    [
+     0.0,
+     0.0,
+     13.85
+    ],
+    [
+     0.0,
+     0.0,
+     15.85
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.85
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    7.85
+   ],
+   "x_position": [
+    0.65,
+    0.0,
+    1.85
+   ],
+   "y_position": [
+    0.0,
+    0.65,
+    1.85
+   ]
+  },
+  "boston_vercise_directed": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     0.75
+    ],
+    [
+     0.0,
+     0.65,
+     2.75
+    ],
+    [
+     -0.5629165124598852,
+     -0.32499999999999996,
+     2.75
+    ],
+    [
+     0.5629165124598852,
+     -0.32499999999999996,
+     2.75
+    ],
+    [
+     0.0,
+     0.65,
+     4.75
+    ],
+    [
+     -0.5629165124598852,
+     -0.32499999999999996,
+     4.75
+    ],
+    [
+     0.5629165124598852,
+     -0.32499999999999996,
+     4.75
+    ],
+    [
+     0.0,
+     0.0,
+     6.75
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    0.75
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    6.75
+   ],
+   "x_position": [
+    0.65,
+    0.0,
+    0.75
+   ],
+   "y_position": [
+    0.0,
+    0.65,
+    0.75
+   ]
+  },
+  "boston_vercise_cartesia_hx": {
+   "coords_mm": [
+    [
+     0.5629165124598852,
+     -0.32499999999999996,
+     1.85
+    ],
+    [
+     0.0,
+     0.65,
+     1.85
+    ],
+    [
+     -0.5629165124598852,
+     -0.32499999999999996,
+     1.85
+    ],
+    [
+     0.5629165124598852,
+     -0.32499999999999996,
+     3.85
+    ],
+    [
+     0.0,
+     0.65,
+     3.85
+    ],
+    [
+     -0.5629165124598852,
+     -0.32499999999999996,
+     3.85
+    ],
+    [
+     0.5629165124598852,
+     -0.32499999999999996,
+     5.85
+    ],
+    [
+     0.0,
+     0.65,
+     5.85
+    ],
+    [
+     -0.5629165124598852,
+     -0.32499999999999996,
+     5.85
+    ],
+    [
+     0.5629165124598852,
+     -0.32499999999999996,
+     7.85
+    ],
+    [
+     0.0,
+     0.65,
+     7.85
+    ],
+    [
+     -0.5629165124598852,
+     -0.32499999999999996,
+     7.85
+    ],
+    [
+     0.0,
+     0.0,
+     9.85
+    ],
+    [
+     0.0,
+     0.0,
+     11.85
+    ],
+    [
+     0.0,
+     0.0,
+     13.85
+    ],
+    [
+     0.0,
+     0.0,
+     15.85
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.85
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    7.85
+   ],
+   "x_position": [
+    0.65,
+    0.0,
+    1.85
+   ],
+   "y_position": [
+    0.0,
+    0.65,
+    1.85
+   ]
+  },
+  "boston_vercise_cartesia_x": {
+   "coords_mm": [
+    [
+     0.5629165124598852,
+     -0.32499999999999996,
+     1.85
+    ],
+    [
+     0.0,
+     0.65,
+     1.85
+    ],
+    [
+     -0.5629165124598852,
+     -0.32499999999999996,
+     1.85
+    ],
+    [
+     0.5629165124598852,
+     -0.32499999999999996,
+     3.85
+    ],
+    [
+     0.0,
+     0.65,
+     3.85
+    ],
+    [
+     -0.5629165124598852,
+     -0.32499999999999996,
+     3.85
+    ],
+    [
+     0.5629165124598852,
+     -0.32499999999999996,
+     5.85
+    ],
+    [
+     0.0,
+     0.65,
+     5.85
+    ],
+    [
+     -0.5629165124598852,
+     -0.32499999999999996,
+     5.85
+    ],
+    [
+     0.5629165124598852,
+     -0.32499999999999996,
+     7.85
+    ],
+    [
+     0.0,
+     0.65,
+     7.85
+    ],
+    [
+     -0.5629165124598852,
+     -0.32499999999999996,
+     7.85
+    ],
+    [
+     0.5629165124598852,
+     -0.32499999999999996,
+     9.85
+    ],
+    [
+     0.0,
+     0.65,
+     9.85
+    ],
+    [
+     -0.5629165124598852,
+     -0.32499999999999996,
+     9.85
+    ],
+    [
+     0.0,
+     0.0,
+     11.85
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.85
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    7.85
+   ],
+   "x_position": [
+    0.65,
+    0.0,
+    1.85
+   ],
+   "y_position": [
+    0.0,
+    0.65,
+    1.85
+   ]
+  },
+  "abbott_activetip_2mm": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.5
+    ],
+    [
+     0.0,
+     0.0,
+     4.25
+    ],
+    [
+     0.0,
+     0.0,
+     6.25
+    ],
+    [
+     0.0,
+     0.0,
+     8.25
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.5
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    8.25
+   ],
+   "x_position": [
+    0.7,
+    0.0,
+    1.5
+   ],
+   "y_position": [
+    0.0,
+    0.7,
+    1.5
+   ]
+  },
+  "abbott_activetip_3mm": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.5
+    ],
+    [
+     0.0,
+     0.0,
+     5.25
+    ],
+    [
+     0.0,
+     0.0,
+     8.25
+    ],
+    [
+     0.0,
+     0.0,
+     11.25
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.5
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.25
+   ],
+   "x_position": [
+    0.7,
+    0.0,
+    1.5
+   ],
+   "y_position": [
+    0.0,
+    0.7,
+    1.5
+   ]
+  },
+  "abbott_directed_05": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.75
+    ],
+    [
+     0.0,
+     0.635,
+     3.75
+    ],
+    [
+     0.5499261314031186,
+     -0.31749999999999995,
+     3.75
+    ],
+    [
+     -0.5499261314031186,
+     -0.31749999999999995,
+     3.75
+    ],
+    [
+     0.0,
+     0.635,
+     5.75
+    ],
+    [
+     0.5499261314031186,
+     -0.31749999999999995,
+     5.75
+    ],
+    [
+     -0.5499261314031186,
+     -0.31749999999999995,
+     5.75
+    ],
+    [
+     0.0,
+     0.0,
+     7.75
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.75
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    7.75
+   ],
+   "x_position": [
+    0.635,
+    0.0,
+    1.75
+   ],
+   "y_position": [
+    0.0,
+    0.635,
+    1.75
+   ]
+  },
+  "abbott_directed_15": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.75
+    ],
+    [
+     0.0,
+     0.635,
+     4.75
+    ],
+    [
+     0.5499261314031186,
+     -0.31749999999999995,
+     4.75
+    ],
+    [
+     -0.5499261314031186,
+     -0.31749999999999995,
+     4.75
+    ],
+    [
+     0.0,
+     0.635,
+     7.75
+    ],
+    [
+     0.5499261314031186,
+     -0.31749999999999995,
+     7.75
+    ],
+    [
+     -0.5499261314031186,
+     -0.31749999999999995,
+     7.75
+    ],
+    [
+     0.0,
+     0.0,
+     10.75
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.75
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    10.75
+   ],
+   "x_position": [
+    0.635,
+    0.0,
+    1.75
+   ],
+   "y_position": [
+    0.0,
+    0.635,
+    1.75
+   ]
+  },
+  "pins_l301": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     2.25
+    ],
+    [
+     0.0,
+     0.0,
+     4.25
+    ],
+    [
+     0.0,
+     0.0,
+     6.25
+    ],
+    [
+     0.0,
+     0.0,
+     8.25
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    2.25
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    8.25
+   ],
+   "x_position": [
+    0.65,
+    0.0,
+    2.25
+   ],
+   "y_position": [
+    0.0,
+    0.65,
+    2.25
+   ]
+  },
+  "pins_l302": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     2.25
+    ],
+    [
+     0.0,
+     0.0,
+     5.25
+    ],
+    [
+     0.0,
+     0.0,
+     8.25
+    ],
+    [
+     0.0,
+     0.0,
+     11.25
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    2.25
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.25
+   ],
+   "x_position": [
+    0.65,
+    0.0,
+    2.25
+   ],
+   "y_position": [
+    0.0,
+    0.65,
+    2.25
+   ]
+  },
+  "pins_l303": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     3.0
+    ],
+    [
+     0.0,
+     0.0,
+     10.0
+    ],
+    [
+     0.0,
+     0.0,
+     17.0
+    ],
+    [
+     0.0,
+     0.0,
+     24.0
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    3.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    24.0
+   ],
+   "x_position": [
+    0.65,
+    0.0,
+    3.0
+   ],
+   "y_position": [
+    0.0,
+    0.65,
+    3.0
+   ]
+  },
+  "sceneray_sr1200": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     2.25
+    ],
+    [
+     0.0,
+     0.0,
+     4.25
+    ],
+    [
+     0.0,
+     0.0,
+     6.25
+    ],
+    [
+     0.0,
+     0.0,
+     8.25
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    2.25
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    8.25
+   ],
+   "x_position": [
+    0.635,
+    0.0,
+    2.25
+   ],
+   "y_position": [
+    0.0,
+    0.635,
+    2.25
+   ]
+  },
+  "sceneray_sr1202": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     2.25
+    ],
+    [
+     0.0,
+     0.0,
+     4.25
+    ],
+    [
+     0.0,
+     0.0,
+     6.25
+    ],
+    [
+     0.0,
+     0.0,
+     8.25
+    ],
+    [
+     0.0,
+     0.0,
+     10.25
+    ],
+    [
+     0.0,
+     0.0,
+     12.25
+    ],
+    [
+     0.0,
+     0.0,
+     14.25
+    ],
+    [
+     0.0,
+     0.0,
+     16.25
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    2.25
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    16.25
+   ],
+   "x_position": [
+    0.635,
+    0.0,
+    2.25
+   ],
+   "y_position": [
+    0.0,
+    0.635,
+    2.25
+   ]
+  },
+  "sceneray_sr1210": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     2.25
+    ],
+    [
+     0.0,
+     0.0,
+     5.25
+    ],
+    [
+     0.0,
+     0.0,
+     8.25
+    ],
+    [
+     0.0,
+     0.0,
+     11.25
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    2.25
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.25
+   ],
+   "x_position": [
+    0.635,
+    0.0,
+    2.25
+   ],
+   "y_position": [
+    0.0,
+    0.635,
+    2.25
+   ]
+  },
+  "sceneray_sr1211": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     2.25
+    ],
+    [
+     0.0,
+     0.0,
+     4.75
+    ],
+    [
+     0.0,
+     0.0,
+     7.25
+    ],
+    [
+     0.0,
+     0.0,
+     9.75
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    2.25
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    9.75
+   ],
+   "x_position": [
+    0.635,
+    0.0,
+    2.25
+   ],
+   "y_position": [
+    0.0,
+    0.635,
+    2.25
+   ]
+  },
+  "sceneray_sr1212": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     2.25
+    ],
+    [
+     0.0,
+     0.0,
+     5.25
+    ],
+    [
+     0.0,
+     0.0,
+     8.25
+    ],
+    [
+     0.0,
+     0.0,
+     11.25
+    ],
+    [
+     0.0,
+     0.0,
+     14.25
+    ],
+    [
+     0.0,
+     0.0,
+     17.25
+    ],
+    [
+     0.0,
+     0.0,
+     20.25
+    ],
+    [
+     0.0,
+     0.0,
+     23.25
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    2.25
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    23.25
+   ],
+   "x_position": [
+    0.635,
+    0.0,
+    2.25
+   ],
+   "y_position": [
+    0.0,
+    0.635,
+    2.25
+   ]
+  },
+  "sceneray_sr1242": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     3.0
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    3.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    22.0
+   ],
+   "x_position": [
+    0.635,
+    0.0,
+    3.0
+   ],
+   "y_position": [
+    0.0,
+    0.635,
+    3.0
+   ]
+  },
+  "neuropace_dl_344_35": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     2.1
+    ],
+    [
+     0.0,
+     0.0,
+     5.6
+    ],
+    [
+     0.0,
+     0.0,
+     9.1
+    ],
+    [
+     0.0,
+     0.0,
+     12.6
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    2.1
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    12.6
+   ],
+   "x_position": [
+    0.635,
+    0.0,
+    2.1
+   ],
+   "y_position": [
+    0.0,
+    0.635,
+    2.1
+   ]
+  },
+  "neuropace_dl_344_10": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     2.1
+    ],
+    [
+     0.0,
+     0.0,
+     12.1
+    ],
+    [
+     0.0,
+     0.0,
+     22.1
+    ],
+    [
+     0.0,
+     0.0,
+     32.1
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    2.1
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    32.1
+   ],
+   "x_position": [
+    0.635,
+    0.0,
+    2.1
+   ],
+   "y_position": [
+    0.0,
+    0.635,
+    2.1
+   ]
+  },
+  "neuropace_dl_330_35": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     2.1
+    ],
+    [
+     0.0,
+     0.0,
+     5.6
+    ],
+    [
+     0.0,
+     0.0,
+     9.1
+    ],
+    [
+     0.0,
+     0.0,
+     12.6
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    2.1
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    12.6
+   ],
+   "x_position": [
+    0.635,
+    0.0,
+    2.1
+   ],
+   "y_position": [
+    0.0,
+    0.635,
+    2.1
+   ]
+  },
+  "neuropace_dl_330_10": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     2.1
+    ],
+    [
+     0.0,
+     0.0,
+     12.1
+    ],
+    [
+     0.0,
+     0.0,
+     22.1
+    ],
+    [
+     0.0,
+     0.0,
+     32.1
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    2.1
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    32.1
+   ],
+   "x_position": [
+    0.635,
+    0.0,
+    2.1
+   ],
+   "y_position": [
+    0.0,
+    0.635,
+    2.1
+   ]
+  },
+  "aleva_directstim_directed": {
+   "coords_mm": [
+    [
+     -0.606217782649,
+     -0.35,
+     1.82
+    ],
+    [
+     0.0,
+     0.7,
+     1.82
+    ],
+    [
+     0.606217782649,
+     -0.35,
+     1.82
+    ],
+    [
+     -0.606217782649,
+     -0.35,
+     3.82
+    ],
+    [
+     0.0,
+     0.7,
+     3.82
+    ],
+    [
+     0.606217782649,
+     -0.35,
+     3.82
+    ],
+    [
+     -0.606217782649,
+     -0.35,
+     5.82
+    ],
+    [
+     0.0,
+     0.7,
+     5.82
+    ],
+    [
+     0.606217782649,
+     -0.35,
+     5.82
+    ],
+    [
+     -0.606217782649,
+     -0.35,
+     7.82
+    ],
+    [
+     0.0,
+     0.7,
+     7.82
+    ],
+    [
+     0.606217782649,
+     -0.35,
+     7.82
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.82
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    7.82
+   ],
+   "x_position": [
+    0.7,
+    0.0,
+    1.82
+   ],
+   "y_position": [
+    0.0,
+    0.7,
+    1.82
+   ]
+  },
+  "numed_minilead": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     0.75
+    ],
+    [
+     0.0,
+     0.0,
+     1.75
+    ],
+    [
+     0.0,
+     0.0,
+     2.75
+    ],
+    [
+     0.0,
+     0.0,
+     3.75
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    0.75
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    3.75
+   ],
+   "x_position": [
+    0.3125,
+    0.0,
+    0.75
+   ],
+   "y_position": [
+    0.0,
+    0.3125,
+    0.75
+   ]
+  },
+  "dixi_d08_05am": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "dixi_d08_08am": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "dixi_d08_10am": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ],
+    [
+     0.0,
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     0.0,
+     32.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "dixi_d08_12am": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ],
+    [
+     0.0,
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     0.0,
+     32.5
+    ],
+    [
+     0.0,
+     0.0,
+     36.0
+    ],
+    [
+     0.0,
+     0.0,
+     39.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "dixi_d08_15am": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ],
+    [
+     0.0,
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     0.0,
+     32.5
+    ],
+    [
+     0.0,
+     0.0,
+     36.0
+    ],
+    [
+     0.0,
+     0.0,
+     39.5
+    ],
+    [
+     0.0,
+     0.0,
+     43.0
+    ],
+    [
+     0.0,
+     0.0,
+     46.5
+    ],
+    [
+     0.0,
+     0.0,
+     50.0
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "dixi_d08_18am": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ],
+    [
+     0.0,
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     0.0,
+     32.5
+    ],
+    [
+     0.0,
+     0.0,
+     36.0
+    ],
+    [
+     0.0,
+     0.0,
+     39.5
+    ],
+    [
+     0.0,
+     0.0,
+     43.0
+    ],
+    [
+     0.0,
+     0.0,
+     46.5
+    ],
+    [
+     0.0,
+     0.0,
+     50.0
+    ],
+    [
+     0.0,
+     0.0,
+     53.5
+    ],
+    [
+     0.0,
+     0.0,
+     57.0
+    ],
+    [
+     0.0,
+     0.0,
+     60.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "dixi_d08_05at": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "dixi_d08_08at": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "dixi_d08_10at": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ],
+    [
+     0.0,
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     0.0,
+     32.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "dixi_d08_12at": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ],
+    [
+     0.0,
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     0.0,
+     32.5
+    ],
+    [
+     0.0,
+     0.0,
+     36.0
+    ],
+    [
+     0.0,
+     0.0,
+     39.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "dixi_d08_15at": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ],
+    [
+     0.0,
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     0.0,
+     32.5
+    ],
+    [
+     0.0,
+     0.0,
+     36.0
+    ],
+    [
+     0.0,
+     0.0,
+     39.5
+    ],
+    [
+     0.0,
+     0.0,
+     43.0
+    ],
+    [
+     0.0,
+     0.0,
+     46.5
+    ],
+    [
+     0.0,
+     0.0,
+     50.0
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "dixi_d08_18at": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ],
+    [
+     0.0,
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     0.0,
+     32.5
+    ],
+    [
+     0.0,
+     0.0,
+     36.0
+    ],
+    [
+     0.0,
+     0.0,
+     39.5
+    ],
+    [
+     0.0,
+     0.0,
+     43.0
+    ],
+    [
+     0.0,
+     0.0,
+     46.5
+    ],
+    [
+     0.0,
+     0.0,
+     50.0
+    ],
+    [
+     0.0,
+     0.0,
+     53.5
+    ],
+    [
+     0.0,
+     0.0,
+     57.0
+    ],
+    [
+     0.0,
+     0.0,
+     60.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "dixi_d08_15cm": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     28.0
+    ],
+    [
+     0.0,
+     0.0,
+     31.5
+    ],
+    [
+     0.0,
+     0.0,
+     35.0
+    ],
+    [
+     0.0,
+     0.0,
+     38.5
+    ],
+    [
+     0.0,
+     0.0,
+     42.0
+    ],
+    [
+     0.0,
+     0.0,
+     55.0
+    ],
+    [
+     0.0,
+     0.0,
+     58.5
+    ],
+    [
+     0.0,
+     0.0,
+     62.0
+    ],
+    [
+     0.0,
+     0.0,
+     65.5
+    ],
+    [
+     0.0,
+     0.0,
+     69.0
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "dixi_d08_18cm": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     31.5
+    ],
+    [
+     0.0,
+     0.0,
+     35.0
+    ],
+    [
+     0.0,
+     0.0,
+     38.5
+    ],
+    [
+     0.0,
+     0.0,
+     42.0
+    ],
+    [
+     0.0,
+     0.0,
+     45.5
+    ],
+    [
+     0.0,
+     0.0,
+     49.0
+    ],
+    [
+     0.0,
+     0.0,
+     62.0
+    ],
+    [
+     0.0,
+     0.0,
+     65.5
+    ],
+    [
+     0.0,
+     0.0,
+     69.0
+    ],
+    [
+     0.0,
+     0.0,
+     72.5
+    ],
+    [
+     0.0,
+     0.0,
+     76.0
+    ],
+    [
+     0.0,
+     0.0,
+     79.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "dixi_d08_15bm": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     24.0
+    ],
+    [
+     0.0,
+     0.0,
+     27.5
+    ],
+    [
+     0.0,
+     0.0,
+     31.0
+    ],
+    [
+     0.0,
+     0.0,
+     34.5
+    ],
+    [
+     0.0,
+     0.0,
+     38.0
+    ],
+    [
+     0.0,
+     0.0,
+     47.0
+    ],
+    [
+     0.0,
+     0.0,
+     50.5
+    ],
+    [
+     0.0,
+     0.0,
+     54.0
+    ],
+    [
+     0.0,
+     0.0,
+     57.5
+    ],
+    [
+     0.0,
+     0.0,
+     61.0
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "dixi_mm08_09a33": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.9
+    ],
+    [
+     0.0,
+     0.0,
+     8.8
+    ],
+    [
+     0.0,
+     0.0,
+     12.7
+    ],
+    [
+     0.0,
+     0.0,
+     16.6
+    ],
+    [
+     0.0,
+     0.0,
+     20.5
+    ],
+    [
+     0.0,
+     0.0,
+     24.4
+    ],
+    [
+     0.0,
+     0.0,
+     28.3
+    ],
+    [
+     0.0,
+     0.0,
+     32.2
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    12.7
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "dixi_mm08_09a40": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     5.8
+    ],
+    [
+     0.0,
+     0.0,
+     10.6
+    ],
+    [
+     0.0,
+     0.0,
+     15.4
+    ],
+    [
+     0.0,
+     0.0,
+     20.2
+    ],
+    [
+     0.0,
+     0.0,
+     25.0
+    ],
+    [
+     0.0,
+     0.0,
+     29.8
+    ],
+    [
+     0.0,
+     0.0,
+     34.6
+    ],
+    [
+     0.0,
+     0.0,
+     39.4
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    15.4
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "dixi_mm08_09a51": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     7.1
+    ],
+    [
+     0.0,
+     0.0,
+     13.2
+    ],
+    [
+     0.0,
+     0.0,
+     19.3
+    ],
+    [
+     0.0,
+     0.0,
+     25.4
+    ],
+    [
+     0.0,
+     0.0,
+     31.5
+    ],
+    [
+     0.0,
+     0.0,
+     37.6
+    ],
+    [
+     0.0,
+     0.0,
+     43.7
+    ],
+    [
+     0.0,
+     0.0,
+     49.8
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    19.3
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "dixi_mm08_06b33": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     5.0
+    ],
+    [
+     0.0,
+     0.0,
+     9.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.0
+    ],
+    [
+     0.0,
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     0.0,
+     33.0
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    25.0
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "dixi_mm08_06b40": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     5.0
+    ],
+    [
+     0.0,
+     0.0,
+     9.0
+    ],
+    [
+     0.0,
+     0.0,
+     33.0
+    ],
+    [
+     0.0,
+     0.0,
+     37.0
+    ],
+    [
+     0.0,
+     0.0,
+     41.0
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    33.0
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "dixi_mm08_06b51": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     5.0
+    ],
+    [
+     0.0,
+     0.0,
+     9.0
+    ],
+    [
+     0.0,
+     0.0,
+     41.0
+    ],
+    [
+     0.0,
+     0.0,
+     45.0
+    ],
+    [
+     0.0,
+     0.0,
+     49.0
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    41.0
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "dixi_mm08_08l27": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "dixi_mm08_12l41": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ],
+    [
+     0.0,
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     0.0,
+     32.5
+    ],
+    [
+     0.0,
+     0.0,
+     36.0
+    ],
+    [
+     0.0,
+     0.0,
+     39.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "pmt_2102_04_091": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "pmt_2102_06_091": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "pmt_2102_08_091": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "pmt_2102_10_091": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ],
+    [
+     0.0,
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     0.0,
+     32.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "pmt_2102_12_091": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ],
+    [
+     0.0,
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     0.0,
+     32.5
+    ],
+    [
+     0.0,
+     0.0,
+     36.0
+    ],
+    [
+     0.0,
+     0.0,
+     39.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "pmt_2102_14_091": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ],
+    [
+     0.0,
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     0.0,
+     32.5
+    ],
+    [
+     0.0,
+     0.0,
+     36.0
+    ],
+    [
+     0.0,
+     0.0,
+     39.5
+    ],
+    [
+     0.0,
+     0.0,
+     43.0
+    ],
+    [
+     0.0,
+     0.0,
+     46.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "pmt_2102_16_091": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ],
+    [
+     0.0,
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     0.0,
+     32.5
+    ],
+    [
+     0.0,
+     0.0,
+     36.0
+    ],
+    [
+     0.0,
+     0.0,
+     39.5
+    ],
+    [
+     0.0,
+     0.0,
+     43.0
+    ],
+    [
+     0.0,
+     0.0,
+     46.5
+    ],
+    [
+     0.0,
+     0.0,
+     50.0
+    ],
+    [
+     0.0,
+     0.0,
+     53.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "pmt_2102_16_092": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.97
+    ],
+    [
+     0.0,
+     0.0,
+     8.94
+    ],
+    [
+     0.0,
+     0.0,
+     12.91
+    ],
+    [
+     0.0,
+     0.0,
+     16.88
+    ],
+    [
+     0.0,
+     0.0,
+     20.849999999999998
+    ],
+    [
+     0.0,
+     0.0,
+     24.82
+    ],
+    [
+     0.0,
+     0.0,
+     28.79
+    ],
+    [
+     0.0,
+     0.0,
+     32.76
+    ],
+    [
+     0.0,
+     0.0,
+     36.73
+    ],
+    [
+     0.0,
+     0.0,
+     40.699999999999996
+    ],
+    [
+     0.0,
+     0.0,
+     44.669999999999995
+    ],
+    [
+     0.0,
+     0.0,
+     48.64
+    ],
+    [
+     0.0,
+     0.0,
+     52.61
+    ],
+    [
+     0.0,
+     0.0,
+     56.58
+    ],
+    [
+     0.0,
+     0.0,
+     60.55
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    12.91
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "pmt_2102_16_093": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     5.43
+    ],
+    [
+     0.0,
+     0.0,
+     9.86
+    ],
+    [
+     0.0,
+     0.0,
+     14.29
+    ],
+    [
+     0.0,
+     0.0,
+     18.72
+    ],
+    [
+     0.0,
+     0.0,
+     23.15
+    ],
+    [
+     0.0,
+     0.0,
+     27.58
+    ],
+    [
+     0.0,
+     0.0,
+     32.01
+    ],
+    [
+     0.0,
+     0.0,
+     36.44
+    ],
+    [
+     0.0,
+     0.0,
+     40.87
+    ],
+    [
+     0.0,
+     0.0,
+     45.3
+    ],
+    [
+     0.0,
+     0.0,
+     49.73
+    ],
+    [
+     0.0,
+     0.0,
+     54.16
+    ],
+    [
+     0.0,
+     0.0,
+     58.589999999999996
+    ],
+    [
+     0.0,
+     0.0,
+     63.019999999999996
+    ],
+    [
+     0.0,
+     0.0,
+     67.44999999999999
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    14.29
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "pmt_2102_16_131": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ],
+    [
+     0.0,
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     0.0,
+     32.5
+    ],
+    [
+     0.0,
+     0.0,
+     36.0
+    ],
+    [
+     0.0,
+     0.0,
+     39.5
+    ],
+    [
+     0.0,
+     0.0,
+     43.0
+    ],
+    [
+     0.0,
+     0.0,
+     46.5
+    ],
+    [
+     0.0,
+     0.0,
+     50.0
+    ],
+    [
+     0.0,
+     0.0,
+     53.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "pmt_2102_16_142": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     6.529999999999999
+    ],
+    [
+     0.0,
+     0.0,
+     12.059999999999999
+    ],
+    [
+     0.0,
+     0.0,
+     17.589999999999996
+    ],
+    [
+     0.0,
+     0.0,
+     23.119999999999997
+    ],
+    [
+     0.0,
+     0.0,
+     28.65
+    ],
+    [
+     0.0,
+     0.0,
+     34.17999999999999
+    ],
+    [
+     0.0,
+     0.0,
+     39.709999999999994
+    ],
+    [
+     0.0,
+     0.0,
+     45.239999999999995
+    ],
+    [
+     0.0,
+     0.0,
+     50.769999999999996
+    ],
+    [
+     0.0,
+     0.0,
+     56.3
+    ],
+    [
+     0.0,
+     0.0,
+     61.82999999999999
+    ],
+    [
+     0.0,
+     0.0,
+     67.35999999999999
+    ],
+    [
+     0.0,
+     0.0,
+     72.88999999999999
+    ],
+    [
+     0.0,
+     0.0,
+     78.41999999999999
+    ],
+    [
+     0.0,
+     0.0,
+     83.94999999999999
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    17.589999999999996
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "pmt_2102_08_094": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "pmt_2102_10_094": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ],
+    [
+     0.0,
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     0.0,
+     32.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "pmt_2102_12_094": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ],
+    [
+     0.0,
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     0.0,
+     32.5
+    ],
+    [
+     0.0,
+     0.0,
+     36.0
+    ],
+    [
+     0.0,
+     0.0,
+     39.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "pmt_2102_14_094": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ],
+    [
+     0.0,
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     0.0,
+     32.5
+    ],
+    [
+     0.0,
+     0.0,
+     36.0
+    ],
+    [
+     0.0,
+     0.0,
+     39.5
+    ],
+    [
+     0.0,
+     0.0,
+     43.0
+    ],
+    [
+     0.0,
+     0.0,
+     46.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "pmt_2102_16_094": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ],
+    [
+     0.0,
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     0.0,
+     32.5
+    ],
+    [
+     0.0,
+     0.0,
+     36.0
+    ],
+    [
+     0.0,
+     0.0,
+     39.5
+    ],
+    [
+     0.0,
+     0.0,
+     43.0
+    ],
+    [
+     0.0,
+     0.0,
+     46.5
+    ],
+    [
+     0.0,
+     0.0,
+     50.0
+    ],
+    [
+     0.0,
+     0.0,
+     53.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "sde_08_s8": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "sde_08_s10": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ],
+    [
+     0.0,
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     0.0,
+     32.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "sde_08_s12": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ],
+    [
+     0.0,
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     0.0,
+     32.5
+    ],
+    [
+     0.0,
+     0.0,
+     36.0
+    ],
+    [
+     0.0,
+     0.0,
+     39.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "sde_08_s14": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ],
+    [
+     0.0,
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     0.0,
+     32.5
+    ],
+    [
+     0.0,
+     0.0,
+     36.0
+    ],
+    [
+     0.0,
+     0.0,
+     39.5
+    ],
+    [
+     0.0,
+     0.0,
+     43.0
+    ],
+    [
+     0.0,
+     0.0,
+     46.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "sde_08_s16": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ],
+    [
+     0.0,
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     0.0,
+     32.5
+    ],
+    [
+     0.0,
+     0.0,
+     36.0
+    ],
+    [
+     0.0,
+     0.0,
+     39.5
+    ],
+    [
+     0.0,
+     0.0,
+     43.0
+    ],
+    [
+     0.0,
+     0.0,
+     46.5
+    ],
+    [
+     0.0,
+     0.0,
+     50.0
+    ],
+    [
+     0.0,
+     0.0,
+     53.5
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "sde_08_s8_legacy": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     2.5
+    ],
+    [
+     0.0,
+     0.0,
+     6.0
+    ],
+    [
+     0.0,
+     0.0,
+     9.5
+    ],
+    [
+     0.0,
+     0.0,
+     13.0
+    ],
+    [
+     0.0,
+     0.0,
+     16.5
+    ],
+    [
+     0.0,
+     0.0,
+     20.0
+    ],
+    [
+     0.0,
+     0.0,
+     23.5
+    ],
+    [
+     0.0,
+     0.0,
+     27.0
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    2.5
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    13.0
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    2.5
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    2.5
+   ]
+  },
+  "sde_08_s10_legacy": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     2.5
+    ],
+    [
+     0.0,
+     0.0,
+     6.0
+    ],
+    [
+     0.0,
+     0.0,
+     9.5
+    ],
+    [
+     0.0,
+     0.0,
+     13.0
+    ],
+    [
+     0.0,
+     0.0,
+     16.5
+    ],
+    [
+     0.0,
+     0.0,
+     20.0
+    ],
+    [
+     0.0,
+     0.0,
+     23.5
+    ],
+    [
+     0.0,
+     0.0,
+     27.0
+    ],
+    [
+     0.0,
+     0.0,
+     30.5
+    ],
+    [
+     0.0,
+     0.0,
+     34.0
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    2.5
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    13.0
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    2.5
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    2.5
+   ]
+  },
+  "sde_08_s12_legacy": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     2.5
+    ],
+    [
+     0.0,
+     0.0,
+     6.0
+    ],
+    [
+     0.0,
+     0.0,
+     9.5
+    ],
+    [
+     0.0,
+     0.0,
+     13.0
+    ],
+    [
+     0.0,
+     0.0,
+     16.5
+    ],
+    [
+     0.0,
+     0.0,
+     20.0
+    ],
+    [
+     0.0,
+     0.0,
+     23.5
+    ],
+    [
+     0.0,
+     0.0,
+     27.0
+    ],
+    [
+     0.0,
+     0.0,
+     30.5
+    ],
+    [
+     0.0,
+     0.0,
+     34.0
+    ],
+    [
+     0.0,
+     0.0,
+     37.5
+    ],
+    [
+     0.0,
+     0.0,
+     41.0
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    2.5
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    13.0
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    2.5
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    2.5
+   ]
+  },
+  "sde_08_s16_legacy": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     2.5
+    ],
+    [
+     0.0,
+     0.0,
+     6.0
+    ],
+    [
+     0.0,
+     0.0,
+     9.5
+    ],
+    [
+     0.0,
+     0.0,
+     13.0
+    ],
+    [
+     0.0,
+     0.0,
+     16.5
+    ],
+    [
+     0.0,
+     0.0,
+     20.0
+    ],
+    [
+     0.0,
+     0.0,
+     23.5
+    ],
+    [
+     0.0,
+     0.0,
+     27.0
+    ],
+    [
+     0.0,
+     0.0,
+     30.5
+    ],
+    [
+     0.0,
+     0.0,
+     34.0
+    ],
+    [
+     0.0,
+     0.0,
+     37.5
+    ],
+    [
+     0.0,
+     0.0,
+     41.0
+    ],
+    [
+     0.0,
+     0.0,
+     44.5
+    ],
+    [
+     0.0,
+     0.0,
+     48.0
+    ],
+    [
+     0.0,
+     0.0,
+     51.5
+    ],
+    [
+     0.0,
+     0.0,
+     55.0
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    2.5
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    13.0
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    2.5
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    2.5
+   ]
+  },
+  "epc_05c": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "epc_15c": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     15.0
+    ],
+    [
+     0.0,
+     0.0,
+     18.5
+    ],
+    [
+     0.0,
+     0.0,
+     22.0
+    ],
+    [
+     0.0,
+     0.0,
+     25.5
+    ],
+    [
+     0.0,
+     0.0,
+     29.0
+    ],
+    [
+     0.0,
+     0.0,
+     32.5
+    ],
+    [
+     0.0,
+     0.0,
+     36.0
+    ],
+    [
+     0.0,
+     0.0,
+     39.5
+    ],
+    [
+     0.0,
+     0.0,
+     43.0
+    ],
+    [
+     0.0,
+     0.0,
+     46.5
+    ],
+    [
+     0.0,
+     0.0,
+     50.0
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    11.5
+   ],
+   "x_position": [
+    0.4,
+    0.0,
+    1.0
+   ],
+   "y_position": [
+    0.0,
+    0.4,
+    1.0
+   ]
+  },
+  "adtech_bf08r_sp05x": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.785
+    ],
+    [
+     0.0,
+     0.0,
+     6.785
+    ],
+    [
+     0.0,
+     0.0,
+     11.785
+    ],
+    [
+     0.0,
+     0.0,
+     16.785
+    ],
+    [
+     0.0,
+     0.0,
+     21.785
+    ],
+    [
+     0.0,
+     0.0,
+     26.785
+    ],
+    [
+     0.0,
+     0.0,
+     31.785
+    ],
+    [
+     0.0,
+     0.0,
+     36.785
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.785
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    16.785
+   ],
+   "x_position": [
+    0.64,
+    0.0,
+    1.785
+   ],
+   "y_position": [
+    0.0,
+    0.64,
+    1.785
+   ]
+  },
+  "adtech_bf08r_sp21x": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.785
+    ],
+    [
+     0.0,
+     0.0,
+     4.785
+    ],
+    [
+     0.0,
+     0.0,
+     10.285
+    ],
+    [
+     0.0,
+     0.0,
+     15.785
+    ],
+    [
+     0.0,
+     0.0,
+     21.285
+    ],
+    [
+     0.0,
+     0.0,
+     26.785
+    ],
+    [
+     0.0,
+     0.0,
+     32.285
+    ],
+    [
+     0.0,
+     0.0,
+     37.785
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.785
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    15.785
+   ],
+   "x_position": [
+    0.64,
+    0.0,
+    1.785
+   ],
+   "y_position": [
+    0.0,
+    0.64,
+    1.785
+   ]
+  },
+  "adtech_bf08r_sp61x": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.785
+    ],
+    [
+     0.0,
+     0.0,
+     4.785
+    ],
+    [
+     0.0,
+     0.0,
+     10.785
+    ],
+    [
+     0.0,
+     0.0,
+     16.785
+    ],
+    [
+     0.0,
+     0.0,
+     22.785
+    ],
+    [
+     0.0,
+     0.0,
+     28.785
+    ],
+    [
+     0.0,
+     0.0,
+     34.785
+    ],
+    [
+     0.0,
+     0.0,
+     40.785
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.785
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    16.785
+   ],
+   "x_position": [
+    0.64,
+    0.0,
+    1.785
+   ],
+   "y_position": [
+    0.0,
+    0.64,
+    1.785
+   ]
+  },
+  "adtech_bf09r_sp61x_0bb": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.785
+    ],
+    [
+     0.0,
+     0.0,
+     4.785
+    ],
+    [
+     0.0,
+     0.0,
+     10.785
+    ],
+    [
+     0.0,
+     0.0,
+     16.785
+    ],
+    [
+     0.0,
+     0.0,
+     22.785
+    ],
+    [
+     0.0,
+     0.0,
+     28.785
+    ],
+    [
+     0.0,
+     0.0,
+     34.785
+    ],
+    [
+     0.0,
+     0.0,
+     40.785
+    ],
+    [
+     0.0,
+     0.0,
+     46.785
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.785
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    16.785
+   ],
+   "x_position": [
+    0.64,
+    0.0,
+    1.785
+   ],
+   "y_position": [
+    0.0,
+    0.64,
+    1.785
+   ]
+  },
+  "adtech_bf10r_sp21x": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.785
+    ],
+    [
+     0.0,
+     0.0,
+     4.785
+    ],
+    [
+     0.0,
+     0.0,
+     10.285
+    ],
+    [
+     0.0,
+     0.0,
+     15.785
+    ],
+    [
+     0.0,
+     0.0,
+     21.285
+    ],
+    [
+     0.0,
+     0.0,
+     26.785
+    ],
+    [
+     0.0,
+     0.0,
+     32.285
+    ],
+    [
+     0.0,
+     0.0,
+     37.785
+    ],
+    [
+     0.0,
+     0.0,
+     43.285
+    ],
+    [
+     0.0,
+     0.0,
+     48.785
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.785
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    15.785
+   ],
+   "x_position": [
+    0.64,
+    0.0,
+    1.785
+   ],
+   "y_position": [
+    0.0,
+    0.64,
+    1.785
+   ]
+  },
+  "adtech_bf12r_sp21x": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.785
+    ],
+    [
+     0.0,
+     0.0,
+     4.785
+    ],
+    [
+     0.0,
+     0.0,
+     10.285
+    ],
+    [
+     0.0,
+     0.0,
+     15.785
+    ],
+    [
+     0.0,
+     0.0,
+     21.285
+    ],
+    [
+     0.0,
+     0.0,
+     26.785
+    ],
+    [
+     0.0,
+     0.0,
+     32.285
+    ],
+    [
+     0.0,
+     0.0,
+     37.785
+    ],
+    [
+     0.0,
+     0.0,
+     43.285
+    ],
+    [
+     0.0,
+     0.0,
+     48.785
+    ],
+    [
+     0.0,
+     0.0,
+     54.285
+    ],
+    [
+     0.0,
+     0.0,
+     59.785
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.785
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    15.785
+   ],
+   "x_position": [
+    0.64,
+    0.0,
+    1.785
+   ],
+   "y_position": [
+    0.0,
+    0.64,
+    1.785
+   ]
+  },
+  "adtech_bf10r_sp05x": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.785
+    ],
+    [
+     0.0,
+     0.0,
+     6.785
+    ],
+    [
+     0.0,
+     0.0,
+     11.785
+    ],
+    [
+     0.0,
+     0.0,
+     16.785
+    ],
+    [
+     0.0,
+     0.0,
+     21.785
+    ],
+    [
+     0.0,
+     0.0,
+     26.785
+    ],
+    [
+     0.0,
+     0.0,
+     31.785
+    ],
+    [
+     0.0,
+     0.0,
+     36.785
+    ],
+    [
+     0.0,
+     0.0,
+     41.785
+    ],
+    [
+     0.0,
+     0.0,
+     46.785
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.785
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    16.785
+   ],
+   "x_position": [
+    0.64,
+    0.0,
+    1.785
+   ],
+   "y_position": [
+    0.0,
+    0.64,
+    1.785
+   ]
+  },
+  "adtech_bf12r_sp05x": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.785
+    ],
+    [
+     0.0,
+     0.0,
+     6.785
+    ],
+    [
+     0.0,
+     0.0,
+     11.785
+    ],
+    [
+     0.0,
+     0.0,
+     16.785
+    ],
+    [
+     0.0,
+     0.0,
+     21.785
+    ],
+    [
+     0.0,
+     0.0,
+     26.785
+    ],
+    [
+     0.0,
+     0.0,
+     31.785
+    ],
+    [
+     0.0,
+     0.0,
+     36.785
+    ],
+    [
+     0.0,
+     0.0,
+     41.785
+    ],
+    [
+     0.0,
+     0.0,
+     46.785
+    ],
+    [
+     0.0,
+     0.0,
+     51.785
+    ],
+    [
+     0.0,
+     0.0,
+     56.785
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.785
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    16.785
+   ],
+   "x_position": [
+    0.64,
+    0.0,
+    1.785
+   ],
+   "y_position": [
+    0.0,
+    0.64,
+    1.785
+   ]
+  },
+  "adtech_rd06r_sp05x": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     3.145
+    ],
+    [
+     0.0,
+     0.0,
+     8.145
+    ],
+    [
+     0.0,
+     0.0,
+     13.145
+    ],
+    [
+     0.0,
+     0.0,
+     18.145
+    ],
+    [
+     0.0,
+     0.0,
+     23.145
+    ],
+    [
+     0.0,
+     0.0,
+     28.145
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    3.145
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    18.145
+   ],
+   "x_position": [
+    0.43,
+    0.0,
+    3.145
+   ],
+   "y_position": [
+    0.0,
+    0.43,
+    3.145
+   ]
+  },
+  "adtech_rd08r_sp05x": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     3.145
+    ],
+    [
+     0.0,
+     0.0,
+     8.145
+    ],
+    [
+     0.0,
+     0.0,
+     13.145
+    ],
+    [
+     0.0,
+     0.0,
+     18.145
+    ],
+    [
+     0.0,
+     0.0,
+     23.145
+    ],
+    [
+     0.0,
+     0.0,
+     28.145
+    ],
+    [
+     0.0,
+     0.0,
+     33.145
+    ],
+    [
+     0.0,
+     0.0,
+     38.145
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    3.145
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    18.145
+   ],
+   "x_position": [
+    0.43,
+    0.0,
+    3.145
+   ],
+   "y_position": [
+    0.0,
+    0.43,
+    3.145
+   ]
+  },
+  "adtech_rd10r_sp03x": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     3.145
+    ],
+    [
+     0.0,
+     0.0,
+     6.145
+    ],
+    [
+     0.0,
+     0.0,
+     9.145
+    ],
+    [
+     0.0,
+     0.0,
+     12.145
+    ],
+    [
+     0.0,
+     0.0,
+     15.145
+    ],
+    [
+     0.0,
+     0.0,
+     18.145
+    ],
+    [
+     0.0,
+     0.0,
+     21.145
+    ],
+    [
+     0.0,
+     0.0,
+     24.145
+    ],
+    [
+     0.0,
+     0.0,
+     27.145
+    ],
+    [
+     0.0,
+     0.0,
+     30.145
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    3.145
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    12.145
+   ],
+   "x_position": [
+    0.43,
+    0.0,
+    3.145
+   ],
+   "y_position": [
+    0.0,
+    0.43,
+    3.145
+   ]
+  },
+  "adtech_rd10r_sp05x": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     3.145
+    ],
+    [
+     0.0,
+     0.0,
+     8.145
+    ],
+    [
+     0.0,
+     0.0,
+     13.145
+    ],
+    [
+     0.0,
+     0.0,
+     18.145
+    ],
+    [
+     0.0,
+     0.0,
+     23.145
+    ],
+    [
+     0.0,
+     0.0,
+     28.145
+    ],
+    [
+     0.0,
+     0.0,
+     33.145
+    ],
+    [
+     0.0,
+     0.0,
+     38.145
+    ],
+    [
+     0.0,
+     0.0,
+     43.145
+    ],
+    [
+     0.0,
+     0.0,
+     48.145
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    3.145
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    18.145
+   ],
+   "x_position": [
+    0.43,
+    0.0,
+    3.145
+   ],
+   "y_position": [
+    0.0,
+    0.43,
+    3.145
+   ]
+  },
+  "adtech_rd10r_sp06x": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     3.145
+    ],
+    [
+     0.0,
+     0.0,
+     9.145
+    ],
+    [
+     0.0,
+     0.0,
+     15.145
+    ],
+    [
+     0.0,
+     0.0,
+     21.145
+    ],
+    [
+     0.0,
+     0.0,
+     27.145
+    ],
+    [
+     0.0,
+     0.0,
+     33.145
+    ],
+    [
+     0.0,
+     0.0,
+     39.145
+    ],
+    [
+     0.0,
+     0.0,
+     45.145
+    ],
+    [
+     0.0,
+     0.0,
+     51.145
+    ],
+    [
+     0.0,
+     0.0,
+     57.145
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    3.145
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    21.145
+   ],
+   "x_position": [
+    0.43,
+    0.0,
+    3.145
+   ],
+   "y_position": [
+    0.0,
+    0.43,
+    3.145
+   ]
+  },
+  "adtech_rd10r_sp07x": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     3.145
+    ],
+    [
+     0.0,
+     0.0,
+     10.145
+    ],
+    [
+     0.0,
+     0.0,
+     17.145
+    ],
+    [
+     0.0,
+     0.0,
+     24.145
+    ],
+    [
+     0.0,
+     0.0,
+     31.145
+    ],
+    [
+     0.0,
+     0.0,
+     38.145
+    ],
+    [
+     0.0,
+     0.0,
+     45.145
+    ],
+    [
+     0.0,
+     0.0,
+     52.145
+    ],
+    [
+     0.0,
+     0.0,
+     59.145
+    ],
+    [
+     0.0,
+     0.0,
+     66.145
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    3.145
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    24.145
+   ],
+   "x_position": [
+    0.43,
+    0.0,
+    3.145
+   ],
+   "y_position": [
+    0.0,
+    0.43,
+    3.145
+   ]
+  },
+  "adtech_rd10r_sp08x": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     3.145
+    ],
+    [
+     0.0,
+     0.0,
+     11.145
+    ],
+    [
+     0.0,
+     0.0,
+     19.145
+    ],
+    [
+     0.0,
+     0.0,
+     27.145
+    ],
+    [
+     0.0,
+     0.0,
+     35.145
+    ],
+    [
+     0.0,
+     0.0,
+     43.145
+    ],
+    [
+     0.0,
+     0.0,
+     51.145
+    ],
+    [
+     0.0,
+     0.0,
+     59.145
+    ],
+    [
+     0.0,
+     0.0,
+     67.145
+    ],
+    [
+     0.0,
+     0.0,
+     75.145
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    3.145
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    27.145
+   ],
+   "x_position": [
+    0.43,
+    0.0,
+    3.145
+   ],
+   "y_position": [
+    0.0,
+    0.43,
+    3.145
+   ]
+  },
+  "adtech_sd06r_sp26x": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     3.205
+    ],
+    [
+     0.0,
+     0.0,
+     8.205
+    ],
+    [
+     0.0,
+     0.0,
+     13.205
+    ],
+    [
+     0.0,
+     0.0,
+     23.205
+    ],
+    [
+     0.0,
+     0.0,
+     33.205
+    ],
+    [
+     0.0,
+     0.0,
+     43.205
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    3.205
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    23.205
+   ],
+   "x_position": [
+    0.56,
+    0.0,
+    3.205
+   ],
+   "y_position": [
+    0.0,
+    0.56,
+    3.205
+   ]
+  },
+  "adtech_sd08r_sp05x": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     3.205
+    ],
+    [
+     0.0,
+     0.0,
+     8.205
+    ],
+    [
+     0.0,
+     0.0,
+     13.205
+    ],
+    [
+     0.0,
+     0.0,
+     18.205
+    ],
+    [
+     0.0,
+     0.0,
+     23.205
+    ],
+    [
+     0.0,
+     0.0,
+     28.205
+    ],
+    [
+     0.0,
+     0.0,
+     33.205
+    ],
+    [
+     0.0,
+     0.0,
+     38.205
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    3.205
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    18.205
+   ],
+   "x_position": [
+    0.56,
+    0.0,
+    3.205
+   ],
+   "y_position": [
+    0.0,
+    0.56,
+    3.205
+   ]
+  },
+  "adtech_sd10r_sp05x": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     3.205
+    ],
+    [
+     0.0,
+     0.0,
+     8.205
+    ],
+    [
+     0.0,
+     0.0,
+     13.205
+    ],
+    [
+     0.0,
+     0.0,
+     18.205
+    ],
+    [
+     0.0,
+     0.0,
+     23.205
+    ],
+    [
+     0.0,
+     0.0,
+     28.205
+    ],
+    [
+     0.0,
+     0.0,
+     33.205
+    ],
+    [
+     0.0,
+     0.0,
+     38.205
+    ],
+    [
+     0.0,
+     0.0,
+     43.205
+    ],
+    [
+     0.0,
+     0.0,
+     48.205
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    3.205
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    18.205
+   ],
+   "x_position": [
+    0.56,
+    0.0,
+    3.205
+   ],
+   "y_position": [
+    0.0,
+    0.56,
+    3.205
+   ]
+  },
+  "adtech_sd10r_sp05x_choi": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     2.2
+    ],
+    [
+     0.0,
+     0.0,
+     7.0
+    ],
+    [
+     0.0,
+     0.0,
+     11.8
+    ],
+    [
+     0.0,
+     0.0,
+     16.6
+    ],
+    [
+     0.0,
+     0.0,
+     21.4
+    ],
+    [
+     0.0,
+     0.0,
+     26.2
+    ],
+    [
+     0.0,
+     0.0,
+     31.0
+    ],
+    [
+     0.0,
+     0.0,
+     35.8
+    ],
+    [
+     0.0,
+     0.0,
+     40.6
+    ],
+    [
+     0.0,
+     0.0,
+     45.4
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    2.2
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    16.6
+   ],
+   "x_position": [
+    0.55,
+    0.0,
+    2.2
+   ],
+   "y_position": [
+    0.0,
+    0.55,
+    2.2
+   ]
+  },
+  "adtech_sd14r_sp05x": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     3.205
+    ],
+    [
+     0.0,
+     0.0,
+     8.205
+    ],
+    [
+     0.0,
+     0.0,
+     13.205
+    ],
+    [
+     0.0,
+     0.0,
+     18.205
+    ],
+    [
+     0.0,
+     0.0,
+     23.205
+    ],
+    [
+     0.0,
+     0.0,
+     28.205
+    ],
+    [
+     0.0,
+     0.0,
+     33.205
+    ],
+    [
+     0.0,
+     0.0,
+     38.205
+    ],
+    [
+     0.0,
+     0.0,
+     43.205
+    ],
+    [
+     0.0,
+     0.0,
+     48.205
+    ],
+    [
+     0.0,
+     0.0,
+     53.205
+    ],
+    [
+     0.0,
+     0.0,
+     58.205
+    ],
+    [
+     0.0,
+     0.0,
+     63.205
+    ],
+    [
+     0.0,
+     0.0,
+     68.205
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    3.205
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    18.205
+   ],
+   "x_position": [
+    0.56,
+    0.0,
+    3.205
+   ],
+   "y_position": [
+    0.0,
+    0.56,
+    3.205
+   ]
+  },
+  "elaine_rat_electrode": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     0.1125
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    0.05625
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    0.7312500000000001
+   ],
+   "x_position": [
+    0.1125,
+    0.0,
+    0.05625
+   ],
+   "y_position": [
+    0.0,
+    0.1125,
+    0.05625
+   ]
+  },
+  "fhc_wu_rat_electrode": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     0.25
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    0.125
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    1.625
+   ],
+   "x_position": [
+    0.0625,
+    0.0,
+    0.125
+   ],
+   "y_position": [
+    0.0,
+    0.0625,
+    0.125
+   ]
+  },
+  "microprobes_snex_100": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     0.125
+    ],
+    [
+     0.0,
+     0.0,
+     0.875
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    0.125
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    0.875
+   ],
+   "x_position": [
+    0.2055,
+    0.0,
+    0.125
+   ],
+   "y_position": [
+    0.0,
+    0.2055,
+    0.125
+   ]
+  },
+  "smartflow_ngs-nc-06": {
+   "coords_mm": [
+    [
+     0.0,
+     0.0,
+     1.5
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ]
+   ],
+   "head_position": [
+    0.0,
+    0.0,
+    1.5
+   ],
+   "tail_position": [
+    0.0,
+    0.0,
+    8.0
+   ],
+   "x_position": [
+    0.1,
+    0.0,
+    1.5
+   ],
+   "y_position": [
+    0.0,
+    0.1,
+    1.5
+   ]
+  }
+ },
+ "provenance": {
+  "medtronic_3389": {
+   "source": [
+    "gudid:00643169752276",
+    "pma:P960009",
+    "Medtronic DBS Lead Kit 3387/3389 implant manual M927780A043 Rev A (2019)"
+   ],
+   "note": null
+  },
+  "medtronic_3387": {
+   "source": [
+    "gudid:00643169752290",
+    "pma:P960009",
+    "Medtronic DBS Lead Kit 3387/3389 implant manual M927780A043 Rev A (2019)"
+   ],
+   "note": null
+  },
+  "medtronic_3391": {
+   "source": [
+    "gudid:00763000274412",
+    "FDA HDE H050003, Medtronic Reclaim DBS 3391 Lead Kit",
+    "https://web.archive.org/web/20101122054256/http://www.accessdata.fda.gov/cdrh_docs/pdf5/H050003d.pdf"
+   ],
+   "note": null
+  },
+  "medtronic_b33005": {
+   "source": [
+    "gudid:00763000426378",
+    "pma:P960009",
+    "Medtronic SenSight B33005/B33015 implant manual M982097A013 Rev A (2021)"
+   ],
+   "note": null
+  },
+  "medtronic_b33015": {
+   "source": [
+    "gudid:00763000426415",
+    "pma:P960009",
+    "Medtronic SenSight B33005/B33015 implant manual M982097A013 Rev A (2021)"
+   ],
+   "note": null
+  },
+  "boston_vercise": {
+   "source": [
+    "gudid:08714729820772",
+    "pma:P150031",
+    "Boston Scientific Vercise DBS Surgical Implant Manual 92328632-09 Rev B",
+    "https://web.archive.org/web/20260312180909/https://www.bostonscientific.com/content/dam/elabeling/nm/92328632-09B_VERCISE_DBS_IFU_EN_s.pdf"
+   ],
+   "note": null
+  },
+  "boston_vercise_directed": {
+   "source": [
+    "gudid:08714729905271",
+    "pma:P150031",
+    "Boston Scientific Vercise DBS Surgical Implant Manual 92328632-09 Rev B",
+    "https://web.archive.org/web/20260312180909/https://www.bostonscientific.com/content/dam/elabeling/nm/92328632-09B_VERCISE_DBS_IFU_EN_s.pdf"
+   ],
+   "note": null
+  },
+  "boston_vercise_cartesia_hx": {
+   "source": [
+    "gudid:08714729966357",
+    "pma:P150031",
+    "Boston Scientific Vercise DBS Surgical Implant Manual 92328632-09 Rev B",
+    "https://web.archive.org/web/20260312180909/https://www.bostonscientific.com/content/dam/elabeling/nm/92328632-09B_VERCISE_DBS_IFU_EN_s.pdf"
+   ],
+   "note": null
+  },
+  "boston_vercise_cartesia_x": {
+   "source": [
+    "gudid:08714729966333",
+    "pma:P150031",
+    "Boston Scientific Vercise DBS Surgical Implant Manual 92328632-09 Rev B",
+    "https://web.archive.org/web/20260312180909/https://www.bostonscientific.com/content/dam/elabeling/nm/92328632-09B_VERCISE_DBS_IFU_EN_s.pdf"
+   ],
+   "note": null
+  },
+  "abbott_activetip_2mm": {
+   "source": [
+    "pma:P140009",
+    "St. Jude Medical Lead and Extension Kits for DBS Systems clinician's manual ARTEN600001033 A (2017-02)",
+    "https://web.archive.org/web/20241110055612/https://www.accessdata.fda.gov/cdrh_docs/pdf15/P150031S064B.pdf"
+   ],
+   "note": null
+  },
+  "abbott_activetip_3mm": {
+   "source": [
+    "pma:P140009",
+    "St. Jude Medical Lead and Extension Kits for DBS Systems clinician's manual ARTEN600001033 A (2017-02)",
+    "https://web.archive.org/web/20241110055612/https://www.accessdata.fda.gov/cdrh_docs/pdf15/P150031S064B.pdf"
+   ],
+   "note": null
+  },
+  "abbott_directed_05": {
+   "source": [
+    "gudid:05415067030320",
+    "pma:P140009",
+    "Abbott Lead and Extension Kits DBS clinician's manual ARTEN600237278 A (2024-08)"
+   ],
+   "note": null
+  },
+  "abbott_directed_15": {
+   "source": [
+    "gudid:05415067030337",
+    "pma:P140009",
+    "Abbott Lead and Extension Kits DBS clinician's manual ARTEN600237278 A (2024-08)"
+   ],
+   "note": null
+  },
+  "pins_l301": {
+   "source": [
+    "NMPA 国食药监械（准）字2014第3211430号",
+    "https://web.archive.org/web/20240615180943/https://www.pinsmedical.com/nd.jsp?id=11"
+   ],
+   "note": null
+  },
+  "pins_l302": {
+   "source": [
+    "NMPA 国食药监械（准）字2014第3211430号",
+    "https://web.archive.org/web/20240615180943/https://www.pinsmedical.com/nd.jsp?id=11"
+   ],
+   "note": null
+  },
+  "pins_l303": {
+   "source": [
+    "doi:10.5334/tohm.551"
+   ],
+   "note": "A custom research lead (Lin et al. 2020); its diameter and tip are Lead-DBS 3.2.1's."
+  },
+  "sceneray_sr1200": {
+   "source": [
+    "NMPA 国械注准20153210971",
+    "https://web.archive.org/web/20200809060914/https://sceneray.com/product/45.html",
+    "https://web.archive.org/web/20210421081628/https://sceneray.com/en/product/45.html"
+   ],
+   "note": null
+  },
+  "sceneray_sr1202": {
+   "source": [
+    "NMPA 国械注准20233121850",
+    "https://web.archive.org/web/20240721202618/https://sceneray.com/product/109.html"
+   ],
+   "note": null
+  },
+  "sceneray_sr1210": {
+   "source": [
+    "NMPA 国械注准20153210971",
+    "https://web.archive.org/web/20200809060914/https://sceneray.com/product/45.html",
+    "https://web.archive.org/web/20210421081628/https://sceneray.com/en/product/45.html"
+   ],
+   "note": null
+  },
+  "sceneray_sr1211": {
+   "source": [
+    "NMPA 国械注准20153210971",
+    "https://web.archive.org/web/20200809060914/https://sceneray.com/product/45.html",
+    "https://web.archive.org/web/20210421081628/https://sceneray.com/en/product/45.html"
+   ],
+   "note": null
+  },
+  "sceneray_sr1212": {
+   "source": [
+    "NMPA 国械注准20233121850",
+    "https://web.archive.org/web/20240721202618/https://sceneray.com/product/109.html"
+   ],
+   "note": null
+  },
+  "sceneray_sr1242": {
+   "source": [
+    "doi:10.21037/atm.2017.07.13",
+    "SceneRay patent US 9,700,715 B2 (second embodiment)"
+   ],
+   "note": "The 1.5 mm tip is Lead-DBS 3.2.1's; Zhang et al. 2017 give 0.5 mm."
+  },
+  "neuropace_dl_344_35": {
+   "source": [
+    "gudid:00855547005021",
+    "pma:P100026",
+    "NeuroPace RNS System Physician Manual DN 1019727 Rev. 3"
+   ],
+   "note": "The 1.1 mm tip is Lead-DBS 3.2.1's value, as no NeuroPace document states it."
+  },
+  "neuropace_dl_344_10": {
+   "source": [
+    "gudid:00855547005014",
+    "pma:P100026",
+    "NeuroPace RNS System Physician Manual DN 1019727 Rev. 3"
+   ],
+   "note": "The 1.1 mm tip is Lead-DBS 3.2.1's value, as no NeuroPace document states it."
+  },
+  "neuropace_dl_330_35": {
+   "source": [
+    "gudid:00855547005038",
+    "pma:P100026",
+    "NeuroPace RNS System Physician Manual DN 1019727 Rev. 3"
+   ],
+   "note": "The DL-344-3.5 at 30 cm length; the 1.1 mm tip is Lead-DBS 3.2.1's DL-344 value, as no NeuroPace document states it."
+  },
+  "neuropace_dl_330_10": {
+   "source": [
+    "gudid:00855547005045",
+    "gudid:00855547005335",
+    "pma:P100026",
+    "NeuroPace RNS System Physician Manual DN 1019727 Rev. 3"
+   ],
+   "note": "The DL-344-10 at 30 cm length; the 1.1 mm tip is Lead-DBS 3.2.1's DL-344 value, as no NeuroPace document states it."
+  },
+  "aleva_directstim_directed": {
+   "source": [
+    "Aleva directSTIM lead manual PR-11506 Rev E",
+    "https://web.archive.org/web/20240703024450/https://aleva-neuro.com/wp-content/uploads/2023/02/PR-11506-Rev-E-directSTIM-12-electrode-implant-Manual-for-Lead.pdf"
+   ],
+   "note": null
+  },
+  "numed_minilead": {
+   "source": [
+    "doi:10.1038/srep46675",
+    "doi:10.1038/s42003-025-09483-w",
+    "doi:10.3389/fneur.2022.716046",
+    "doi:10.1038/s41593-026-02301-4"
+   ],
+   "note": null
+  },
+  "dixi_d08_05am": {
+   "source": [
+    "gudid:03664539000015",
+    "510k:K170959"
+   ],
+   "note": null
+  },
+  "dixi_d08_08am": {
+   "source": [
+    "gudid:03664539000039",
+    "510k:K170959"
+   ],
+   "note": null
+  },
+  "dixi_d08_10am": {
+   "source": [
+    "gudid:03664539000053",
+    "510k:K170959"
+   ],
+   "note": null
+  },
+  "dixi_d08_12am": {
+   "source": [
+    "gudid:03664539000077",
+    "510k:K170959"
+   ],
+   "note": null
+  },
+  "dixi_d08_15am": {
+   "source": [
+    "gudid:03664539000091",
+    "510k:K170959"
+   ],
+   "note": null
+  },
+  "dixi_d08_18am": {
+   "source": [
+    "gudid:03664539000176",
+    "510k:K170959"
+   ],
+   "note": null
+  },
+  "dixi_d08_05at": {
+   "source": [
+    "gudid:03664539000022",
+    "510k:K170959"
+   ],
+   "note": "The D08-05AM with a shorter lead; the contacts are the same."
+  },
+  "dixi_d08_08at": {
+   "source": [
+    "gudid:03664539000046",
+    "510k:K170959"
+   ],
+   "note": "The D08-08AM with a shorter lead; the contacts are the same."
+  },
+  "dixi_d08_10at": {
+   "source": [
+    "gudid:03664539000060",
+    "510k:K170959"
+   ],
+   "note": "The D08-10AM with a shorter lead; the contacts are the same."
+  },
+  "dixi_d08_12at": {
+   "source": [
+    "gudid:03664539000084",
+    "510k:K170959"
+   ],
+   "note": "The D08-12AM with a shorter lead; the contacts are the same."
+  },
+  "dixi_d08_15at": {
+   "source": [
+    "gudid:03664539000107",
+    "510k:K170959"
+   ],
+   "note": "The D08-15AM with a shorter lead; the contacts are the same."
+  },
+  "dixi_d08_18at": {
+   "source": [
+    "gudid:03664539000183",
+    "510k:K170959"
+   ],
+   "note": "The D08-18AM with a shorter lead; the contacts are the same."
+  },
+  "dixi_d08_15cm": {
+   "source": [
+    "gudid:03664539000114",
+    "510k:K170959"
+   ],
+   "note": null
+  },
+  "dixi_d08_18cm": {
+   "source": [
+    "gudid:03664539000138",
+    "510k:K170959"
+   ],
+   "note": null
+  },
+  "dixi_d08_15bm": {
+   "source": [
+    "gudid:03664539000152",
+    "510k:K170959"
+   ],
+   "note": null
+  },
+  "dixi_mm08_09a33": {
+   "source": [
+    "gudid:03664539003429",
+    "510k:K202087",
+    "doi:10.1016/j.jneumeth.2020.108759",
+    "hal:tel-02894057"
+   ],
+   "note": "Macro contacts only, no micro wires; covers MM08-09A33D08."
+  },
+  "dixi_mm08_09a40": {
+   "source": [
+    "gudid:03664539003443",
+    "510k:K202087",
+    "doi:10.1016/j.jneumeth.2020.108759",
+    "hal:tel-02894057"
+   ],
+   "note": "Macro contacts only, no micro wires; covers MM08-09A40D08."
+  },
+  "dixi_mm08_09a51": {
+   "source": [
+    "gudid:03664539003467",
+    "510k:K202087",
+    "doi:10.1016/j.jneumeth.2020.108759",
+    "hal:tel-02894057"
+   ],
+   "note": "Macro contacts only, no micro wires; covers MM08-09A51D08. GUDID gives its length as 40.8 mm, a typo for 50.8 mm (Despouy 2020)."
+  },
+  "dixi_mm08_06b33": {
+   "source": [
+    "gudid:03664539003412",
+    "gudid:03664539003870",
+    "510k:K202087",
+    "doi:10.1016/j.jneumeth.2020.108759",
+    "hal:tel-02894057"
+   ],
+   "note": "Macro contacts only, no micro wires; covers MM08-06B33D12 and -P12. Its 3 unwired middle rings show on CT but are not modelled; the ring layout is from Despouy 2020, not DIXI."
+  },
+  "dixi_mm08_06b40": {
+   "source": [
+    "gudid:03664539003436",
+    "gudid:03664539003887",
+    "510k:K202087",
+    "doi:10.1016/j.jneumeth.2020.108759",
+    "hal:tel-02894057"
+   ],
+   "note": "Macro contacts only, no micro wires; covers MM08-06B40D12 and -P12. Its 5 unwired middle rings show on CT but are not modelled; the ring layout is from Despouy 2020, not DIXI."
+  },
+  "dixi_mm08_06b51": {
+   "source": [
+    "gudid:03664539003450",
+    "gudid:03664539003894",
+    "510k:K202087",
+    "doi:10.1016/j.jneumeth.2020.108759",
+    "hal:tel-02894057"
+   ],
+   "note": "Macro contacts only, no micro wires; covers MM08-06B51D12 and -P12. Its 7 unwired middle rings show on CT but are not modelled; the ring layout is from Despouy 2020, not DIXI."
+  },
+  "dixi_mm08_08l27": {
+   "source": [
+    "gudid:03664539004174",
+    "gudid:03664539004181",
+    "gudid:03664539004198",
+    "gudid:03664539004204",
+    "gudid:03664539004211",
+    "gudid:03664539004228",
+    "gudid:03664539004235",
+    "510k:K202087"
+   ],
+   "note": "Macro contacts only, no micro wires; covers MM08-08L27D08 to -P08, every micro-wire exit. Same contacts as the D08-08AM."
+  },
+  "dixi_mm08_12l41": {
+   "source": [
+    "gudid:03664539004242",
+    "gudid:03664539004259",
+    "gudid:03664539004266",
+    "gudid:03664539004273",
+    "gudid:03664539004280",
+    "gudid:03664539004297",
+    "gudid:03664539004303",
+    "gudid:03664539004310",
+    "gudid:03664539004327",
+    "gudid:03664539004334",
+    "gudid:03664539004341",
+    "510k:K202087"
+   ],
+   "note": "Macro contacts only, no micro wires; covers MM08-12L41D08 to -P08, every micro-wire exit. Same contacts as the D08-12AM."
+  },
+  "pmt_2102_04_091": {
+   "source": [
+    "gudid:00650551097907",
+    "510k:K151790"
+   ],
+   "note": null
+  },
+  "pmt_2102_06_091": {
+   "source": [
+    "gudid:00650551097952",
+    "510k:K151790"
+   ],
+   "note": null
+  },
+  "pmt_2102_08_091": {
+   "source": [
+    "gudid:00650551041634",
+    "510k:K151790",
+    "https://web.archive.org/web/20160405161717/http://pmtcorp.com/pdfs/seeg_electrode_catalog.pdf"
+   ],
+   "note": null
+  },
+  "pmt_2102_10_091": {
+   "source": [
+    "gudid:00650551041658",
+    "510k:K151790",
+    "https://web.archive.org/web/20160405161717/http://pmtcorp.com/pdfs/seeg_electrode_catalog.pdf"
+   ],
+   "note": null
+  },
+  "pmt_2102_12_091": {
+   "source": [
+    "gudid:00650551041672",
+    "510k:K151790",
+    "https://web.archive.org/web/20160405161717/http://pmtcorp.com/pdfs/seeg_electrode_catalog.pdf"
+   ],
+   "note": null
+  },
+  "pmt_2102_14_091": {
+   "source": [
+    "gudid:00650551041696",
+    "510k:K151790",
+    "https://web.archive.org/web/20160405161717/http://pmtcorp.com/pdfs/seeg_electrode_catalog.pdf"
+   ],
+   "note": null
+  },
+  "pmt_2102_16_091": {
+   "source": [
+    "gudid:00650551041719",
+    "510k:K151790",
+    "https://web.archive.org/web/20160405161717/http://pmtcorp.com/pdfs/seeg_electrode_catalog.pdf"
+   ],
+   "note": null
+  },
+  "pmt_2102_16_092": {
+   "source": [
+    "gudid:00650551041726",
+    "510k:K151790",
+    "https://web.archive.org/web/20160405161717/http://pmtcorp.com/pdfs/seeg_electrode_catalog.pdf"
+   ],
+   "note": null
+  },
+  "pmt_2102_16_093": {
+   "source": [
+    "gudid:00650551041733",
+    "510k:K151790",
+    "https://web.archive.org/web/20160405161717/http://pmtcorp.com/pdfs/seeg_electrode_catalog.pdf"
+   ],
+   "note": null
+  },
+  "pmt_2102_16_131": {
+   "source": [
+    "gudid:00650551098089",
+    "510k:K151790"
+   ],
+   "note": null
+  },
+  "pmt_2102_16_142": {
+   "source": [
+    "gudid:00650551130246",
+    "510k:K151790"
+   ],
+   "note": null
+  },
+  "pmt_2102_08_094": {
+   "source": [
+    "gudid:00650551041825",
+    "510k:K151790"
+   ],
+   "note": "The 2102-08-091 with a permanent stylet; the contacts are the same."
+  },
+  "pmt_2102_10_094": {
+   "source": [
+    "gudid:00650551041849",
+    "510k:K151790"
+   ],
+   "note": "The 2102-10-091 with a permanent stylet; the contacts are the same."
+  },
+  "pmt_2102_12_094": {
+   "source": [
+    "gudid:00650551041863",
+    "510k:K151790"
+   ],
+   "note": "The 2102-12-091 with a permanent stylet; the contacts are the same."
+  },
+  "pmt_2102_14_094": {
+   "source": [
+    "gudid:00650551041887",
+    "510k:K151790"
+   ],
+   "note": "The 2102-14-091 with a permanent stylet; the contacts are the same."
+  },
+  "pmt_2102_16_094": {
+   "source": [
+    "gudid:00650551041900",
+    "510k:K151790"
+   ],
+   "note": "The 2102-16-091 with a permanent stylet; the contacts are the same."
+  },
+  "sde_08_s8": {
+   "source": [
+    "doi:10.3389/fneur.2018.00644",
+    "doi:10.3389/fneur.2019.01093"
+   ],
+   "note": "The tip is a 2 mm contact; only Lead-DBS 3.2.1 separates this model from its Legacy version, whose 1.5 mm tip is insulated."
+  },
+  "sde_08_s10": {
+   "source": [
+    "doi:10.3389/fneur.2018.00644",
+    "doi:10.3389/fneur.2019.01093"
+   ],
+   "note": "The tip is a 2 mm contact; only Lead-DBS 3.2.1 separates this model from its Legacy version, whose 1.5 mm tip is insulated."
+  },
+  "sde_08_s12": {
+   "source": [
+    "doi:10.3389/fneur.2018.00644",
+    "doi:10.3389/fneur.2019.01093"
+   ],
+   "note": "The tip is a 2 mm contact; only Lead-DBS 3.2.1 separates this model from its Legacy version, whose 1.5 mm tip is insulated."
+  },
+  "sde_08_s14": {
+   "source": [
+    "doi:10.3389/fneur.2018.00644",
+    "doi:10.3389/fneur.2019.01093"
+   ],
+   "note": "The tip is a 2 mm contact; only Lead-DBS 3.2.1 separates this model from its Legacy version, whose 1.5 mm tip is insulated."
+  },
+  "sde_08_s16": {
+   "source": [
+    "doi:10.3389/fneur.2018.00644",
+    "doi:10.3389/fneur.2019.01093"
+   ],
+   "note": "The tip is a 2 mm contact; only Lead-DBS 3.2.1 separates this model from its Legacy version, whose 1.5 mm tip is insulated."
+  },
+  "sde_08_s8_legacy": {
+   "source": [
+    "doi:10.3389/fneur.2018.00644",
+    "doi:10.3389/fneur.2019.01093"
+   ],
+   "note": "The 1.5 mm tip is insulated; only Lead-DBS 3.2.1 separates this Legacy version from the model whose tip is a 2 mm contact."
+  },
+  "sde_08_s10_legacy": {
+   "source": [
+    "doi:10.3389/fneur.2018.00644",
+    "doi:10.3389/fneur.2019.01093"
+   ],
+   "note": "The 1.5 mm tip is insulated; only Lead-DBS 3.2.1 separates this Legacy version from the model whose tip is a 2 mm contact."
+  },
+  "sde_08_s12_legacy": {
+   "source": [
+    "doi:10.3389/fneur.2018.00644",
+    "doi:10.3389/fneur.2019.01093"
+   ],
+   "note": "The 1.5 mm tip is insulated; only Lead-DBS 3.2.1 separates this Legacy version from the model whose tip is a 2 mm contact."
+  },
+  "sde_08_s16_legacy": {
+   "source": [
+    "doi:10.3389/fneur.2018.00644",
+    "doi:10.3389/fneur.2019.01093"
+   ],
+   "note": "The 1.5 mm tip is insulated; only Lead-DBS 3.2.1 separates this Legacy version from the model whose tip is a 2 mm contact."
+  },
+  "epc_05c": {
+   "source": [
+    "Alcis Neuro catalogue (English) SEPT2023 V2, range 2069-EPC Type C",
+    "https://web.archive.org/web/20240714194052/https://www.alcis.net/wp-content/uploads/2024/05/ALCIS-NEURO-CATALOGUE-anglais-SEPT2023-V2.pdf"
+   ],
+   "note": null
+  },
+  "epc_15c": {
+   "source": [
+    "Alcis Neuro catalogue (English) SEPT2023 V2, range 2069-EPC Type C",
+    "https://web.archive.org/web/20240714194052/https://www.alcis.net/wp-content/uploads/2024/05/ALCIS-NEURO-CATALOGUE-anglais-SEPT2023-V2.pdf"
+   ],
+   "note": null
+  },
+  "adtech_bf08r_sp05x": {
+   "source": [
+    "gudid:00841823100504",
+    "https://web.archive.org/web/20250520134822/https://adtechmedical.com/sites/default/files/inline-files/AT10036-1-B%2C%20Rev.%20E%20BF%20and%20WB%20Depth%20Electrodes%20%28EU%29_0.pdf",
+    "https://web.archive.org/web/20210114215134/https://www.cephalon.eu/wp-content/uploads/2018/01/AdTech-2016-product-catalog.pdf"
+   ],
+   "note": null
+  },
+  "adtech_bf08r_sp21x": {
+   "source": [
+    "gudid:00841823100528",
+    "https://web.archive.org/web/20240616000125/https://www.cormedica.fr/wp-content/uploads/2022/03/DOCUMENTATION-ELECTRODE.pdf",
+    "https://web.archive.org/web/20250520134822/https://adtechmedical.com/sites/default/files/inline-files/AT10036-1-B%2C%20Rev.%20E%20BF%20and%20WB%20Depth%20Electrodes%20%28EU%29_0.pdf"
+   ],
+   "note": null
+  },
+  "adtech_bf08r_sp61x": {
+   "source": [
+    "gudid:00841823100566",
+    "https://web.archive.org/web/20250520134822/https://adtechmedical.com/sites/default/files/inline-files/AT10036-1-B%2C%20Rev.%20E%20BF%20and%20WB%20Depth%20Electrodes%20%28EU%29_0.pdf"
+   ],
+   "note": "The spacing is from Lead-DBS 3.2.1, as no Ad-Tech document lists this code."
+  },
+  "adtech_bf09r_sp61x_0bb": {
+   "source": [
+    "gudid:00841823100726",
+    "https://web.archive.org/web/20250520134822/https://adtechmedical.com/sites/default/files/inline-files/AT10036-1-B%2C%20Rev.%20E%20BF%20and%20WB%20Depth%20Electrodes%20%28EU%29_0.pdf"
+   ],
+   "note": "The spacing is from Lead-DBS 3.2.1, as no Ad-Tech document lists this code."
+  },
+  "adtech_bf10r_sp21x": {
+   "source": [
+    "gudid:00841823109651",
+    "https://web.archive.org/web/20240616000125/https://www.cormedica.fr/wp-content/uploads/2022/03/DOCUMENTATION-ELECTRODE.pdf",
+    "OSS-DBS 0.5.9 electrode defaults (BF10R_SP21X_0C3)"
+   ],
+   "note": "Spacing follows the 8-contact lead's SP code and the OSS-DBS defaults; Ad-Tech publishes dimensions for the 8-contact lead only."
+  },
+  "adtech_bf12r_sp21x": {
+   "source": [
+    "gudid:00841823109620",
+    "https://web.archive.org/web/20240616000125/https://www.cormedica.fr/wp-content/uploads/2022/03/DOCUMENTATION-ELECTRODE.pdf",
+    "OSS-DBS 0.5.9 electrode defaults (BF12R_SP21X_0C3)"
+   ],
+   "note": "Spacing follows the 8-contact lead's SP code and the OSS-DBS defaults; Ad-Tech publishes dimensions for the 8-contact lead only."
+  },
+  "adtech_bf10r_sp05x": {
+   "source": [
+    "gudid:00841823109668",
+    "https://web.archive.org/web/20240616000125/https://www.cormedica.fr/wp-content/uploads/2022/03/DOCUMENTATION-ELECTRODE.pdf",
+    "OSS-DBS 0.5.9 electrode defaults (BF10R_SP05X_0BH)"
+   ],
+   "note": "Spacing follows the 8-contact lead's SP code and the OSS-DBS defaults; Ad-Tech publishes dimensions for the 8-contact lead only."
+  },
+  "adtech_bf12r_sp05x": {
+   "source": [
+    "gudid:00841823109637",
+    "https://web.archive.org/web/20240616000125/https://www.cormedica.fr/wp-content/uploads/2022/03/DOCUMENTATION-ELECTRODE.pdf",
+    "OSS-DBS 0.5.9 electrode defaults (BF12R_SP05X_0BH)"
+   ],
+   "note": "Spacing follows the 8-contact lead's SP code and the OSS-DBS defaults; Ad-Tech publishes dimensions for the 8-contact lead only."
+  },
+  "adtech_rd06r_sp05x": {
+   "source": [
+    "gudid:00841823108876",
+    "https://web.archive.org/web/20210114215134/https://www.cephalon.eu/wp-content/uploads/2018/01/AdTech-2016-product-catalog.pdf",
+    "https://web.archive.org/web/20250520120731/https://adtechmedical.com/sites/default/files/inline-files/AT10019-B%20Rev.%20F%20Spencer%20Probe%20and%20Monopolar%20Depth%20Electrodes%20%28EU%29_0.pdf"
+   ],
+   "note": null
+  },
+  "adtech_rd08r_sp05x": {
+   "source": [
+    "gudid:00841823108890",
+    "https://web.archive.org/web/20210114215134/https://www.cephalon.eu/wp-content/uploads/2018/01/AdTech-2016-product-catalog.pdf",
+    "https://web.archive.org/web/20250520120731/https://adtechmedical.com/sites/default/files/inline-files/AT10019-B%20Rev.%20F%20Spencer%20Probe%20and%20Monopolar%20Depth%20Electrodes%20%28EU%29_0.pdf"
+   ],
+   "note": null
+  },
+  "adtech_rd10r_sp03x": {
+   "source": [
+    "gudid:00841823108906",
+    "https://web.archive.org/web/20210114215134/https://www.cephalon.eu/wp-content/uploads/2018/01/AdTech-2016-product-catalog.pdf",
+    "https://web.archive.org/web/20250520120731/https://adtechmedical.com/sites/default/files/inline-files/AT10019-B%20Rev.%20F%20Spencer%20Probe%20and%20Monopolar%20Depth%20Electrodes%20%28EU%29_0.pdf"
+   ],
+   "note": null
+  },
+  "adtech_rd10r_sp05x": {
+   "source": [
+    "gudid:00841823108920",
+    "https://web.archive.org/web/20210114215134/https://www.cephalon.eu/wp-content/uploads/2018/01/AdTech-2016-product-catalog.pdf",
+    "https://web.archive.org/web/20250520120731/https://adtechmedical.com/sites/default/files/inline-files/AT10019-B%20Rev.%20F%20Spencer%20Probe%20and%20Monopolar%20Depth%20Electrodes%20%28EU%29_0.pdf"
+   ],
+   "note": null
+  },
+  "adtech_rd10r_sp06x": {
+   "source": [
+    "gudid:00841823108944",
+    "https://web.archive.org/web/20210114215134/https://www.cephalon.eu/wp-content/uploads/2018/01/AdTech-2016-product-catalog.pdf",
+    "https://web.archive.org/web/20250520120731/https://adtechmedical.com/sites/default/files/inline-files/AT10019-B%20Rev.%20F%20Spencer%20Probe%20and%20Monopolar%20Depth%20Electrodes%20%28EU%29_0.pdf"
+   ],
+   "note": null
+  },
+  "adtech_rd10r_sp07x": {
+   "source": [
+    "gudid:00841823107282",
+    "https://web.archive.org/web/20210114215134/https://www.cephalon.eu/wp-content/uploads/2018/01/AdTech-2016-product-catalog.pdf",
+    "https://web.archive.org/web/20250520120731/https://adtechmedical.com/sites/default/files/inline-files/AT10019-B%20Rev.%20F%20Spencer%20Probe%20and%20Monopolar%20Depth%20Electrodes%20%28EU%29_0.pdf"
+   ],
+   "note": null
+  },
+  "adtech_rd10r_sp08x": {
+   "source": [
+    "gudid:00841823108968",
+    "https://web.archive.org/web/20210114215134/https://www.cephalon.eu/wp-content/uploads/2018/01/AdTech-2016-product-catalog.pdf",
+    "https://web.archive.org/web/20250520120731/https://adtechmedical.com/sites/default/files/inline-files/AT10019-B%20Rev.%20F%20Spencer%20Probe%20and%20Monopolar%20Depth%20Electrodes%20%28EU%29_0.pdf"
+   ],
+   "note": null
+  },
+  "adtech_sd06r_sp26x": {
+   "source": [
+    "gudid:00841823107640",
+    "https://web.archive.org/web/20210114215134/https://www.cephalon.eu/wp-content/uploads/2018/01/AdTech-2016-product-catalog.pdf",
+    "https://web.archive.org/web/20250520120731/https://adtechmedical.com/sites/default/files/inline-files/AT10019-B%20Rev.%20F%20Spencer%20Probe%20and%20Monopolar%20Depth%20Electrodes%20%28EU%29_0.pdf"
+   ],
+   "note": "The spacing is from Lead-DBS 3.2.1, as no Ad-Tech document lists this code; the 2 mm tip follows Ad-Tech's 2014 and 2016 catalogues, while the 2019 catalogue draws 1 mm."
+  },
+  "adtech_sd08r_sp05x": {
+   "source": [
+    "gudid:00841823109286",
+    "https://web.archive.org/web/20210114215134/https://www.cephalon.eu/wp-content/uploads/2018/01/AdTech-2016-product-catalog.pdf",
+    "https://web.archive.org/web/20250520120731/https://adtechmedical.com/sites/default/files/inline-files/AT10019-B%20Rev.%20F%20Spencer%20Probe%20and%20Monopolar%20Depth%20Electrodes%20%28EU%29_0.pdf"
+   ],
+   "note": "The 2 mm tip follows Ad-Tech's 2014 and 2016 catalogues; the 2019 catalogue draws 1 mm."
+  },
+  "adtech_sd10r_sp05x": {
+   "source": [
+    "gudid:00841823109354",
+    "https://web.archive.org/web/20210114215134/https://www.cephalon.eu/wp-content/uploads/2018/01/AdTech-2016-product-catalog.pdf",
+    "https://web.archive.org/web/20250520120731/https://adtechmedical.com/sites/default/files/inline-files/AT10019-B%20Rev.%20F%20Spencer%20Probe%20and%20Monopolar%20Depth%20Electrodes%20%28EU%29_0.pdf"
+   ],
+   "note": "The 2 mm tip follows Ad-Tech's 2014 and 2016 catalogues; the 2019 catalogue draws 1 mm."
+  },
+  "adtech_sd10r_sp05x_choi": {
+   "source": [],
+   "note": "Specifications from a personal communication to Lead-DBS 3.2.1 (2020); its 2.4 mm gap differs from Ad-Tech's standard 2.59 mm."
+  },
+  "adtech_sd14r_sp05x": {
+   "source": [
+    "gudid:00841823109477",
+    "https://web.archive.org/web/20210114215134/https://www.cephalon.eu/wp-content/uploads/2018/01/AdTech-2016-product-catalog.pdf",
+    "https://web.archive.org/web/20250520120731/https://adtechmedical.com/sites/default/files/inline-files/AT10019-B%20Rev.%20F%20Spencer%20Probe%20and%20Monopolar%20Depth%20Electrodes%20%28EU%29_0.pdf"
+   ],
+   "note": "The 2 mm tip follows Ad-Tech's 2014 and 2016 catalogues; the 2019 catalogue draws 1 mm."
+  },
+  "elaine_rat_electrode": {
+   "source": [
+    "doi:10.1016/j.expneurol.2022.113978"
+   ],
+   "note": null
+  },
+  "fhc_wu_rat_electrode": {
+   "source": [
+    "doi:10.1016/j.expneurol.2022.113978"
+   ],
+   "note": "The 0.25 mm tip is Lead-DBS 3.2.1's; Andree et al. 2022 give about 0.12 mm."
+  },
+  "microprobes_snex_100": {
+   "source": [
+    "https://web.archive.org/web/20240718070129/https://microprobes.com/products/metal-microelectrodes/concentric-electrodes",
+    "https://web.archive.org/web/20231031030508/https://www.microprobes.com/images/products/concentric/snex-100/snex-100-tip-0717.jpg"
+   ],
+   "note": "A stepped lead: 0.1 mm core contact at the tip, 0.14 mm insulation, 0.33 mm outer contact, 0.411 mm body."
+  },
+  "smartflow_ngs-nc-06": {
+   "source": [
+    "gudid:00850359007478",
+    "510k:K102101",
+    "ClearPoint Neuro SmartFlow Neuro Cannula IFU ED-201055 Rev 15",
+    "https://web.archive.org/web/20260613003507/https://www.clearpointneuro.com/wp-content/uploads/2026/04/Artwork-IFU-SmartFlow-Neuro-Cannula-Rev_15.pdf"
+   ],
+   "note": null
+  }
+ },
+ "template_corrections": {
+  "aleva_directstim_directed": {
+   "v3_lead_diameter": 1.35,
+   "lead_diameter": 1.4,
+   "reason": "Aleva's lead manual (PR-11506 Rev E, model 11500): outer diameter 1.4 mm, and electrodes 2, 5, 8 and 11 are aligned with the orientation marker",
+   "roll_deg": 120.0,
+   "shift_mm": 0.0,
+   "v3_mesh_diameter": null,
+   "contact_from": []
+  },
+  "numed_minilead": {
+   "v3_lead_diameter": 0.3125,
+   "lead_diameter": 0.625,
+   "reason": "the studies that use the lead give a diameter of 0.625 mm; 3.2.1 has its radius, 0.3125 mm",
+   "roll_deg": 0.0,
+   "shift_mm": 0.0,
+   "v3_mesh_diameter": 0.625,
+   "contact_from": []
+  },
+  "medtronic_b33005": {
+   "v3_lead_diameter": 1.3,
+   "lead_diameter": 1.36,
+   "reason": "Medtronic's implant manual (M982097A013 Rev A, Table 1): diameter 1.36 mm and 1.0 mm from the tip to the first contact; 3.2.1 has 1.3 mm and 0.9 mm",
+   "roll_deg": 0.0,
+   "shift_mm": 0.1,
+   "v3_mesh_diameter": null,
+   "contact_from": []
+  },
+  "medtronic_b33015": {
+   "v3_lead_diameter": 1.3,
+   "lead_diameter": 1.36,
+   "reason": "Medtronic's implant manual (M982097A013 Rev A, Table 1): diameter 1.36 mm and 1.0 mm from the tip to the first contact; 3.2.1 has 1.3 mm and 0.9 mm",
+   "roll_deg": 0.0,
+   "shift_mm": 0.1,
+   "v3_mesh_diameter": null,
+   "contact_from": []
+  },
+  "boston_vercise_cartesia_x": {
+   "v3_lead_diameter": 1.3,
+   "lead_diameter": 1.3,
+   "reason": "Boston's implant manual (92328632-09 Rev B, p. 11 and Figure 11): contacts 2, 5, 8, 11 and 14 (1A to 5A) face the solid part of the orientation marker; 3.2.1 has 1, 4, 7, 10 and 13 there",
+   "roll_deg": 0.0,
+   "shift_mm": 0.0,
+   "v3_mesh_diameter": null,
+   "contact_from": [
+    3,
+    1,
+    2,
+    6,
+    4,
+    5,
+    9,
+    7,
+    8,
+    12,
+    10,
+    11,
+    15,
+    13,
+    14,
+    16
+   ]
+  },
+  "boston_vercise_cartesia_hx": {
+   "v3_lead_diameter": 1.3,
+   "lead_diameter": 1.3,
+   "reason": "Boston's implant manual (92328632-09 Rev B, p. 11 and Figure 11): contacts 2, 5, 8 and 11 (1A to 4A) face the solid part of the orientation marker; 3.2.1 has 1, 4, 7 and 10 there",
+   "roll_deg": 0.0,
+   "shift_mm": 0.0,
+   "v3_mesh_diameter": null,
+   "contact_from": [
+    3,
+    1,
+    2,
+    6,
+    4,
+    5,
+    9,
+    7,
+    8,
+    12,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16
+   ]
+  }
+ },
+ "name_index": {
+  "medtronic_3389": "medtronic_3389",
+  "medtronic_3387": "medtronic_3387",
+  "medtronic_3391": "medtronic_3391",
+  "medtronic_b33005": "medtronic_b33005",
+  "medtronic_b33015": "medtronic_b33015",
+  "boston_scientific_vercise": "boston_vercise",
+  "boston_scientific_vercise_directed": "boston_vercise_directed",
+  "boston_scientific_vercise_cartesia_hx": "boston_vercise_cartesia_hx",
+  "boston_scientific_vercise_cartesia_x": "boston_vercise_cartesia_x",
+  "abbott_activetip_6146_6149": "abbott_activetip_2mm",
+  "abbott_activetip_6142_6145": "abbott_activetip_3mm",
+  "abbott_directed_6172_short": "abbott_directed_05",
+  "abbott_directed_6173_long": "abbott_directed_15",
+  "pins_medical_l301": "pins_l301",
+  "pins_medical_l302": "pins_l302",
+  "pins_medical_l303": "pins_l303",
+  "sceneray_sr1200": "sceneray_sr1200",
+  "sceneray_sr1202": "sceneray_sr1202",
+  "sceneray_sr1210": "sceneray_sr1210",
+  "sceneray_sr1211": "sceneray_sr1211",
+  "sceneray_sr1212": "sceneray_sr1212",
+  "sceneray_sr1242": "sceneray_sr1242",
+  "neuropace_dl_344_3_5": "neuropace_dl_344_35",
+  "neuropace_dl_344_10": "neuropace_dl_344_10",
+  "neuropace_dl_330_3_5": "neuropace_dl_330_35",
+  "neuropace_dl_330_10": "neuropace_dl_330_10",
+  "aleva_directstim_directed": "aleva_directstim_directed",
+  "numed_mini_lead": "numed_minilead",
+  "dixi_d08_05am": "dixi_d08_05am",
+  "dixi_d08_08am": "dixi_d08_08am",
+  "dixi_d08_10am": "dixi_d08_10am",
+  "dixi_d08_12am": "dixi_d08_12am",
+  "dixi_d08_15am": "dixi_d08_15am",
+  "dixi_d08_18am": "dixi_d08_18am",
+  "dixi_d08_05at": "dixi_d08_05at",
+  "dixi_d08_08at": "dixi_d08_08at",
+  "dixi_d08_10at": "dixi_d08_10at",
+  "dixi_d08_12at": "dixi_d08_12at",
+  "dixi_d08_15at": "dixi_d08_15at",
+  "dixi_d08_18at": "dixi_d08_18at",
+  "dixi_d08_15cm": "dixi_d08_15cm",
+  "dixi_d08_18cm": "dixi_d08_18cm",
+  "dixi_d08_15bm": "dixi_d08_15bm",
+  "dixi_mm08_09a33": "dixi_mm08_09a33",
+  "dixi_mm08_09a40": "dixi_mm08_09a40",
+  "dixi_mm08_09a51": "dixi_mm08_09a51",
+  "dixi_mm08_06b33": "dixi_mm08_06b33",
+  "dixi_mm08_06b40": "dixi_mm08_06b40",
+  "dixi_mm08_06b51": "dixi_mm08_06b51",
+  "dixi_mm08_08l27": "dixi_mm08_08l27",
+  "dixi_mm08_12l41": "dixi_mm08_12l41",
+  "pmt_2102_04_091": "pmt_2102_04_091",
+  "pmt_2102_06_091": "pmt_2102_06_091",
+  "pmt_2102_08_091": "pmt_2102_08_091",
+  "pmt_2102_10_091": "pmt_2102_10_091",
+  "pmt_2102_12_091": "pmt_2102_12_091",
+  "pmt_2102_14_091": "pmt_2102_14_091",
+  "pmt_2102_16_091": "pmt_2102_16_091",
+  "pmt_2102_16_092": "pmt_2102_16_092",
+  "pmt_2102_16_093": "pmt_2102_16_093",
+  "pmt_2102_16_131": "pmt_2102_16_131",
+  "pmt_2102_16_142": "pmt_2102_16_142",
+  "pmt_2102_08_094": "pmt_2102_08_094",
+  "pmt_2102_10_094": "pmt_2102_10_094",
+  "pmt_2102_12_094": "pmt_2102_12_094",
+  "pmt_2102_14_094": "pmt_2102_14_094",
+  "pmt_2102_16_094": "pmt_2102_16_094",
+  "sde_08_s8": "sde_08_s8",
+  "sde_08_s10": "sde_08_s10",
+  "sde_08_s12": "sde_08_s12",
+  "sde_08_s14": "sde_08_s14",
+  "sde_08_s16": "sde_08_s16",
+  "sde_08_s8_legacy": "sde_08_s8_legacy",
+  "sde_08_s10_legacy": "sde_08_s10_legacy",
+  "sde_08_s12_legacy": "sde_08_s12_legacy",
+  "sde_08_s16_legacy": "sde_08_s16_legacy",
+  "2069_epc_05c_35": "epc_05c",
+  "2069_epc_15c_35": "epc_15c",
+  "adtech_bf08r_sp05x": "adtech_bf08r_sp05x",
+  "adtech_bf08r_sp21x": "adtech_bf08r_sp21x",
+  "adtech_bf08r_sp61x": "adtech_bf08r_sp61x",
+  "adtech_bf09r_sp61x_0bb": "adtech_bf09r_sp61x_0bb",
+  "adtech_bf10r_sp21x": "adtech_bf10r_sp21x",
+  "adtech_bf12r_sp21x": "adtech_bf12r_sp21x",
+  "adtech_bf10r_sp05x": "adtech_bf10r_sp05x",
+  "adtech_bf12r_sp05x": "adtech_bf12r_sp05x",
+  "adtech_rd06r_sp05x": "adtech_rd06r_sp05x",
+  "adtech_rd08r_sp05x": "adtech_rd08r_sp05x",
+  "adtech_rd10r_sp03x": "adtech_rd10r_sp03x",
+  "adtech_rd10r_sp05x": "adtech_rd10r_sp05x",
+  "adtech_rd10r_sp06x": "adtech_rd10r_sp06x",
+  "adtech_rd10r_sp07x": "adtech_rd10r_sp07x",
+  "adtech_rd10r_sp08x": "adtech_rd10r_sp08x",
+  "adtech_sd06r_sp26x": "adtech_sd06r_sp26x",
+  "adtech_sd08r_sp05x": "adtech_sd08r_sp05x",
+  "adtech_sd10r_sp05x": "adtech_sd10r_sp05x",
+  "adtech_sd10r_sp05x_choi": "adtech_sd10r_sp05x_choi",
+  "adtech_sd14r_sp05x": "adtech_sd14r_sp05x",
+  "elaine_rat_electrode": "elaine_rat_electrode",
+  "fhc_wu_rat_electrode": "fhc_wu_rat_electrode",
+  "microprobes_snex_100": "microprobes_snex_100",
+  "smartflow_cannula_ngs_nc_06": "smartflow_ngs-nc-06",
+  "boston_vercise": "boston_vercise",
+  "boston_vercise_directed": "boston_vercise_directed",
+  "boston_vercise_cartesia_hx": "boston_vercise_cartesia_hx",
+  "boston_vercise_cartesia_x": "boston_vercise_cartesia_x",
+  "abbott_activetip_2mm": "abbott_activetip_2mm",
+  "abbott_activetip_3mm": "abbott_activetip_3mm",
+  "abbott_directed_05": "abbott_directed_05",
+  "abbott_directed_15": "abbott_directed_15",
+  "pins_l301": "pins_l301",
+  "pins_l302": "pins_l302",
+  "pins_l303": "pins_l303",
+  "neuropace_dl_344_35": "neuropace_dl_344_35",
+  "neuropace_dl_330_35": "neuropace_dl_330_35",
+  "numed_minilead": "numed_minilead",
+  "epc_05c": "epc_05c",
+  "epc_15c": "epc_15c",
+  "smartflow_ngs_nc_06": "smartflow_ngs-nc-06"
+ },
+ "renamed_lookups": {
+  "St. Jude ActiveTip (6146-6149)": "abbott_activetip_2mm",
+  "St. Jude ActiveTip (6142-6145)": "abbott_activetip_3mm",
+  "St. Jude Directed 6172 (short)": "abbott_directed_05",
+  "St. Jude Directed 6173 (long)": "abbott_directed_15"
+ }
+}

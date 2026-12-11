@@ -1,0 +1,32 @@
+schema_version   = 1
+family           = "lead"
+name             = "Ad-Tech BF09R-SP61X-0BB"
+vendor           = "Ad-Tech Medical"
+group            = "Ad-Tech Behnke-Fried (sEEG)"
+source           = [
+  "gudid:00841823100726",
+  "https://web.archive.org/web/20250520134822/https://adtechmedical.com/sites/default/files/inline-files/AT10036-1-B%2C%20Rev.%20E%20BF%20and%20WB%20Depth%20Electrodes%20%28EU%29_0.pdf",
+]
+note             = "The spacing is from Lead-DBS 3.2.1, as no Ad-Tech document lists this code."
+num_contacts     = 9
+contact_spacing  = [1.43, 4.43, 4.43, 4.43, 4.43, 4.43, 4.43, 4.43]
+contact_length   = 1.57
+lead_diameter    = 1.28
+tip_length       = 1.0
+directional      = false
+tip_is_contact   = false
+coords_mm        = [
+  [0.0, 0.0, 1.785],
+  [0.0, 0.0, 4.785],
+  [0.0, 0.0, 10.785],
+  [0.0, 0.0, 16.785],
+  [0.0, 0.0, 22.785],
+  [0.0, 0.0, 28.785],
+  [0.0, 0.0, 34.785],
+  [0.0, 0.0, 40.785],
+  [0.0, 0.0, 46.785],
+]
+head_position    = [0.0, 0.0, 1.785]
+tail_position    = [0.0, 0.0, 16.785]
+x_position       = [0.64, 0.0, 1.785]
+y_position       = [0.0, 0.64, 1.785]

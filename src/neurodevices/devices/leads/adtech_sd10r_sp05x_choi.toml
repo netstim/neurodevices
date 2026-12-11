@@ -1,0 +1,29 @@
+schema_version   = 1
+family           = "lead"
+name             = "Ad-Tech SD10R-SP05X Choi"
+vendor           = "Ad-Tech Medical"
+group            = "Ad-Tech SD (sEEG)"
+note             = "Lead-DBS 3.2.1's values for a variant of the SD10R-SP05X, with no published source; its 2.4 mm gap differs from Ad-Tech's standard 2.59 mm."
+num_contacts     = 10
+contact_spacing  = 2.4
+contact_length   = 2.4
+lead_diameter    = 1.1
+tip_length       = 1.0
+directional      = false
+tip_is_contact   = false
+coords_mm        = [
+  [0.0, 0.0, 2.2],
+  [0.0, 0.0, 7.0],
+  [0.0, 0.0, 11.8],
+  [0.0, 0.0, 16.6],
+  [0.0, 0.0, 21.4],
+  [0.0, 0.0, 26.2],
+  [0.0, 0.0, 31.0],
+  [0.0, 0.0, 35.8],
+  [0.0, 0.0, 40.6],
+  [0.0, 0.0, 45.4],
+]
+head_position    = [0.0, 0.0, 2.2]
+tail_position    = [0.0, 0.0, 16.6]
+x_position       = [0.55, 0.0, 2.2]
+y_position       = [0.0, 0.55, 2.2]

@@ -1,0 +1,42 @@
+schema_version   = 1
+family           = "lead"
+name             = "Boston Scientific Vercise Directed"
+vendor           = "Boston Scientific"
+group            = "Boston Scientific Vercise"
+source           = [
+  "gudid:08714729905271",
+  "pma:P150031",
+  "Boston Scientific Vercise DBS Surgical Implant Manual 92328632-09 Rev B",
+  "https://web.archive.org/web/20260312180909/https://www.bostonscientific.com/content/dam/elabeling/nm/92328632-09B_VERCISE_DBS_IFU_EN_s.pdf",
+]
+num_contacts     = 8
+contact_spacing  = 0.5
+contact_length   = 1.5
+lead_diameter    = 1.3
+tip_length       = 1.5
+directional      = true
+tip_is_contact   = true
+marker_position  = 11.0
+levels           = [[1], [2, 3, 4], [5, 6, 7], [8]]
+coords_mm        = [
+  [0.0, 0.0, 0.75],
+  [0.0, 0.65, 2.75],
+  [-0.5629165124598852, -0.32499999999999996, 2.75],
+  [0.5629165124598852, -0.32499999999999996, 2.75],
+  [0.0, 0.65, 4.75],
+  [-0.5629165124598852, -0.32499999999999996, 4.75],
+  [0.5629165124598852, -0.32499999999999996, 4.75],
+  [0.0, 0.0, 6.75],
+]
+head_position    = [0.0, 0.0, 0.75]
+tail_position    = [0.0, 0.0, 6.75]
+x_position       = [0.65, 0.0, 0.75]
+y_position       = [0.0, 0.65, 0.75]
+# segment_arc: as Lead-DBS 3.2.1's mesh draws it; no Boston document states it.
+segment_arc      = 90.0
+marker           = [
+  { z = [9.5, 10.0] },
+  { z = [10.0, 12.0], facing = 2, arc = 150.0 },
+  { z = [12.0, 12.5] },
+]
+marker_source    = "End rings and a band whose solid part faces contact 2 (2A) per Boston's implant manual 92328632-09 Rev B (Table 22 drawing; Fig. 11; p. 11: the solid portion aligns with Contact 2) and US 10,525,257 B2 (FIG. 3); the band's position agrees with the to-scale Table 22 drawing; the 0.5 mm ring widths and the 150 deg solid arc (210 deg window) measured from the Lead-DBS 3.2.1 mesh"

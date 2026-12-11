@@ -1,0 +1,167 @@
+# MagVenture MC-B35: values read on the documents in _documents.toml.
+schema_version = 1
+family = "coil"
+name = "MagVenture MC-B35"
+vendor = "MagVenture"
+models = ["MC-B35"]
+catalogue_numbers = ["9016E0671"]
+status = "current"
+shape = "figure-of-eight"
+cooling = "none"
+sham = "none"
+handle = "orthogonal"
+stimulators = ["MagPro R20", "MagPro R20+", "MagPro R20+ with Express Solution", "MagPro R30", "MagPro R30 inclusive MagOption", "MagPro X100", "MagPro X100 inclusive MagOption"]
+note = "The handle stands orthogonal to the coil surface; the frame's y axis has no handle direction to follow (SCHEMA.md, 'Frame and units')."
+
+[sources]
+models = ["mv2024: pdf p. 13 (printed p. 25)", "mvweb-mc-b35"]
+catalogue_numbers = ["mv2024: pdf p. 13 (printed p. 25)", "mvweb-mc-b35"]
+status = ["mv2024: pdf p. 13 (printed p. 25)", "mvweb-mc-b35"]
+shape = ["mv2024: pdf p. 13 (printed p. 25)", "mvweb-mc-b35"]
+cooling = ["mv2024: pdf p. 13 (printed p. 25)", "mvweb-mc-b35"]
+sham = ["mv2024: pdf p. 13 (printed p. 25)"]
+handle = ["mv2011: p. 13", "mvweb-mc-b35"]
+stimulators = ["mvweb-mc-b35"]
+
+[drawing]
+source = "mv2011"
+reason = "MV2011 is the one document that states the casing's thickness together with the winding; the drawing takes no value from another edition"
+wing_spacing = { drawn = 47.0, convention = "not stated; the wings drawn side by side, touching: their centres one outer winding diameter apart (DECISIONS.md, D17)" }
+winding_depth = { drawn = 4.5, convention = "not stated; the winding's head-side face drawn in the casing's head-side surface, so its mid-plane lies half the winding height deep (DECISIONS.md, D18)" }
+
+[[values]]
+key = "casing.weight"
+value = 0.6
+class = "manufacturer"
+source = "mv2011"
+where = "p. 13"
+quote = "Weight of transducer head 0.6kg"
+
+[[values]]
+key = "casing.cable_length"
+value = 1.5
+class = "manufacturer"
+source = "mv2011"
+where = "p. 13"
+quote = "Cable length 1.5m"
+
+[[values]]
+key = "casing.outline"
+value = "103 x 55 x 18 mm"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 13"
+quote = "Dimensions of transducer head 103 x 55 x 18 mm"
+
+[[values]]
+key = "casing.length"
+value = 103.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 13"
+quote = "Dimensions of transducer head 103 x 55 x 18 mm"
+
+[[values]]
+key = "casing.width"
+value = 55.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 13"
+quote = "Dimensions of transducer head 103 x 55 x 18 mm"
+
+[[values]]
+key = "casing.thickness"
+value = 18.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 13"
+quote = "Dimensions of transducer head 103 x 55 x 18 mm"
+
+[[values]]
+key = "winding.inner_diameter"
+value = 24.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 13"
+quote = "Inner diameter 24mm"
+
+[[values]]
+key = "winding.outer_diameter"
+value = 47.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 13"
+quote = "Outer diameter 47mm"
+
+[[values]]
+key = "winding.height"
+value = 9.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 13"
+quote = "Winding height 9mm"
+
+[[values]]
+key = "winding.turns"
+value = "2x (3 x 4)"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 13"
+quote = "Number of windings 2x (3 x 4)"
+
+[[values]]
+key = "performance.dbdt_near_surface"
+value = 50.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 13"
+quote = "Max initial dB/dt 50 kT/s near the coil surface"
+
+[[values]]
+key = "performance.pulse_width"
+value = 280.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 13"
+quote = "Active pulse width 280μs (Biphasic)"
+note = "biphasic"
+
+[[values]]
+key = "casing.outline"
+value = "103 x 55 mm / 4.05 x 2.16 in."
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 13 (printed p. 25)"
+quote = "Outer dimensions 103 x 55 mm / 4.05 x 2.16 in."
+
+[[values]]
+key = "casing.length"
+value = 103.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 13 (printed p. 25)"
+quote = "Outer dimensions 103 x 55 mm / 4.05 x 2.16 in."
+
+[[values]]
+key = "casing.width"
+value = 55.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 13 (printed p. 25)"
+quote = "Outer dimensions 103 x 55 mm / 4.05 x 2.16 in."
+
+[[values]]
+key = "performance.penetration_depth"
+value = 27.5
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 13 (printed p. 25)"
+quote = "Penetration depth (70 V/m) 27.5 mm / 1.08 in."
+
+[[values]]
+key = "performance.gradient_20mm"
+value = 10.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 13 (printed p. 25)"
+quote = "Gradient at 20 mm: 10 kT/s"

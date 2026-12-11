@@ -1,0 +1,27 @@
+schema_version   = 1
+family           = "lead"
+name             = "2069-EPC-05C-35"
+vendor           = "Alcis"
+group            = "Alcis (sEEG depth/coagulation)"
+source           = [
+  "Alcis Neuro catalogue (English) SEPT2023 V2, range 2069-EPC Type C",
+  "https://web.archive.org/web/20240714194052/https://www.alcis.net/wp-content/uploads/2024/05/ALCIS-NEURO-CATALOGUE-anglais-SEPT2023-V2.pdf",
+]
+num_contacts     = 5
+contact_spacing  = 1.5
+contact_length   = 2.0
+lead_diameter    = 0.8
+tip_length       = 2.0
+directional      = false
+tip_is_contact   = true
+coords_mm        = [
+  [0.0, 0.0, 1.0],
+  [0.0, 0.0, 4.5],
+  [0.0, 0.0, 8.0],
+  [0.0, 0.0, 11.5],
+  [0.0, 0.0, 15.0],
+]
+head_position    = [0.0, 0.0, 1.0]
+tail_position    = [0.0, 0.0, 11.5]
+x_position       = [0.4, 0.0, 1.0]
+y_position       = [0.0, 0.4, 1.0]

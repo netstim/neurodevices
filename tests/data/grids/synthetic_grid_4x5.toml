@@ -1,0 +1,41 @@
+# A synthetic test fixture: no product has these values.
+schema_version = 1
+family = "grid"
+name = "Synthetic Grid 4x5"
+vendor = "Synthetic"
+models = ["SYN-G20"]
+kind = "grid"
+
+[layout]
+rows = 4
+cols = 5
+pitch = 10.0
+row_pitch = 8.0
+order = "rows-serpentine"
+next_row = "+y"
+
+[contact]
+exposed_diameter = 3.0
+material = "stainless steel"
+thickness = 0.2
+exposed_area = 7.1
+
+[sheet]
+thickness = { drawn = 0.8, convention = "fixture: the stated upper bound", at_most = 0.8 }
+size = [52.0, 34.0]
+centre = { drawn = [20.0, 12.0], convention = "fixture: centred on the contacts" }
+corner_radius = 0.0
+
+[[tails]]
+edge = "-y"
+contacts = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+[[tails]]
+edge = "-y"
+contacts = [11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+[sources]
+layout = ["Synthetic test fixture, not a product"]
+contact = ["Synthetic test fixture, not a product"]
+sheet = ["Synthetic test fixture, not a product"]
+tails = ["Synthetic test fixture, not a product"]

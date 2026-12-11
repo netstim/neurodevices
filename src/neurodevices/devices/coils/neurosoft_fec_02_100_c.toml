@@ -1,0 +1,104 @@
+# Neurosoft FEC-02-100-C: values read on the documents in _documents.toml.
+schema_version = 1
+family = "coil"
+name = "Neurosoft FEC-02-100-C"
+vendor = "Neurosoft"
+models = ["FEC-02-100-C"]
+status = "unknown"
+shape = "figure-of-eight"
+cooling = "liquid"
+core = "air"
+note = "The winding is oval: K160309 gives each diameter as two numbers, measured as its Fig. 1 shows (a x b, A x B), without saying which is which."
+
+[sources]
+models = ["k160309: p. 5-1"]
+status = ["k160309: p. 5-1"]
+shape = ["k160309: p. 5-3"]
+cooling = ["k160309: p. 5-3"]
+core = ["k160309: p. 5-3"]
+
+[drawing]
+none = "The winding is oval and no casing dimensions are stated."
+
+[[values]]
+key = "winding.inner_loop"
+value = "47x50 mm"
+class = "regulatory"
+source = "k160309"
+where = "p. 5-4, Table 5.1, Neurosoft TMS column, FEC-02-100-C"
+quote = "Inner diameter - 47x50 mm"
+
+[[values]]
+key = "winding.outer_loop"
+value = "97x100 mm"
+class = "regulatory"
+source = "k160309"
+where = "p. 5-4, Table 5.1, Neurosoft TMS column, FEC-02-100-C"
+quote = "Outer diameter - 97x100 mm"
+
+[[values]]
+key = "winding.area"
+value = 184725.0
+class = "regulatory"
+source = "k160309"
+where = "p. 5-4, Table 5.1, Neurosoft TMS column, FEC-02-100-C"
+quote = "Area = 184725 mm2"
+note = "as printed; the FEC-02-100, with the same loops, states 91560 mm²"
+
+[[values]]
+key = "winding.inductance"
+value = 10.0
+class = "regulatory"
+source = "k160309"
+where = "p. 5-4, Table 5.1, Neurosoft TMS column, FEC-02-100-C"
+quote = "Average Inductance 10 μH"
+
+[[values]]
+key = "winding.turns"
+value = "16 (4 turns/wing x 2 wings x 2 layers)"
+class = "regulatory"
+source = "k160309"
+where = "p. 5-4, Table 5.1, Neurosoft TMS column, FEC-02-100-C"
+quote = "N = 16 (4 turns/wing x 2 wings x 2 layers)"
+
+[[values]]
+key = "winding.turns_per_wing"
+value = 4
+class = "regulatory"
+source = "k160309"
+where = "p. 5-4, Table 5.1, Neurosoft TMS column, FEC-02-100-C"
+quote = "N = 16 (4 turns/wing x 2 wings x 2 layers)"
+note = "4 turns per wing in each of 2 layers"
+
+[[values]]
+key = "winding.layers"
+value = 2
+class = "regulatory"
+source = "k160309"
+where = "p. 5-4, Table 5.1, Neurosoft TMS column, FEC-02-100-C"
+quote = "N = 16 (4 turns/wing x 2 wings x 2 layers)"
+
+[[values]]
+key = "winding.conductor"
+value = "flat spiral winding"
+class = "regulatory"
+source = "k160309"
+where = "p. 5-4, Table 5.1, Neurosoft TMS column, FEC-02-100-C"
+quote = "Flat spiral winding"
+
+[[values]]
+key = "performance.dbdt_near_surface"
+value = 25.0
+class = "regulatory"
+source = "k160309"
+where = "p. 5-4, Table 5.1, row 'Max initial dB/dt (kT/s) near the coil surface'"
+quote = "FEC-02-100-C 25"
+
+[[values]]
+key = "performance.pulse_width"
+value = 280.0
+class = "regulatory"
+source = "k160309"
+where = "p. 5-4, Table 5.1, row 'Active pulse width (µs)', Neurosoft TMS column"
+quote = "280"
+note = "of the Neurosoft TMS system"

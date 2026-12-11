@@ -1,0 +1,40 @@
+schema_version   = 1
+family           = "lead"
+name             = "Ad-Tech SD14R-SP05X"
+vendor           = "Ad-Tech Medical"
+group            = "Ad-Tech SD (sEEG)"
+source           = [
+  "gudid:00841823109477",
+  "https://web.archive.org/web/20240709203134/https://www.cephalon.eu/wp-content/uploads/2010/03/AdTech-2014-Product-Catalog.pdf",
+  "https://web.archive.org/web/20210114215134/https://www.cephalon.eu/wp-content/uploads/2018/01/AdTech-2016-product-catalog.pdf",
+  "https://web.archive.org/web/20240616000125/https://www.cormedica.fr/wp-content/uploads/2022/03/DOCUMENTATION-ELECTRODE.pdf",
+  "https://web.archive.org/web/20250520120731/https://adtechmedical.com/sites/default/files/inline-files/AT10019-B%20Rev.%20F%20Spencer%20Probe%20and%20Monopolar%20Depth%20Electrodes%20%28EU%29_0.pdf",
+]
+note             = "The 2 mm tip follows Ad-Tech's 2014 and 2016 catalogues; the 2019 catalogue draws 1 mm."
+num_contacts     = 14
+contact_spacing  = 2.59
+contact_length   = 2.41
+lead_diameter    = 1.12
+tip_length       = 2.0
+directional      = false
+tip_is_contact   = false
+coords_mm        = [
+  [0.0, 0.0, 3.205],
+  [0.0, 0.0, 8.205],
+  [0.0, 0.0, 13.205],
+  [0.0, 0.0, 18.205],
+  [0.0, 0.0, 23.205],
+  [0.0, 0.0, 28.205],
+  [0.0, 0.0, 33.205],
+  [0.0, 0.0, 38.205],
+  [0.0, 0.0, 43.205],
+  [0.0, 0.0, 48.205],
+  [0.0, 0.0, 53.205],
+  [0.0, 0.0, 58.205],
+  [0.0, 0.0, 63.205],
+  [0.0, 0.0, 68.205],
+]
+head_position    = [0.0, 0.0, 3.205]
+tail_position    = [0.0, 0.0, 18.205]
+x_position       = [0.56, 0.0, 3.205]
+y_position       = [0.0, 0.56, 3.205]

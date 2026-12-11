@@ -1,0 +1,45 @@
+schema_version   = 1
+family           = "lead"
+name             = "DIXI MM08-12L41"
+vendor           = "DIXI Medical"
+group            = "DIXI Medical (sEEG)"
+source           = [
+  "gudid:03664539004242",
+  "gudid:03664539004259",
+  "gudid:03664539004266",
+  "gudid:03664539004273",
+  "gudid:03664539004280",
+  "gudid:03664539004297",
+  "gudid:03664539004303",
+  "gudid:03664539004310",
+  "gudid:03664539004327",
+  "gudid:03664539004334",
+  "gudid:03664539004341",
+  "510k:K202087",
+]
+note             = "Macro contacts only, no micro wires (covers MM08-12L41D08 to -P08, every micro-wire exit), with the same contacts as the D08-12AM."
+num_contacts     = 12
+contact_spacing  = 1.5
+contact_length   = 2.0
+lead_diameter    = 0.8
+tip_length       = 2.0
+directional      = false
+tip_is_contact   = true
+coords_mm        = [
+  [0.0, 0.0, 1.0],
+  [0.0, 0.0, 4.5],
+  [0.0, 0.0, 8.0],
+  [0.0, 0.0, 11.5],
+  [0.0, 0.0, 15.0],
+  [0.0, 0.0, 18.5],
+  [0.0, 0.0, 22.0],
+  [0.0, 0.0, 25.5],
+  [0.0, 0.0, 29.0],
+  [0.0, 0.0, 32.5],
+  [0.0, 0.0, 36.0],
+  [0.0, 0.0, 39.5],
+]
+head_position    = [0.0, 0.0, 1.0]
+tail_position    = [0.0, 0.0, 11.5]
+x_position       = [0.4, 0.0, 1.0]
+y_position       = [0.0, 0.4, 1.0]

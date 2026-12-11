@@ -1,0 +1,127 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "neurodevices build output leads.json, format neurodevices.leads version 2",
+ "description": "The index of every lead written by python -m neurodevices.build (docs/formats.md, leads.json). Lengths in mm, angles in degrees, points in each lead's own frame.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": ["format", "format_version", "schema_version", "neurodevices_version", "data_digest", "content_hash", "units", "frame", "lookup", "mesh", "leads"],
+ "properties": {
+  "format": {"const": "neurodevices.leads"},
+  "format_version": {"const": 2},
+  "schema_version": {"const": 1},
+  "neurodevices_version": {"type": "string"},
+  "data_digest": {"$ref": "#/$defs/sha256"},
+  "content_hash": {"$ref": "#/$defs/sha256"},
+  "units": {"const": "mm"},
+  "frame": {"type": "string"},
+  "lookup": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": ["normalize", "vendor_renames"],
+   "properties": {
+    "normalize": {"type": "string"},
+    "vendor_renames": {"type": "array", "items": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "string"}}}
+   }
+  },
+  "mesh": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": ["format", "version", "resolution", "shaft_top"],
+   "properties": {
+    "format": {"const": "neurodevices.leadmesh"},
+    "version": {"const": 1},
+    "resolution": {"type": "integer", "minimum": 3},
+    "shaft_top": {"type": "number"}
+   }
+  },
+  "leads": {"type": "array", "items": {"$ref": "#/$defs/lead"}}
+ },
+ "$defs": {
+  "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+  "vec3": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"type": "number"}},
+  "lead": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": ["id", "name", "vendor", "group", "keys", "note", "num_contacts", "directional", "tip_is_contact", "levels", "lead_diameter", "contact_diameter", "tip_diameter", "gap_diameter", "contact_length", "tip_length", "anchors", "contacts", "segment_arc", "marker", "consumers", "mesh"],
+   "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(?:[_-][a-z0-9]+)*$"},
+    "name": {"type": "string"},
+    "vendor": {"type": "string"},
+    "group": {"type": "string"},
+    "keys": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^[a-z0-9]+(?:_[a-z0-9]+)*$"}},
+    "note": {"type": ["string", "null"]},
+    "num_contacts": {"type": "integer", "minimum": 1},
+    "directional": {"type": "boolean"},
+    "tip_is_contact": {"type": "boolean"},
+    "levels": {"type": "array", "minItems": 1, "items": {"type": "array", "minItems": 1, "items": {"type": "integer", "minimum": 1}}},
+    "lead_diameter": {"type": "number", "exclusiveMinimum": 0},
+    "contact_diameter": {"type": "number"},
+    "tip_diameter": {"type": "number"},
+    "gap_diameter": {"type": "number"},
+    "contact_length": {"type": "number"},
+    "tip_length": {"type": "number", "minimum": 0},
+    "anchors": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": ["head", "tail", "x", "y"],
+     "properties": {"head": {"$ref": "#/$defs/vec3"}, "tail": {"$ref": "#/$defs/vec3"}, "x": {"$ref": "#/$defs/vec3"}, "y": {"$ref": "#/$defs/vec3"}}
+    },
+    "contacts": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/vec3"}},
+    "segment_arc": {"type": ["number", "null"]},
+    "marker": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/marker"}]},
+    "consumers": {
+     "type": "object",
+     "required": ["leaddbs3"],
+     "properties": {
+      "leaddbs3": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": ["contacts_moved"],
+       "properties": {"contacts_moved": {"type": "boolean"}}
+      }
+     }
+    },
+    "mesh": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": ["file", "sha256", "bytes", "parts"],
+     "properties": {
+      "file": {"type": "string"},
+      "sha256": {"$ref": "#/$defs/sha256"},
+      "bytes": {"type": "integer", "minimum": 0},
+      "parts": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": ["contact", "marker", "insulation"],
+       "properties": {"contact": {"type": "integer", "minimum": 0}, "marker": {"type": "integer", "minimum": 0}, "insulation": {"type": "integer", "minimum": 0}}
+      }
+     }
+    }
+   }
+  },
+  "marker": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": ["position", "source", "pieces"],
+   "properties": {
+    "position": {"type": "number"},
+    "source": {"type": "string"},
+    "pieces": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/piece"}}
+   }
+  },
+  "piece": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": ["z", "open_ended", "facing", "arc", "edge", "taper", "stripe"],
+   "properties": {
+    "z": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number"}},
+    "open_ended": {"type": "boolean"},
+    "facing": {"type": ["integer", "null"], "minimum": 1},
+    "arc": {"oneOf": [{"type": "number"}, {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number"}}]},
+    "edge": {"type": ["number", "null"]},
+    "taper": {"enum": ["linear", "plane", null]},
+    "stripe": {"type": "boolean"}
+   }
+  }
+ }
+}

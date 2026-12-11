@@ -1,0 +1,147 @@
+# MagVenture Cool-125: values read on the documents in _documents.toml.
+schema_version = 1
+family = "coil"
+name = "MagVenture Cool-125"
+vendor = "MagVenture"
+models = ["Cool-125"]
+catalogue_numbers = ["9016E0511"]
+status = "current"
+shape = "circular"
+cooling = "liquid"
+sham = "none"
+stimulators = ["MagPro R30", "MagPro R30 inclusive MagOption", "MagPro X100", "MagPro X100 inclusive MagOption"]
+
+[sources]
+models = ["mv2024: pdf p. 13 (printed p. 24)", "mvweb-cool-125"]
+catalogue_numbers = ["mv2024: pdf p. 13 (printed p. 24)", "mvweb-cool-125"]
+status = ["mv2024: pdf p. 13 (printed p. 24)", "mvweb-cool-125"]
+shape = ["mv2024: pdf p. 13 (printed p. 24)", "mvweb-cool-125"]
+cooling = ["mv2024: pdf p. 13 (printed p. 24)", "mv2011: p. 30", "mv2011: p. 31 (Coil Cooler Unit: 'Equipped with special liquid cooling media')"]
+sham = ["mv2024: pdf p. 13 (printed p. 24)"]
+stimulators = ["mvweb-cool-125"]
+
+[drawing]
+source = "mv2011"
+reason = "MV2011 is the one document that states the casing's thickness together with the winding; the drawing takes no value from another edition"
+winding_depth = { drawn = 6.0, convention = "not stated; the winding's head-side face drawn in the casing's head-side surface, so its mid-plane lies half the winding height deep (DECISIONS.md, D18)" }
+
+[[values]]
+key = "casing.weight"
+value = 2.5
+class = "manufacturer"
+source = "mv2011"
+where = "p. 30"
+quote = "Weight of transducer head 2.5kg"
+
+[[values]]
+key = "casing.cable_length"
+value = 1.3
+class = "manufacturer"
+source = "mv2011"
+where = "p. 30"
+quote = "Cable length 1,3m"
+
+[[values]]
+key = "casing.outline"
+value = "ø140 x 45 mm"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 30"
+quote = "Dimensions of transducer head ø140 x 45 mm"
+
+[[values]]
+key = "casing.diameter"
+value = 140.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 30"
+quote = "Dimensions of transducer head ø140 x 45 mm"
+
+[[values]]
+key = "casing.thickness"
+value = 45.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 30"
+quote = "Dimensions of transducer head ø140 x 45 mm"
+
+[[values]]
+key = "winding.inner_diameter"
+value = 15.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 30"
+quote = "Inner diameter 15mm"
+
+[[values]]
+key = "winding.outer_diameter"
+value = 121.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 30"
+quote = "Outer diameter 121mm"
+
+[[values]]
+key = "winding.height"
+value = 12.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 30"
+quote = "Winding height 12mm"
+
+[[values]]
+key = "winding.turns"
+value = "15"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 30"
+quote = "Number of windings 15"
+
+[[values]]
+key = "performance.dbdt_near_surface"
+value = 34.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 30"
+quote = "Max initial dB/dt 34 kT/s near the coil surface"
+
+[[values]]
+key = "performance.pulse_width"
+value = 280.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 30"
+quote = "Active pulse width 280μs (Biphasic)"
+note = "biphasic"
+
+[[values]]
+key = "casing.outline"
+value = "ø140 mm / 5.51 in."
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 13 (printed p. 24)"
+quote = "Outer diameter ø140 mm / 5.51 in."
+
+[[values]]
+key = "casing.diameter"
+value = 140.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 13 (printed p. 24)"
+quote = "Outer diameter ø140 mm / 5.51 in."
+
+[[values]]
+key = "performance.penetration_depth"
+value = 37.7
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 13 (printed p. 24)"
+quote = "Penetration depth (70 V/m) 37.7 mm / 1.48 in."
+
+[[values]]
+key = "performance.gradient_20mm"
+value = 16.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 13 (printed p. 24)"
+quote = "Gradient at 20 mm: 16 kT/s"

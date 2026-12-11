@@ -1,0 +1,31 @@
+schema_version   = 1
+family           = "lead"
+name             = "SDE-08 S8"
+vendor           = "Sinovation"
+group            = "Sinovation SDE-08 (sEEG)"
+source           = [
+  "doi:10.3389/fneur.2018.00644",
+  "doi:10.3389/fneur.2019.01093",
+]
+note             = "The tip is a 2 mm contact; only Lead-DBS 3.2.1 separates this model from its Legacy version, whose 1.5 mm tip is insulated."
+num_contacts     = 8
+contact_spacing  = 1.5
+contact_length   = 2.0
+lead_diameter    = 0.8
+tip_length       = 2.0
+directional      = false
+tip_is_contact   = true
+coords_mm        = [
+  [0.0, 0.0, 1.0],
+  [0.0, 0.0, 4.5],
+  [0.0, 0.0, 8.0],
+  [0.0, 0.0, 11.5],
+  [0.0, 0.0, 15.0],
+  [0.0, 0.0, 18.5],
+  [0.0, 0.0, 22.0],
+  [0.0, 0.0, 25.5],
+]
+head_position    = [0.0, 0.0, 1.0]
+tail_position    = [0.0, 0.0, 11.5]
+x_position       = [0.4, 0.0, 1.0]
+y_position       = [0.0, 0.4, 1.0]

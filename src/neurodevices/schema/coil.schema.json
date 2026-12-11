@@ -1,0 +1,511 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "neurodevices TMS coil file, schema version 1",
+ "description": "One TMS coil model, devices/coils/<id>.toml, as parsed from TOML. SCHEMA.md next to the coil files is the field reference; this schema checks the form of each field. The loader (neurodevices.coils.coil_from_toml) checks more: that every source is in _documents.toml and a statement's class is its document's, that each descriptive field has a source, that the drawing's values come from its one document and fit together. Lengths in mm unless a key's unit says otherwise (SCHEMA.md, 'Value keys').",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "drawing",
+  "family",
+  "models",
+  "name",
+  "schema_version",
+  "shape",
+  "sources",
+  "status",
+  "vendor"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": 1
+  },
+  "family": {
+   "const": "coil"
+  },
+  "name": {
+   "$ref": "#/$defs/text",
+   "description": "Display name, unique across coils after normalizing."
+  },
+  "vendor": {
+   "$ref": "#/$defs/text"
+  },
+  "models": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "$ref": "#/$defs/text"
+   }
+  },
+  "catalogue_numbers": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/text"
+   }
+  },
+  "status": {
+   "enum": [
+    "current",
+    "legacy",
+    "unknown"
+   ]
+  },
+  "shape": {
+   "enum": [
+    "figure-of-eight",
+    "circular",
+    "double-cone",
+    "parabolic",
+    "racetrack",
+    "h-coil",
+    "twin"
+   ]
+  },
+  "cooling": {
+   "enum": [
+    "none",
+    "static",
+    "liquid",
+    "air"
+   ]
+  },
+  "sham": {
+   "enum": [
+    "none",
+    "placebo"
+   ]
+  },
+  "face": {
+   "enum": [
+    "flat",
+    "bent",
+    "concave"
+   ]
+  },
+  "handle": {
+   "enum": [
+    "in-plane",
+    "orthogonal"
+   ]
+  },
+  "core": {
+   "enum": [
+    "air",
+    "ferromagnetic"
+   ]
+  },
+  "stimulators": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/text"
+   }
+  },
+  "note": {
+   "$ref": "#/$defs/text"
+  },
+  "sources": {
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "catalogue_numbers": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    },
+    "cooling": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    },
+    "core": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    },
+    "face": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    },
+    "handle": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    },
+    "models": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    },
+    "sham": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    },
+    "shape": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    },
+    "status": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    },
+    "stimulators": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    }
+   },
+   "description": "Each descriptive field's sources."
+  },
+  "values": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/statement"
+   }
+  },
+  "field_models": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/field_model"
+   }
+  },
+  "drawing": {
+   "oneOf": [
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "none"
+     ],
+     "properties": {
+      "none": {
+       "$ref": "#/$defs/text",
+       "description": "Why the coil is not drawn."
+      }
+     }
+    },
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "source",
+      "reason"
+     ],
+     "properties": {
+      "source": {
+       "$ref": "#/$defs/ref"
+      },
+      "reason": {
+       "$ref": "#/$defs/text"
+      },
+      "winding_depth": {
+       "$ref": "#/$defs/drawn"
+      },
+      "wing_spacing": {
+       "$ref": "#/$defs/drawn"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "$defs": {
+  "text": {
+   "type": "string",
+   "minLength": 1
+  },
+  "ref": {
+   "type": "string",
+   "pattern": "^[a-z0-9]+(?:[-_.][a-z0-9]+)*(?:: .+)?$",
+   "description": "A document id of _documents.toml, optionally ': ' and where in it."
+  },
+  "drawn": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "drawn",
+    "convention"
+   ],
+   "properties": {
+    "drawn": {
+     "type": "number",
+     "exclusiveMinimum": 0
+    },
+    "convention": {
+     "$ref": "#/$defs/text"
+    }
+   },
+   "description": "A value drawn, not stated, with the convention it follows (DECISIONS.md)."
+  },
+  "statement": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "key",
+    "value",
+    "class",
+    "source",
+    "where",
+    "quote"
+   ],
+   "properties": {
+    "key": {
+     "enum": [
+      "casing.cable_length",
+      "casing.diameter",
+      "casing.head_side_wall",
+      "casing.length",
+      "casing.outline",
+      "casing.thickness",
+      "casing.thickness_max",
+      "casing.thickness_min",
+      "casing.weight",
+      "casing.width",
+      "casing.wing_diameter",
+      "face.angle",
+      "performance.dbdt_at_surface",
+      "performance.dbdt_near_surface",
+      "performance.didt_max",
+      "performance.field_strength",
+      "performance.gradient_20mm",
+      "performance.peak_b_at_surface",
+      "performance.peak_e_20mm",
+      "performance.penetration_depth",
+      "performance.pulse_width",
+      "performance.pulses_before_warmup",
+      "winding.area",
+      "winding.conductor",
+      "winding.conductor_area",
+      "winding.diameter",
+      "winding.height",
+      "winding.inductance",
+      "winding.inner_diameter",
+      "winding.inner_loop",
+      "winding.layers",
+      "winding.outer_diameter",
+      "winding.outer_loop",
+      "winding.overlap",
+      "winding.surface_gap",
+      "winding.turns",
+      "winding.turns_per_wing",
+      "winding.wing_angle",
+      "winding.wing_centre_distance",
+      "winding.wing_gap"
+     ]
+    },
+    "value": {
+     "anyOf": [
+      {
+       "type": "number",
+       "minimum": 0
+      },
+      {
+       "$ref": "#/$defs/text"
+      }
+     ]
+    },
+    "class": {
+     "enum": [
+      "manufacturer",
+      "regulatory",
+      "measured",
+      "compiled"
+     ]
+    },
+    "source": {
+     "type": "string",
+     "pattern": "^[a-z0-9]+(?:[-_.][a-z0-9]+)*$"
+    },
+    "where": {
+     "$ref": "#/$defs/text"
+    },
+    "quote": {
+     "$ref": "#/$defs/text",
+     "description": "The words the value was read from, verbatim."
+    },
+    "variant": {
+     "$ref": "#/$defs/text"
+    },
+    "note": {
+     "$ref": "#/$defs/text"
+    }
+   },
+   "allOf": [
+    {
+     "if": {
+      "properties": {
+       "key": {
+        "enum": [
+         "casing.cable_length",
+         "casing.diameter",
+         "casing.head_side_wall",
+         "casing.length",
+         "casing.thickness",
+         "casing.thickness_max",
+         "casing.thickness_min",
+         "casing.weight",
+         "casing.width",
+         "casing.wing_diameter",
+         "face.angle",
+         "performance.dbdt_at_surface",
+         "performance.dbdt_near_surface",
+         "performance.didt_max",
+         "performance.field_strength",
+         "performance.gradient_20mm",
+         "performance.peak_b_at_surface",
+         "performance.peak_e_20mm",
+         "performance.penetration_depth",
+         "performance.pulse_width",
+         "winding.area",
+         "winding.conductor_area",
+         "winding.height",
+         "winding.inductance",
+         "winding.inner_diameter",
+         "winding.outer_diameter",
+         "winding.overlap",
+         "winding.surface_gap",
+         "winding.wing_centre_distance",
+         "winding.wing_gap"
+        ]
+       }
+      }
+     },
+     "then": {
+      "properties": {
+       "value": {
+        "type": "number"
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "key": {
+        "enum": [
+         "winding.layers",
+         "winding.turns_per_wing"
+        ]
+       }
+      }
+     },
+     "then": {
+      "properties": {
+       "value": {
+        "type": "integer",
+        "minimum": 1
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "key": {
+        "enum": [
+         "casing.outline",
+         "performance.pulses_before_warmup",
+         "winding.conductor",
+         "winding.diameter",
+         "winding.inner_loop",
+         "winding.outer_loop",
+         "winding.turns",
+         "winding.wing_angle"
+        ]
+       }
+      }
+     },
+     "then": {
+      "properties": {
+       "value": {
+        "$ref": "#/$defs/text"
+       }
+      }
+     }
+    }
+   ]
+  },
+  "field_model": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "project",
+    "format",
+    "licence",
+    "repository",
+    "path"
+   ],
+   "properties": {
+    "project": {
+     "type": "string",
+     "minLength": 1
+    },
+    "format": {
+     "enum": [
+      "ccd",
+      "tcd",
+      "nifti"
+     ]
+    },
+    "licence": {
+     "type": "string",
+     "minLength": 1
+    },
+    "repository": {
+     "type": "string",
+     "minLength": 1
+    },
+    "path": {
+     "type": "string",
+     "minLength": 1
+    },
+    "commit": {
+     "type": "string",
+     "pattern": "^[0-9a-f]{40}$"
+    },
+    "sha256": {
+     "type": "string",
+     "pattern": "^[0-9a-f]{64}$"
+    },
+    "bytes": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "reference": {
+     "type": "string",
+     "minLength": 1
+    },
+    "unit": {
+     "type": "string",
+     "minLength": 1
+    },
+    "note": {
+     "type": "string",
+     "minLength": 1
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,209 @@
+# MagVenture MC-B65-HO: values read on the documents in _documents.toml.
+schema_version = 1
+family = "coil"
+name = "MagVenture MC-B65-HO"
+vendor = "MagVenture"
+models = ["MC-B65-HO-2", "MC-B65-HO-8"]
+catalogue_numbers = ["9016E0462", "9016E0472"]
+status = "current"
+shape = "figure-of-eight"
+cooling = "none"
+sham = "none"
+handle = "orthogonal"
+stimulators = ["MagPro R20", "MagPro R20+", "MagPro R20+ with Express Solution", "MagPro R30", "MagPro R30 inclusive MagOption", "MagPro X100", "MagPro X100 inclusive MagOption"]
+note = "The two models differ in cable length (2 m and 8 m). The handle stands orthogonal to the coil housing; the frame's y axis has no handle direction to follow (SCHEMA.md, 'Frame and units'). Drakaki et al. measured an MC-B65-HO8."
+
+[sources]
+models = ["mv2024: pdf p. 14 (printed p. 26)", "mvweb-mc-b65-ho-8: MC-B65-HO-8 only"]
+catalogue_numbers = ["mv2024: pdf p. 14 (printed p. 26)", "mvweb-mc-b65-ho-8: MC-B65-HO-8 only"]
+status = ["mv2024: pdf p. 14 (printed p. 26)", "mvweb-mc-b65-ho-8"]
+shape = ["mv2024: pdf p. 14 (printed p. 26)", "mvweb-mc-b65-ho-8"]
+cooling = ["mv2024: pdf p. 14 (printed p. 26)", "mvweb-mc-b65-ho-8"]
+sham = ["mv2024: pdf p. 14 (printed p. 26)"]
+handle = ["mv2011: p. 21", "mv2024: pdf p. 14 (printed p. 26)"]
+stimulators = ["mvweb-mc-b65-ho-8"]
+
+[drawing]
+source = "mv2011"
+reason = "MV2011 is the one document that states the casing's thickness together with the winding; the drawing takes no value from another edition"
+wing_spacing = { drawn = 75.0, convention = "not stated; the wings drawn side by side, touching: their centres one outer winding diameter apart (DECISIONS.md, D17)" }
+winding_depth = { drawn = 5.5, convention = "not stated; the winding's head-side face drawn in the casing's head-side surface, so its mid-plane lies half the winding height deep (DECISIONS.md, D18)" }
+
+[[values]]
+key = "casing.weight"
+value = 0.7
+class = "manufacturer"
+source = "mv2011"
+where = "p. 21"
+quote = "Weight of transducer head 0.7kg"
+
+[[values]]
+key = "casing.outline"
+value = "162 x 85 x 22 mm"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 21"
+quote = "Dimensions of transducer head 162 x 85 x 22 mm"
+
+[[values]]
+key = "casing.length"
+value = 162.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 21"
+quote = "Dimensions of transducer head 162 x 85 x 22 mm"
+
+[[values]]
+key = "casing.width"
+value = 85.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 21"
+quote = "Dimensions of transducer head 162 x 85 x 22 mm"
+
+[[values]]
+key = "casing.thickness"
+value = 22.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 21"
+quote = "Dimensions of transducer head 162 x 85 x 22 mm"
+
+[[values]]
+key = "winding.inner_diameter"
+value = 35.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 21"
+quote = "Inner diameter 35mm"
+
+[[values]]
+key = "winding.outer_diameter"
+value = 75.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 21"
+quote = "Outer diameter 75mm"
+
+[[values]]
+key = "winding.height"
+value = 11.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 21"
+quote = "Winding height 11mm"
+
+[[values]]
+key = "winding.turns"
+value = "2x (2 x 5)"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 21"
+quote = "Number of windings 2x (2 x 5)"
+
+[[values]]
+key = "performance.dbdt_near_surface"
+value = 25.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 21"
+quote = "Max initial dB/dt 25 kT/s near the coil surface"
+
+[[values]]
+key = "performance.pulse_width"
+value = 280.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 21"
+quote = "Active pulse width 280μs (Biphasic)"
+note = "biphasic"
+
+[[values]]
+key = "casing.cable_length"
+value = 2.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 21"
+quote = "Cable length 2m (B65-HO-2)"
+variant = "MC-B65-HO-2"
+
+[[values]]
+key = "casing.cable_length"
+value = 8.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 21"
+quote = "8m (B65-HO-8)"
+variant = "MC-B65-HO-8"
+
+[[values]]
+key = "casing.outline"
+value = "165 x 85 mm / 6.5 x 3.35 in."
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 26)"
+quote = "Outer dimensions 165 x 85 mm / 6.5 x 3.35 in."
+
+[[values]]
+key = "casing.length"
+value = 165.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 26)"
+quote = "Outer dimensions 165 x 85 mm / 6.5 x 3.35 in."
+
+[[values]]
+key = "casing.width"
+value = 85.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 26)"
+quote = "Outer dimensions 165 x 85 mm / 6.5 x 3.35 in."
+
+[[values]]
+key = "performance.penetration_depth"
+value = 32.7
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 26)"
+quote = "Penetration depth (70 V/m) 32.7 mm / 1.29 in."
+
+[[values]]
+key = "performance.gradient_20mm"
+value = 9.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 26)"
+quote = "Gradient at 20 mm: 9 kT/s"
+
+[[values]]
+key = "performance.pulse_width"
+value = 337.0
+class = "measured"
+source = "drakaki2022"
+where = "Table 2, row 6"
+quote = "(SN: 1) 337 129.0 124 64.4"
+variant = "MC-B65-HO-8"
+note = "one unit, SN 1"
+
+[[values]]
+key = "performance.didt_max"
+value = 129.0
+class = "measured"
+source = "drakaki2022"
+where = "Table 2, row 6"
+quote = "(SN: 1) 337 129.0 124 64.4"
+variant = "MC-B65-HO-8"
+note = "one unit, SN 1; calculated dI/dtmax at 100 % output of the stimulator used"
+
+[[field_models]]
+project = "SimNIBS coil models of Drakaki et al. 2022 (dipole expansion fitted to field measurements)"
+format = "ccd"
+licence = "GPL-3.0 (the repository's licence; the file states none of its own)"
+repository = "https://github.com/simnibs/simnibs"
+commit = "fde509f6f8de38a4b03947944cf7ee93b8bebabe"
+path = "simnibs/resources/coil_models/Drakaki_BrainStim_2022/MagVenture_MC_B65_HO8.ccd"
+sha256 = "74182157d281b620770f75e24bfe8ca69f3bf220a181dba5502d883577d78ca3"
+reference = "doi:10.1016/j.brs.2022.04.017"
+unit = "SN 1"
+note = "measured on an MC-B65-HO8"

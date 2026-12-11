@@ -1,0 +1,88 @@
+# MAG & More PMD45-EEG: values read on the documents in _documents.toml.
+schema_version = 1
+family = "coil"
+name = "MAG & More PMD45-EEG"
+vendor = "MAG & More"
+models = ["PMD45-EEG"]
+status = "current"
+shape = "figure-of-eight"
+note = "MAG & More calls it 'Double Coil PMD45-EEG', 'Suitable for online TMS-EEG setups', and prints the winding diameter as '2 x 45' without a unit."
+
+[sources]
+models = ["mm-web"]
+status = ["mm-web"]
+shape = ["mm-web"]
+
+[drawing]
+none = "The manufacturer states no casing dimensions and the winding diameter without a unit."
+
+[[values]]
+key = "performance.pulse_width"
+value = 160.0
+class = "manufacturer"
+source = "mm-web"
+where = "'Double Coil PMD45-EEG'"
+quote = "Pulse length: 160 µs"
+
+[[values]]
+key = "performance.field_strength"
+value = 2.5
+class = "manufacturer"
+source = "mm-web"
+where = "'Double Coil PMD45-EEG'"
+quote = "2,5 T"
+note = "printed 'Field strength'; where it is reached is not stated"
+
+[[values]]
+key = "winding.turns"
+value = "2 x 12"
+class = "manufacturer"
+source = "mm-web"
+where = "'Double Coil PMD45-EEG'"
+quote = "Number of windings: 2 x 12"
+
+[[values]]
+key = "winding.diameter"
+value = "2 x 45"
+class = "manufacturer"
+source = "mm-web"
+where = "'Double Coil PMD45-EEG'"
+quote = "Winding diameter: 2 x 45"
+note = "printed without a unit"
+
+[[values]]
+key = "casing.weight"
+value = 1.1
+class = "manufacturer"
+source = "mm-web"
+where = "'Double Coil PMD45-EEG'"
+quote = "Weight 1,1 kg"
+
+[[values]]
+key = "performance.pulse_width"
+value = 174.0
+class = "measured"
+source = "drakaki2022"
+where = "Table 2, row 18"
+quote = "(SN: 481400003) 174 249.6"
+note = "one unit, SN 481400003"
+
+[[values]]
+key = "performance.didt_max"
+value = 249.6
+class = "measured"
+source = "drakaki2022"
+where = "Table 2, row 18"
+quote = "(SN: 481400003) 174 249.6"
+note = "one unit, SN 481400003; calculated dI/dtmax at 100 % output of the stimulator used"
+
+[[field_models]]
+project = "SimNIBS coil models of Drakaki et al. 2022 (dipole expansion fitted to field measurements)"
+format = "ccd"
+licence = "GPL-3.0 (the repository's licence; the file states none of its own)"
+repository = "https://github.com/simnibs/simnibs"
+commit = "fde509f6f8de38a4b03947944cf7ee93b8bebabe"
+path = "simnibs/resources/coil_models/Drakaki_BrainStim_2022/MagMore_PMD45-EEG.ccd"
+sha256 = "d8f3baffec3815cdc605f653a16b7bd2b263c03145c1842575440f09a2e23902"
+reference = "doi:10.1016/j.brs.2022.04.017"
+unit = "SN 481400003"

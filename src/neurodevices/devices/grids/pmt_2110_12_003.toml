@@ -1,0 +1,42 @@
+# PMT 2110-12-003: catalogue PN 12876 Rev. 3 (2015-06), p. 18, and AccessGUDID 00650551050902.
+schema_version = 1
+family = "grid"
+name = "PMT 2110-12-003"
+vendor = "PMT"
+kind = "strip"
+models = ["2110-12-003", "2111-12-003"]
+note = "PMT calls every catalogue dimension approximate; it states no outline. 2111-12-003 has stainless steel contacts; the file states the platinum model's. Sheet thickness: AccessGUDID 1.01 mm, the catalogue page 1 mm."
+
+[layout]
+rows = 1
+cols = 6
+pitch = 10.0
+positions = { drawn = [[0.0, 0.0], [10.0, 0.0], [20.0, 0.0], [30.0, 0.0], [40.0, 0.0], [50.0, 0.0], [0.0, 0.0], [10.0, 0.0], [20.0, 0.0], [30.0, 0.0], [40.0, 0.0], [50.0, 0.0]], convention = "each back contact (7 to 12, 7 distal) drawn behind the front contact of its place (1 to 6, 1 distal); the catalogue draws both faces alike but states no alignment (DECISIONS.md, D11)" }
+back = [7, 8, 9, 10, 11, 12]
+
+[contact]
+exposed_diameter = { drawn = 3.0, convention = "not stated; drawn as the whole stated 3.0 mm disc (DECISIONS.md, D9)" }
+diameter = 3.0
+material = "platinum"
+thickness = { drawn = 0.1, convention = "not stated; a 0.1 mm disc (DECISIONS.md, D8)" }
+
+[sheet]
+thickness = 1.01
+material = "silicone"
+margin = { drawn = 3.5, convention = "not stated; the edge 2 mm beyond the contact discs (DECISIONS.md, D6)" }
+corner_radius = { drawn = 3.5, convention = "not stated; a strip is drawn with round ends, half circles of its width (DECISIONS.md, D7)" }
+
+[[tails]]
+edge = "+x"
+contacts = [1, 2, 3, 4, 5, 6]
+
+[[tails]]
+edge = "+x"
+contacts = [7, 8, 9, 10, 11, 12]
+
+[sources]
+layout = ["PMT catalogue PN 12876 Rev. 3 (2015-06), p. 18", "gudid:00650551050902"]
+contact = ["PMT catalogue PN 12876 Rev. 3 (2015-06), p. 18", "gudid:00650551050902"]
+"sheet.thickness" = ["gudid:00650551050902"]
+"sheet.material" = ["FDA 510(k) summary K082474 (PMT Subdural Cortical Electrodes, 2009), PDF p. 2", "510k:K082474"]
+tails = ["PMT catalogue PN 12876 Rev. 3 (2015-06), p. 18"]

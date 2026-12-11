@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://github.com/netstim/neurodevices/blob/main/docs/README.md
+    about: Using the Python and npm packages, the file formats, the conventions and open questions.
+  - name: Contributing
+    url: https://github.com/netstim/neurodevices/blob/main/CONTRIBUTING.md
+    about: How to report a value or add a device, and which sources count.

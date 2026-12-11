@@ -1,0 +1,107 @@
+# Publishes a release when its tag vX.Y.Z is pushed: the Python package to PyPI and the npm
+# package to the npm registry, both by trusted publishing (no stored tokens). Each registry trusts
+# this workflow file and its environment (`pypi`, `npm`); docs/releasing.md has the steps around it.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  PIP_DISABLE_PIP_VERSION_CHECK: "1"
+
+jobs:
+  build:
+    name: Build and check both packages
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+      - name: The tag names this version
+        run: |
+          version=$(python -c 'import re; print(re.search(r"__version__ = \"(.+)\"", open("src/neurodevices/__init__.py").read())[1])')
+          test "$GITHUB_REF_NAME" = "v$version" || { echo "tag $GITHUB_REF_NAME is not v$version"; exit 1; }
+      - run: python -m pip install build twine
+      - run: python -m build
+      - run: twine check --strict dist/*
+      # The wheel alone, in a fresh environment, from outside the checkout.
+      - run: |
+          python -m venv "$RUNNER_TEMP/wheel-env"
+          "$RUNNER_TEMP/wheel-env/bin/python" -m pip install dist/*.whl
+          cd "$RUNNER_TEMP"
+          "$RUNNER_TEMP/wheel-env/bin/python" "$GITHUB_WORKSPACE/tools/smoke_test.py" --repo "$GITHUB_WORKSPACE"
+      # The npm package from the same checkout (docs/formats.md, "The npm package").
+      - run: python -m pip install -e .
+      - run: python -m neurodevices.build "$RUNNER_TEMP/npm-build" --resolution 72
+      - run: python tools/npm/build_npm.py "$RUNNER_TEMP/npm-build" "$RUNNER_TEMP/npm"
+      - run: mkdir npm-dist && npm pack "$RUNNER_TEMP/npm" --pack-destination npm-dist
+      - uses: actions/upload-artifact@v7
+        with:
+          name: dist
+          path: dist
+      - uses: actions/upload-artifact@v7
+        with:
+          name: npm-dist
+          path: npm-dist
+
+  pypi:
+    name: Publish to PyPI
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: pypi
+      url: https://pypi.org/project/neurodevices/
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: dist
+          path: dist
+      - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
+
+  npm:
+    name: Publish to npm
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: npm
+      url: https://www.npmjs.com/package/@netstim/neurodevices
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+          registry-url: https://registry.npmjs.org
+      # Trusted publishing needs npm 11.5.1 or newer.
+      - run: npm install -g npm@11
+      - uses: actions/download-artifact@v8
+        with:
+          name: npm-dist
+          path: npm-dist
+      # A version published by hand (the package's first, before the registry trusted this
+      # workflow) is skipped; npm refuses to publish a version twice.
+      - run: |
+          tarball=$(ls npm-dist/*.tgz)
+          version=$(tar -xOzf "$tarball" package/package.json | node -p 'JSON.parse(require("fs").readFileSync(0)).version')
+          if npm view "@netstim/neurodevices@$version" version 2>/dev/null | grep -q .; then
+            echo "@netstim/neurodevices@$version is already on the registry"
+          else
+            npm publish "$tarball" --access public
+          fi

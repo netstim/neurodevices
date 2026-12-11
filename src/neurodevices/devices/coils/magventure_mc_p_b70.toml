@@ -1,0 +1,169 @@
+# MagVenture MC-P-B70: values read on the documents in _documents.toml.
+schema_version = 1
+family = "coil"
+name = "MagVenture MC-P-B70"
+vendor = "MagVenture"
+models = ["MC-P-B70"]
+catalogue_numbers = ["9016E0592"]
+status = "current"
+shape = "figure-of-eight"
+cooling = "none"
+sham = "placebo"
+face = "bent"
+note = "A placebo coil: 'a placebo coil with no active magnetic stimulation' (MV2024); MV2011: 'The coil's magnetic shield provides a field reduction of approximately 80%.' MV2011 lists it as 9016E059-, MV2024 as 9016E0592."
+
+[sources]
+models = ["mv2024: pdf p. 14 (printed p. 27)"]
+catalogue_numbers = ["mv2024: pdf p. 14 (printed p. 27)"]
+status = ["mv2024: pdf p. 14 (printed p. 27)"]
+shape = ["mv2024: pdf p. 14 (printed p. 27)"]
+cooling = ["mv2024: pdf p. 14 (printed p. 27)"]
+sham = ["mv2024: pdf p. 14 (printed p. 27)"]
+face = ["mv2011: p. 33", "mv2024: pdf p. 14 (printed p. 27)"]
+
+[drawing]
+none = "The stated winding (100 mm outer diameter, two wings) is wider than the stated casing (169 mm long): the wings overlap, by an amount no manufacturer document states."
+
+[[values]]
+key = "casing.weight"
+value = 1.8
+class = "manufacturer"
+source = "mv2011"
+where = "p. 33"
+quote = "Weight of transducer head 1.8kg"
+
+[[values]]
+key = "casing.cable_length"
+value = 1.3
+class = "manufacturer"
+source = "mv2011"
+where = "p. 33"
+quote = "Cable length 1.3m"
+
+[[values]]
+key = "casing.outline"
+value = "169 x 112 x 36/53 mm"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 33"
+quote = "Dimensions of transducer head 169 x 112 x 36/53 mm"
+
+[[values]]
+key = "casing.length"
+value = 169.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 33"
+quote = "Dimensions of transducer head 169 x 112 x 36/53 mm"
+
+[[values]]
+key = "casing.width"
+value = 112.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 33"
+quote = "Dimensions of transducer head 169 x 112 x 36/53 mm"
+
+[[values]]
+key = "casing.thickness_min"
+value = 36.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 33"
+quote = "Dimensions of transducer head 169 x 112 x 36/53 mm"
+
+[[values]]
+key = "casing.thickness_max"
+value = 53.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 33"
+quote = "Dimensions of transducer head 169 x 112 x 36/53 mm"
+
+[[values]]
+key = "face.angle"
+value = 150.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 33"
+quote = "Angle 150°"
+
+[[values]]
+key = "winding.inner_diameter"
+value = 20.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 33"
+quote = "Inner diameter 20mm"
+
+[[values]]
+key = "winding.outer_diameter"
+value = 100.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 33"
+quote = "Outer diameter 100mm"
+
+[[values]]
+key = "winding.height"
+value = 6.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 33"
+quote = "Winding height 6mm"
+
+[[values]]
+key = "winding.turns"
+value = "2 x 10"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 33"
+quote = "Number of windings 2 x 10"
+
+[[values]]
+key = "casing.outline"
+value = "169 x 112 x 53 mm"
+class = "manufacturer"
+source = "mv2008"
+where = "p. 19"
+quote = "Dimensions of transducer head 169 x 112 x 53 mm"
+
+[[values]]
+key = "casing.thickness"
+value = 53.0
+class = "manufacturer"
+source = "mv2008"
+where = "p. 19"
+quote = "Dimensions of transducer head 169 x 112 x 53 mm"
+
+[[values]]
+key = "casing.outline"
+value = "169 x 112 mm / 6.7 x 4.4 in."
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 27)"
+quote = "Outer dimensions 169 x 112 mm / 6.7 x 4.4 in."
+
+[[values]]
+key = "casing.length"
+value = 169.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 27)"
+quote = "Outer dimensions 169 x 112 mm / 6.7 x 4.4 in."
+
+[[values]]
+key = "casing.width"
+value = 112.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 27)"
+quote = "Outer dimensions 169 x 112 mm / 6.7 x 4.4 in."
+
+[[values]]
+key = "face.angle"
+value = 150.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 27)"
+quote = "Angle 150°"

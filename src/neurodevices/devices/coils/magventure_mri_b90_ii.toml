@@ -1,0 +1,125 @@
+# MagVenture MRi-B90 II: values read on the documents in _documents.toml.
+schema_version = 1
+family = "coil"
+name = "MagVenture MRi-B90 II"
+vendor = "MagVenture"
+models = ["MRi-B90 II"]
+status = "legacy"
+shape = "figure-of-eight"
+cooling = "none"
+note = "Predecessor of the MRI-B91, for MRI scanners up to 4 T. MV2011: 'Coil windings are symmetrically placed inside the housing so the magnetic field on both sides is equal'. MV2011 lists it as 9016E066- (the MRI-B91 is 9016E0661)."
+
+[sources]
+models = ["mv2011: p. 32"]
+status = ["mv2011: p. 32", "mv2024: pdf p. 17 (printed p. 33)"]
+shape = ["mv2011: p. 32"]
+cooling = ["mv2011: p. 32"]
+
+[drawing]
+none = "The winding is printed as 'Inner diameter 2 x ø35/ø52' and 'Outer diameter 2 x ø75/ø92'; which part of the winding each diameter belongs to is not stated."
+
+[[values]]
+key = "casing.weight"
+value = 1.1
+class = "manufacturer"
+source = "mv2011"
+where = "p. 32"
+quote = "Weight of transducer head 1.1 kg"
+
+[[values]]
+key = "casing.outline"
+value = "172 x 142 x 34 mm"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 32"
+quote = "Dimensions of transducer head 172 x 142 x 34 mm"
+
+[[values]]
+key = "casing.length"
+value = 172.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 32"
+quote = "Dimensions of transducer head 172 x 142 x 34 mm"
+
+[[values]]
+key = "casing.width"
+value = 142.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 32"
+quote = "Dimensions of transducer head 172 x 142 x 34 mm"
+
+[[values]]
+key = "casing.thickness"
+value = 34.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 32"
+quote = "Dimensions of transducer head 172 x 142 x 34 mm"
+
+[[values]]
+key = "casing.cable_length"
+value = 6.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 32"
+quote = "Cable length 6m"
+
+[[values]]
+key = "winding.diameter"
+value = "inner 2 x ø35/ø52"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 32"
+quote = "Inner diameter 2 x ø35/ø52"
+
+[[values]]
+key = "winding.diameter"
+value = "outer 2 x ø75/ø92"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 32"
+quote = "Outer diameter 2 x ø75/ø92"
+
+[[values]]
+key = "winding.wing_centre_distance"
+value = 79.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 32"
+quote = "Distance between centers 79 mm"
+
+[[values]]
+key = "winding.height"
+value = 18.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 32"
+quote = "Winding height 18 mm"
+
+[[values]]
+key = "winding.turns"
+value = "2x (2x5)"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 32"
+quote = "Number of windings 2x (2x5)"
+
+[[values]]
+key = "performance.dbdt_near_surface"
+value = 24.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 32"
+quote = "Max initial dB/dt 24 kT/s"
+note = "printed without 'near the coil surface'"
+
+[[values]]
+key = "performance.pulse_width"
+value = 280.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 32"
+quote = "Active pulse width 280μs (Biphasic)"
+note = "biphasic"

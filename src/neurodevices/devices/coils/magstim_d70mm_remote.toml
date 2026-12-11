@@ -1,0 +1,101 @@
+# Magstim D70mm Remote Control Coil: values read on the documents in _documents.toml.
+schema_version = 1
+family = "coil"
+name = "Magstim D70mm Remote Control Coil"
+vendor = "Magstim"
+models = ["D70mm Remote Control Coil"]
+catalogue_numbers = ["3190-00"]
+status = "current"
+shape = "figure-of-eight"
+stimulators = ["Rapid²", "M200²", "BiStim²"]
+note = "No Magstim document found states its dimensions or winding. The compiled row of Deng et al. covers 'P/N 9925, 3190'. The comparison grid's footnote: 'Remote function not compatible on the Rapid2 range.'"
+
+[sources]
+models = ["msweb-d70mm-remote-control-coil", "ms2025: pdf p. 48"]
+catalogue_numbers = ["msweb-d70mm-remote-control-coil", "ms2025: pdf p. 48"]
+status = ["msweb-d70mm-remote-control-coil"]
+shape = ["msweb-d70mm-remote-control-coil"]
+stimulators = ["ms2025: pdf p. 48"]
+
+[drawing]
+none = "No Magstim document states the casing or the winding."
+
+[[values]]
+key = "performance.peak_e_20mm"
+value = 242.0
+class = "manufacturer"
+source = "ms2025"
+where = "pdf p. 48, Stimulator comparison grid, Rapid² pulse characteristics ('Typical Values'), column 3190-00 D70mm Remote"
+quote = "242"
+note = "row 'Peak E-field (V/m) at 20mm from coil surface'; Rapid² pulse, typical value"
+
+[[values]]
+key = "performance.dbdt_at_surface"
+value = 22.89
+class = "manufacturer"
+source = "ms2025"
+where = "pdf p. 48, Stimulator comparison grid, Rapid² pulse characteristics ('Typical Values'), column 3190-00 D70mm Remote"
+quote = "22.89"
+note = "row 'Magnetic field gradient (kT/s) at coil surface'; Rapid² pulse, typical value"
+
+[[values]]
+key = "performance.peak_b_at_surface"
+value = 1.17
+class = "manufacturer"
+source = "ms2025"
+where = "pdf p. 48, Stimulator comparison grid, Rapid² pulse characteristics ('Typical Values'), column 3190-00 D70mm Remote"
+quote = "1.17"
+note = "row 'Peak Magnetic Field (T) at coil surface'; Rapid² pulse, typical value"
+
+[[values]]
+key = "performance.pulse_width"
+value = 344.0
+class = "manufacturer"
+source = "ms2025"
+where = "pdf p. 48, Stimulator comparison grid, Rapid² pulse characteristics ('Typical Values'), column 3190-00 D70mm Remote"
+quote = "344"
+note = "row 'Pulse width (µs)'; Rapid² pulse, typical value"
+
+[[values]]
+key = "winding.outer_diameter"
+value = 87.0
+class = "compiled"
+source = "deng2013-simnibs"
+where = "table, row 31 (70 mm figure-8 (P/N 9925, 3190)/ Magstim)"
+quote = "OD = 87 mm"
+
+[[values]]
+key = "winding.inner_diameter"
+value = 56.0
+class = "compiled"
+source = "deng2013-simnibs"
+where = "table, row 31"
+quote = "ID = 56 mm"
+
+[[values]]
+key = "winding.conductor"
+value = "1.75 mm × 6 mm"
+class = "compiled"
+source = "deng2013-simnibs"
+where = "table, row 31"
+quote = "WC = 1.75 mm × 6 mm"
+
+[[values]]
+key = "winding.turns_per_wing"
+value = 9
+class = "compiled"
+source = "deng2013-simnibs"
+where = "table, row 31"
+quote = "N = 9 turns/wing × 2 wings"
+
+[[field_models]]
+project = "simnibs-coils: SimNIBS conversions of the coil models of Deng et al. 2013 (vector potential on a 2.5 mm grid)"
+format = "nifti"
+licence = "GPL-3.0 (the repository's licence; the file states none of its own, and the permission for the original CAD files is not documented)"
+repository = "https://github.com/simnibs/simnibs-coils"
+commit = "d269fc2a6bc40571ea813a4690af689418122094"
+path = "Deng_Brain_Stimul_2013/No31_Magstim_70mm_Fig8.nii.gz"
+sha256 = "186258787364f71978f973b153c0c655c648ce58cd560451bc80c99aefd6a30f"
+bytes = 23269774
+reference = "doi:10.1016/j.brs.2012.02.005"
+note = "Deng et al.'s row covers P/N 9925 and 3190"

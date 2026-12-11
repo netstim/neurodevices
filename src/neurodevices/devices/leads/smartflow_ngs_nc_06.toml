@@ -1,0 +1,28 @@
+schema_version   = 1
+family           = "lead"
+name             = "SmartFlow Cannula NGS-NC-06"
+vendor           = "ClearPoint Neuro"
+group            = "Infusion cannula (not a stimulating electrode)"
+source           = [
+  "gudid:00850359007478",
+  "510k:K102101",
+  "ClearPoint Neuro SmartFlow Neuro Cannula IFU ED-201055 Rev 15",
+  "https://web.archive.org/web/20260613003507/https://www.clearpointneuro.com/wp-content/uploads/2026/04/Artwork-IFU-SmartFlow-Neuro-Cannula-Rev_15.pdf",
+]
+num_contacts     = 2
+contact_spacing  = 0.0
+contact_length   = 10.0
+lead_diameter    = 1.65
+tip_length       = 3.0
+contact_diameter = 0.27
+tip_diameter     = 0.2
+directional      = false
+tip_is_contact   = true
+coords_mm        = [
+  [0.0, 0.0, 1.5],
+  [0.0, 0.0, 8.0],
+]
+head_position    = [0.0, 0.0, 1.5]
+tail_position    = [0.0, 0.0, 8.0]
+x_position       = [0.1, 0.0, 1.5]
+y_position       = [0.0, 0.1, 1.5]

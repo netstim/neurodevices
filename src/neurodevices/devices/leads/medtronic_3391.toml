@@ -1,0 +1,27 @@
+schema_version   = 1
+family           = "lead"
+name             = "Medtronic 3391"
+vendor           = "Medtronic"
+group            = "Medtronic (non-directional)"
+source           = [
+  "gudid:00763000274412",
+  "FDA HDE H050003, Medtronic Reclaim DBS 3391 Lead Kit",
+  "https://web.archive.org/web/20101122054256/http://www.accessdata.fda.gov/cdrh_docs/pdf5/H050003d.pdf",
+]
+num_contacts     = 4
+contact_spacing  = 4.0
+contact_length   = 3.0
+lead_diameter    = 1.27
+tip_length       = 1.5
+directional      = false
+tip_is_contact   = false
+coords_mm        = [
+  [0.0, 0.0, 3.0],
+  [0.0, 0.0, 10.0],
+  [0.0, 0.0, 17.0],
+  [0.0, 0.0, 24.0],
+]
+head_position    = [0.0, 0.0, 3.0]
+tail_position    = [0.0, 0.0, 24.0]
+x_position       = [0.635, 0.0, 3.0]
+y_position       = [0.0, 0.635, 3.0]

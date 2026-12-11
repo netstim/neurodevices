@@ -1,0 +1,33 @@
+schema_version   = 1
+family           = "lead"
+name             = "Ad-Tech RD10R-SP03X"
+vendor           = "Ad-Tech Medical"
+group            = "Ad-Tech RD (sEEG)"
+source           = [
+  "gudid:00841823108906",
+  "https://web.archive.org/web/20210114215134/https://www.cephalon.eu/wp-content/uploads/2018/01/AdTech-2016-product-catalog.pdf",
+  "https://web.archive.org/web/20250520120731/https://adtechmedical.com/sites/default/files/inline-files/AT10019-B%20Rev.%20F%20Spencer%20Probe%20and%20Monopolar%20Depth%20Electrodes%20%28EU%29_0.pdf",
+]
+num_contacts     = 10
+contact_spacing  = 0.71
+contact_length   = 2.29
+lead_diameter    = 0.86
+tip_length       = 2.0
+directional      = false
+tip_is_contact   = false
+coords_mm        = [
+  [0.0, 0.0, 3.145],
+  [0.0, 0.0, 6.145],
+  [0.0, 0.0, 9.145],
+  [0.0, 0.0, 12.145],
+  [0.0, 0.0, 15.145],
+  [0.0, 0.0, 18.145],
+  [0.0, 0.0, 21.145],
+  [0.0, 0.0, 24.145],
+  [0.0, 0.0, 27.145],
+  [0.0, 0.0, 30.145],
+]
+head_position    = [0.0, 0.0, 3.145]
+tail_position    = [0.0, 0.0, 12.145]
+x_position       = [0.43, 0.0, 3.145]
+y_position       = [0.0, 0.43, 3.145]

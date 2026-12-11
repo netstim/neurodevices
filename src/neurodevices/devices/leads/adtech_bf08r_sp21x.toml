@@ -1,0 +1,32 @@
+schema_version   = 1
+family           = "lead"
+name             = "Ad-Tech BF08R-SP21X"
+vendor           = "Ad-Tech Medical"
+group            = "Ad-Tech Behnke-Fried (sEEG)"
+source           = [
+  "gudid:00841823100528",
+  "https://web.archive.org/web/20240616000125/https://www.cormedica.fr/wp-content/uploads/2022/03/DOCUMENTATION-ELECTRODE.pdf",
+  "https://web.archive.org/web/20250520134822/https://adtechmedical.com/sites/default/files/inline-files/AT10036-1-B%2C%20Rev.%20E%20BF%20and%20WB%20Depth%20Electrodes%20%28EU%29_0.pdf",
+  "https://web.archive.org/web/20210114215134/https://www.cephalon.eu/wp-content/uploads/2018/01/AdTech-2016-product-catalog.pdf",
+]
+num_contacts     = 8
+contact_spacing  = [1.43, 3.93, 3.93, 3.93, 3.93, 3.93, 3.93]
+contact_length   = 1.57
+lead_diameter    = 1.28
+tip_length       = 1.0
+directional      = false
+tip_is_contact   = false
+coords_mm        = [
+  [0.0, 0.0, 1.785],
+  [0.0, 0.0, 4.785],
+  [0.0, 0.0, 10.285],
+  [0.0, 0.0, 15.785],
+  [0.0, 0.0, 21.285],
+  [0.0, 0.0, 26.785],
+  [0.0, 0.0, 32.285],
+  [0.0, 0.0, 37.785],
+]
+head_position    = [0.0, 0.0, 1.785]
+tail_position    = [0.0, 0.0, 15.785]
+x_position       = [0.64, 0.0, 1.785]
+y_position       = [0.0, 0.64, 1.785]

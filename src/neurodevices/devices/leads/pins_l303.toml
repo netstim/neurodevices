@@ -1,0 +1,26 @@
+schema_version   = 1
+family           = "lead"
+name             = "PINS Medical L303"
+vendor           = "PINS Medical"
+group            = "PINS Medical"
+source           = [
+  "doi:10.5334/tohm.551",
+]
+note             = "A custom research lead (Lin et al. 2020); its diameter and tip are Lead-DBS 3.2.1's."
+num_contacts     = 4
+contact_spacing  = 4.0
+contact_length   = 3.0
+lead_diameter    = 1.3
+tip_length       = 1.5
+directional      = false
+tip_is_contact   = false
+coords_mm        = [
+  [0.0, 0.0, 3.0],
+  [0.0, 0.0, 10.0],
+  [0.0, 0.0, 17.0],
+  [0.0, 0.0, 24.0],
+]
+head_position    = [0.0, 0.0, 3.0]
+tail_position    = [0.0, 0.0, 24.0]
+x_position       = [0.65, 0.0, 3.0]
+y_position       = [0.0, 0.65, 3.0]

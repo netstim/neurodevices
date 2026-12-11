@@ -1,0 +1,37 @@
+# A synthetic test fixture: no product has these values. Three staggered rows, the last one
+# missing its final contact, on an octagonal sheet.
+schema_version = 1
+family = "grid"
+name = "Synthetic Grid Staggered"
+vendor = "Synthetic"
+kind = "grid"
+
+[layout]
+rows = 3
+cols = 4
+pitch = 10.0
+row_pitch = 8.66
+positions = [
+  [0.0, 0.0], [10.0, 0.0], [20.0, 0.0], [30.0, 0.0],
+  [5.0, 8.66], [15.0, 8.66], [25.0, 8.66], [35.0, 8.66],
+  [0.0, 17.32], [10.0, 17.32], [20.0, 17.32],
+]
+
+[contact]
+exposed_diameter = 2.0
+diameter = 3.0
+material = "platinum"
+thickness = 0.1
+cover = 0.1
+
+[sheet]
+thickness = 0.6
+outline = { drawn = [
+  [-4.0, -6.0], [34.0, -6.0], [40.0, 0.0], [40.0, 17.32],
+  [34.0, 23.32], [-4.0, 23.32], [-6.0, 17.32], [-6.0, 0.0],
+], convention = "fixture: an octagon around the contacts" }
+
+[sources]
+layout = ["Synthetic test fixture, not a product"]
+contact = ["Synthetic test fixture, not a product"]
+"sheet.thickness" = ["Synthetic test fixture, not a product"]

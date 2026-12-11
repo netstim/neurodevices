@@ -1,0 +1,58 @@
+# Publishes the catalogue site to GitHub Pages: started by hand only, and skipped while the
+# repository is private (Pages would publish it anyway). The site is not built here: its
+# pictures are rendered with Blender on a GPU machine, so it is built there
+# (tools/site/build_site.py --downloads none) and attached to a GitHub release as
+# neurodevices-<version>-site.zip (tools/site/build_release.py --site). docs/releasing.md has
+# the steps.
+name: Pages
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag whose site archive to publish (e.g. v0.1.0)"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Download the site archive and its checksums
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --dir release \
+            --pattern 'neurodevices-*-site.zip' --pattern SHA256SUMS
+      - name: Check and unpack it
+        run: |
+          cd release
+          grep -- '-site\.zip$' SHA256SUMS | sha256sum -c -
+          unzip -q neurodevices-*-site.zip
+          test -f site/.neurodevices-site
+          test -f site/index.html
+          size=$(du -sb site | cut -f1)
+          test "$size" -lt 1000000000 || { echo "site is $size bytes, over the 1 GB Pages limit"; exit 1; }
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: release/site
+      - id: deployment
+        uses: actions/deploy-pages@v5

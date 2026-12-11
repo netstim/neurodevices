@@ -1,0 +1,26 @@
+schema_version   = 1
+family           = "lead"
+name             = "PMT 2102-04-091"
+vendor           = "PMT"
+group            = "PMT (sEEG)"
+source           = [
+  "gudid:00650551097907",
+  "510k:K151790",
+]
+num_contacts     = 4
+contact_spacing  = 1.5
+contact_length   = 2.0
+lead_diameter    = 0.8
+tip_length       = 2.0
+directional      = false
+tip_is_contact   = true
+coords_mm        = [
+  [0.0, 0.0, 1.0],
+  [0.0, 0.0, 4.5],
+  [0.0, 0.0, 8.0],
+  [0.0, 0.0, 11.5],
+]
+head_position    = [0.0, 0.0, 1.0]
+tail_position    = [0.0, 0.0, 11.5]
+x_position       = [0.4, 0.0, 1.0]
+y_position       = [0.0, 0.4, 1.0]

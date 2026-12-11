@@ -1,0 +1,31 @@
+# A synthetic test fixture: no product has these values.
+schema_version = 1
+family = "grid"
+name = "Synthetic Grid 2x8 Columns"
+vendor = "Synthetic"
+kind = "grid"
+
+[layout]
+rows = 2
+cols = 8
+pitch = 5.0
+row_pitch = 5.0
+order = "columns"
+next_row = "-y"
+
+[contact]
+exposed_diameter = 1.0
+diameter = 2.0
+material = "platinum-iridium"
+thickness = 0.05
+cover = 0.05
+
+[sheet]
+thickness = 0.5
+margin = 2.5
+corner_radius = 1.0
+
+[sources]
+layout = ["Synthetic test fixture, not a product"]
+contact = ["Synthetic test fixture, not a product"]
+sheet = ["Synthetic test fixture, not a product"]

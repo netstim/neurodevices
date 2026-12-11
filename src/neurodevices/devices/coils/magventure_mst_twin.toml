@@ -1,0 +1,116 @@
+# MagVenture MST-Twin: values read on the documents in _documents.toml.
+schema_version = 1
+family = "coil"
+name = "MagVenture MST-Twin"
+vendor = "MagVenture"
+models = ["MST-Twin"]
+status = "unknown"
+shape = "twin"
+note = "No MagVenture document found describes this coil; every value here is compiled or measured by others."
+
+[sources]
+models = ["deng2013-simnibs: table, row 36", "drakaki2022: Table 2, row 25"]
+status = ["deng2013-simnibs: table, row 36"]
+shape = ["deng2013-simnibs: table, row 36"]
+
+[drawing]
+none = "No manufacturer document describes the coil."
+
+[[values]]
+key = "winding.outer_diameter"
+value = 119.0
+class = "compiled"
+source = "deng2013-simnibs"
+where = "table, row 36 (Twin coil/ MagVenture)"
+quote = "OD = 119 mm"
+
+[[values]]
+key = "winding.inner_diameter"
+value = 40.0
+class = "compiled"
+source = "deng2013-simnibs"
+where = "table, row 36"
+quote = "ID = 40 mm"
+
+[[values]]
+key = "winding.height"
+value = 30.0
+class = "compiled"
+source = "deng2013-simnibs"
+where = "table, row 36"
+quote = "H = 30 mm"
+note = "a stepped spiral winding"
+
+[[values]]
+key = "winding.turns_per_wing"
+value = 15
+class = "compiled"
+source = "deng2013-simnibs"
+where = "table, row 36"
+quote = "N = 15 turns/wing"
+
+[[values]]
+key = "winding.conductor"
+value = "15 mm × 2.5 mm (stranded)"
+class = "compiled"
+source = "deng2013-simnibs"
+where = "table, row 36"
+quote = "WC = 15 mm × 2.5 mm (stranded)"
+
+[[values]]
+key = "winding.wing_angle"
+value = "opening angle from origin = 100°"
+class = "compiled"
+source = "deng2013-simnibs"
+where = "table, row 36"
+quote = "Opening angle from origin = 100º"
+
+[[values]]
+key = "performance.pulse_width"
+value = 358.8
+class = "measured"
+source = "drakaki2022"
+where = "Table 2, row 25"
+quote = "(SN: 1016) connected to MagPro XP (SN: 1002) 358.8 200.1 204 23.3"
+note = "one unit, SN 1016, with a MagPro XP (SN 1002)"
+
+[[values]]
+key = "performance.didt_max"
+value = 200.1
+class = "measured"
+source = "drakaki2022"
+where = "Table 2, row 25"
+quote = "(SN: 1016) connected to MagPro XP (SN: 1002) 358.8 200.1 204 23.3"
+note = "one unit, SN 1016, with a MagPro XP (SN 1002); calculated dI/dtmax at 100 % output of the stimulator used"
+
+[[field_models]]
+project = "SimNIBS coil models of Drakaki et al. 2022 (dipole expansion fitted to field measurements)"
+format = "ccd"
+licence = "GPL-3.0 (the repository's licence; the file states none of its own)"
+repository = "https://github.com/simnibs/simnibs"
+commit = "fde509f6f8de38a4b03947944cf7ee93b8bebabe"
+path = "simnibs/resources/coil_models/Drakaki_BrainStim_2022/MagVenture_MST_Twin.ccd"
+sha256 = "22862519c8c5338ac9d18bea5ae219bee9906a720dc8bf0f83e114cf0e7baa22"
+reference = "doi:10.1016/j.brs.2022.04.017"
+unit = "SN 1016"
+
+[[field_models]]
+project = "SimNIBS flexible coil model of the MST-Twin (movable parts)"
+format = "tcd"
+licence = "GPL-3.0 (the repository's licence; the file states none of its own)"
+repository = "https://github.com/simnibs/simnibs"
+commit = "fde509f6f8de38a4b03947944cf7ee93b8bebabe"
+path = "simnibs/resources/coil_models/flexible_coils/MagVenture_MST-Twin.tcd"
+sha256 = "f6bb676ed8a8d7bc4de428ea68911efa45326bdc5417189bb4f16668422ff78b"
+note = "SimNIBS cites a bioRxiv preprint by Worbs et al. whose DOI is a placeholder in its documentation"
+
+[[field_models]]
+project = "simnibs-coils: SimNIBS conversions of the coil models of Deng et al. 2013 (vector potential on a 2.5 mm grid)"
+format = "nifti"
+licence = "GPL-3.0 (the repository's licence; the file states none of its own, and the permission for the original CAD files is not documented)"
+repository = "https://github.com/simnibs/simnibs-coils"
+commit = "d269fc2a6bc40571ea813a4690af689418122094"
+path = "Deng_Brain_Stimul_2013/No36_MST_twin_coil_100.nii.gz"
+sha256 = "fd682c9b5fa232984b5f8410b145486e04933e107f36cea3919615a70301f1cf"
+bytes = 22735314
+reference = "doi:10.1016/j.brs.2012.02.005"

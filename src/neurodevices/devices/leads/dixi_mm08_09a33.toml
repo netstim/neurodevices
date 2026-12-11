@@ -1,0 +1,34 @@
+schema_version   = 1
+family           = "lead"
+name             = "DIXI MM08-09A33"
+vendor           = "DIXI Medical"
+group            = "DIXI Medical (sEEG)"
+source           = [
+  "gudid:03664539003429",
+  "510k:K202087",
+  "doi:10.1016/j.jneumeth.2020.108759",
+  "hal:tel-02894057",
+]
+note             = "Macro contacts only, no micro wires; covers MM08-09A33D08."
+num_contacts     = 9
+contact_spacing  = 1.9
+contact_length   = 2.0
+lead_diameter    = 0.8
+tip_length       = 2.0
+directional      = false
+tip_is_contact   = true
+coords_mm        = [
+  [0.0, 0.0, 1.0],
+  [0.0, 0.0, 4.9],
+  [0.0, 0.0, 8.8],
+  [0.0, 0.0, 12.7],
+  [0.0, 0.0, 16.6],
+  [0.0, 0.0, 20.5],
+  [0.0, 0.0, 24.4],
+  [0.0, 0.0, 28.3],
+  [0.0, 0.0, 32.2],
+]
+head_position    = [0.0, 0.0, 1.0]
+tail_position    = [0.0, 0.0, 12.7]
+x_position       = [0.4, 0.0, 1.0]
+y_position       = [0.0, 0.4, 1.0]

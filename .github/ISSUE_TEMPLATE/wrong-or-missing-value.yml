@@ -1,0 +1,69 @@
+name: Wrong or missing value
+description: A device's dimension, contact layout, marker or name is wrong or missing.
+title: "Value: <device id> <field>"
+labels: ["data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Values change only with a primary source: a manufacturer document (implant manual,
+        instructions for use, product drawing, catalogue) or an FDA record (510(k) summary,
+        PMA summary, GUDID entry). See CONTRIBUTING.md, "Which sources count".
+        Please do not attach copyrighted documents; cite them so that others can find the page.
+  - type: input
+    id: device
+    attributes:
+      label: Device id
+      description: Shown under the device's name in the catalogue; the file is src/neurodevices/devices/<leads|grids|coils>/<id>.toml (a lead, a cortical array or a TMS coil).
+      placeholder: medtronic_3389
+    validations:
+      required: true
+  - type: input
+    id: field
+    attributes:
+      label: Field
+      description: The key in the device file, or what the value describes.
+      placeholder: contact_length
+    validations:
+      required: true
+  - type: input
+    id: current
+    attributes:
+      label: Value in the repository
+      placeholder: "1.5 mm (or: missing)"
+    validations:
+      required: true
+  - type: input
+    id: proposed
+    attributes:
+      label: Value in the source
+      placeholder: 1.5 mm
+    validations:
+      required: true
+  - type: input
+    id: document
+    attributes:
+      label: Source document
+      description: Title and document number, or the FDA number (K123456, P123456), GUDID device identifier or DOI.
+      placeholder: "Medtronic DBS lead kit implant manual M123456A001"
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Revision or date of the document
+      placeholder: "Rev B, 2021-04"
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page, table or figure
+      placeholder: "p. 12, Table 3"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: How the value is stated (printed number, read off a to-scale drawing), other models it affects, a link to a public copy.

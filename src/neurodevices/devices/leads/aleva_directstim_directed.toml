@@ -1,0 +1,47 @@
+# NOTE: corrected from 3.2.1 per Aleva's manual (consumers/leads/leaddbs3.toml): 1.4 mm, not 1.35,
+# and contacts 2/5/8/11 face the marker (+y), not 1/4/7/10.
+schema_version   = 1
+family           = "lead"
+name             = "Aleva directSTIM Directed"
+vendor           = "Aleva Neurotherapeutics"
+group            = "Aleva (directional)"
+source           = [
+  "Aleva directSTIM lead manual PR-11506 Rev E",
+  "https://web.archive.org/web/20240703024450/https://aleva-neuro.com/wp-content/uploads/2023/02/PR-11506-Rev-E-directSTIM-12-electrode-implant-Manual-for-Lead.pdf",
+]
+num_contacts     = 12
+contact_spacing  = 0.5
+contact_length   = 1.5
+lead_diameter    = 1.4
+# The tip is a hemisphere of the full 1.4 mm (outer diameter, lead manual section 8), as 3.2.1's
+# mesh draws it; 3.2.1's tip_diameter of 0.5 mm has no source (consumers/leads/leaddbs3.toml).
+tip_length       = 1.1
+directional      = true
+tip_is_contact   = false
+marker_position  = 13.0
+levels           = [[1, 2, 3], [4, 5, 6], [7, 8, 9], [10, 11, 12]]
+coords_mm        = [
+  [-0.606217782649, -0.35, 1.82],
+  [0.0, 0.7, 1.82],
+  [0.606217782649, -0.35, 1.82],
+  [-0.606217782649, -0.35, 3.82],
+  [0.0, 0.7, 3.82],
+  [0.606217782649, -0.35, 3.82],
+  [-0.606217782649, -0.35, 5.82],
+  [0.0, 0.7, 5.82],
+  [0.606217782649, -0.35, 5.82],
+  [-0.606217782649, -0.35, 7.82],
+  [0.0, 0.7, 7.82],
+  [0.606217782649, -0.35, 7.82],
+]
+head_position    = [0.0, 0.0, 1.82]
+tail_position    = [0.0, 0.0, 7.82]
+x_position       = [0.7, 0.0, 1.82]
+y_position       = [0.0, 0.7, 1.82]
+# segment_arc: a 1.0 mm wide contact on the 1.4 mm lead; Lead-DBS 3.2.1's mesh draws 84.9 deg.
+segment_arc      = 81.9
+# A printed stripe from 8.82 mm to the end of the lead; it does not show on CT.
+marker           = [
+  { z = [8.82, inf], facing = 2, arc = 30.0, stripe = true },
+]
+marker_source    = "A printed stripe facing contact 2 per Aleva's lead manual PR-11506 Rev E (section 2, p. 3: the orientation marker aligns with electrodes 2, 5, 8 and 11); its start (8.82 mm) and 30 deg width measured from the Lead-DBS 3.2.1 mesh (its 30 deg insulation piece), consistent with the manual's drawing, which is not to scale"

@@ -1,0 +1,294 @@
+# MagVenture C-B60: values read on the documents in _documents.toml.
+schema_version = 1
+family = "coil"
+name = "MagVenture C-B60"
+vendor = "MagVenture"
+models = ["C-B60"]
+catalogue_numbers = ["9016E0482"]
+status = "current"
+shape = "figure-of-eight"
+cooling = "none"
+sham = "none"
+core = "air"
+stimulators = ["MagPro Compact", "MagPro R20", "MagPro R20+", "MagPro R20+ with Express Solution", "MagPro R30", "MagPro R30 inclusive MagOption", "MagPro X100", "MagPro X100 inclusive MagOption"]
+
+[sources]
+models = ["mv2024: pdf p. 13 (printed p. 25)", "mvweb-c-b60"]
+catalogue_numbers = ["mv2024: pdf p. 13 (printed p. 25)", "mvweb-c-b60"]
+status = ["mv2024: pdf p. 13 (printed p. 25)", "mvweb-c-b60"]
+shape = ["mv2024: pdf p. 13 (printed p. 25)", "mvweb-c-b60"]
+cooling = ["mv2024: pdf p. 13 (printed p. 25)", "mvweb-c-b60"]
+sham = ["mv2024: pdf p. 13 (printed p. 25)"]
+core = ["k150641: p. 4"]
+stimulators = ["mvweb-c-b60"]
+
+[drawing]
+source = "mv2011"
+reason = "MV2011 is the one document that states the casing's thickness together with the winding; the drawing takes no value from another edition"
+wing_spacing = { drawn = 75.0, convention = "not stated; the wings drawn side by side, touching: their centres one outer winding diameter apart (DECISIONS.md, D17)" }
+winding_depth = { drawn = 5.5, convention = "not stated; the winding's head-side face drawn in the casing's head-side surface, so its mid-plane lies half the winding height deep (DECISIONS.md, D18)" }
+
+[[values]]
+key = "casing.weight"
+value = 0.7
+class = "manufacturer"
+source = "mv2011"
+where = "p. 12"
+quote = "Weight of transducer head 0.7kg"
+
+[[values]]
+key = "casing.cable_length"
+value = 1.7
+class = "manufacturer"
+source = "mv2011"
+where = "p. 12"
+quote = "Cable length 1.7m"
+
+[[values]]
+key = "casing.outline"
+value = "165 x 85 x 19 mm"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 12"
+quote = "Dimensions of transducer head 165 x 85 x 19 mm"
+
+[[values]]
+key = "casing.length"
+value = 165.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 12"
+quote = "Dimensions of transducer head 165 x 85 x 19 mm"
+
+[[values]]
+key = "casing.width"
+value = 85.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 12"
+quote = "Dimensions of transducer head 165 x 85 x 19 mm"
+
+[[values]]
+key = "casing.thickness"
+value = 19.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 12"
+quote = "Dimensions of transducer head 165 x 85 x 19 mm"
+
+[[values]]
+key = "winding.inner_diameter"
+value = 35.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 12"
+quote = "Inner diameter 35mm"
+
+[[values]]
+key = "winding.outer_diameter"
+value = 75.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 12"
+quote = "Outer diameter 75mm"
+
+[[values]]
+key = "winding.height"
+value = 11.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 12"
+quote = "Winding height 11mm"
+
+[[values]]
+key = "winding.turns"
+value = "2x (2 x 5)"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 12"
+quote = "Number of windings 2x (2 x 5)"
+
+[[values]]
+key = "performance.dbdt_near_surface"
+value = 35.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 12"
+quote = "Max initial dB/dt 35 kT/s near the coil surface"
+
+[[values]]
+key = "performance.pulse_width"
+value = 280.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 12"
+quote = "Active pulse width 280μs (Biphasic)"
+note = "biphasic"
+
+[[values]]
+key = "winding.turns"
+value = "2 x 10"
+class = "manufacturer"
+source = "mv2008"
+where = "p. 9"
+quote = "Number of windings 2 x 10"
+
+[[values]]
+key = "casing.outline"
+value = "165 x 85 mm / 6.5 x 3.35 in."
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 13 (printed p. 25)"
+quote = "Outer dimensions 165 x 85 mm / 6.5 x 3.35 in."
+
+[[values]]
+key = "casing.length"
+value = 165.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 13 (printed p. 25)"
+quote = "Outer dimensions 165 x 85 mm / 6.5 x 3.35 in."
+
+[[values]]
+key = "casing.width"
+value = 85.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 13 (printed p. 25)"
+quote = "Outer dimensions 165 x 85 mm / 6.5 x 3.35 in."
+
+[[values]]
+key = "performance.penetration_depth"
+value = 31.5
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 13 (printed p. 25)"
+quote = "Penetration depth (70 V/m) 31.5 mm / 1.24 in."
+
+[[values]]
+key = "performance.gradient_20mm"
+value = 9.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 13 (printed p. 25)"
+quote = "Gradient at 20 mm: 9 kT/s"
+
+[[values]]
+key = "winding.inner_diameter"
+value = 35.0
+class = "regulatory"
+source = "k160309"
+where = "p. 5-4, Table 5.1, MagVita column, Coil C-B60"
+quote = "Coil C-B60 Inner diameter - 35 mm"
+
+[[values]]
+key = "winding.outer_diameter"
+value = 75.0
+class = "regulatory"
+source = "k160309"
+where = "p. 5-4, Table 5.1, MagVita column, Coil C-B60"
+quote = "Outer diameter - 75 mm"
+
+[[values]]
+key = "winding.height"
+value = 12.0
+class = "regulatory"
+source = "k160309"
+where = "p. 5-4, Table 5.1, MagVita column, Coil C-B60"
+quote = "Winding height - 12 mm"
+
+[[values]]
+key = "winding.turns"
+value = "2x (2 x 5)"
+class = "regulatory"
+source = "k160309"
+where = "p. 5-4, Table 5.1, MagVita column"
+quote = "N = 2x (2 x 5)"
+
+[[values]]
+key = "performance.dbdt_near_surface"
+value = 35.0
+class = "regulatory"
+source = "k160309"
+where = "p. 5-4, Table 5.1, row 'Max initial dB/dt (kT/s) near the coil surface', MagVita column"
+quote = "C-B60: 35"
+
+[[values]]
+key = "winding.outer_diameter"
+value = 75.0
+class = "compiled"
+source = "deng2013-simnibs"
+where = "table, row 29 (C-B60 butterfly/ MagVenture)"
+quote = "OD = 75 mm"
+
+[[values]]
+key = "winding.inner_diameter"
+value = 35.0
+class = "compiled"
+source = "deng2013-simnibs"
+where = "table, row 29"
+quote = "ID = 35 mm"
+
+[[values]]
+key = "winding.conductor"
+value = "1.75 mm × 11 mm (stranded)"
+class = "compiled"
+source = "deng2013-simnibs"
+where = "table, row 29"
+quote = "WC = 1.75 mm × 11 mm (stranded)"
+
+[[values]]
+key = "winding.turns_per_wing"
+value = 5
+class = "compiled"
+source = "deng2013-simnibs"
+where = "table, row 29"
+quote = "N = 5 turns/wing × 2 wings × 2 layers"
+
+[[values]]
+key = "winding.layers"
+value = 2
+class = "compiled"
+source = "deng2013-simnibs"
+where = "table, row 29"
+quote = "N = 5 turns/wing × 2 wings × 2 layers"
+
+[[values]]
+key = "performance.pulse_width"
+value = 294.0
+class = "measured"
+source = "drakaki2022"
+where = "Table 2, row 2"
+quote = "(SN: 1714) 294 155.4 161 54.3"
+note = "one unit, SN 1714"
+
+[[values]]
+key = "performance.didt_max"
+value = 155.4
+class = "measured"
+source = "drakaki2022"
+where = "Table 2, row 2"
+quote = "(SN: 1714) 294 155.4 161 54.3"
+note = "one unit, SN 1714; calculated dI/dtmax at 100 % output of the stimulator used"
+
+[[field_models]]
+project = "SimNIBS coil models of Drakaki et al. 2022 (dipole expansion fitted to field measurements)"
+format = "ccd"
+licence = "GPL-3.0 (the repository's licence; the file states none of its own)"
+repository = "https://github.com/simnibs/simnibs"
+commit = "fde509f6f8de38a4b03947944cf7ee93b8bebabe"
+path = "simnibs/resources/coil_models/Drakaki_BrainStim_2022/MagVenture_C-B60.ccd"
+sha256 = "35913741feee6c33d626213f7c3245966d12b317f3aa87d0b9fdf4823b85eb44"
+reference = "doi:10.1016/j.brs.2022.04.017"
+unit = "SN 1714"
+
+[[field_models]]
+project = "simnibs-coils: SimNIBS conversions of the coil models of Deng et al. 2013 (vector potential on a 2.5 mm grid)"
+format = "nifti"
+licence = "GPL-3.0 (the repository's licence; the file states none of its own, and the permission for the original CAD files is not documented)"
+repository = "https://github.com/simnibs/simnibs-coils"
+commit = "d269fc2a6bc40571ea813a4690af689418122094"
+path = "Deng_Brain_Stimul_2013/No29_MagVenture_C-B60_Fig8.nii.gz"
+sha256 = "3baf4e63882eb4465b0c7da16dc4304367a5d5747ef438309a4bb2b392703ae9"
+bytes = 23251015
+reference = "doi:10.1016/j.brs.2012.02.005"

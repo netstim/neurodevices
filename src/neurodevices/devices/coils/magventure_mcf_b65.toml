@@ -1,0 +1,223 @@
+# MagVenture MCF-B65: values read on the documents in _documents.toml.
+schema_version = 1
+family = "coil"
+name = "MagVenture MCF-B65"
+vendor = "MagVenture"
+models = ["MCF-B65"]
+catalogue_numbers = ["9016E0423"]
+status = "current"
+shape = "figure-of-eight"
+cooling = "static"
+sham = "none"
+stimulators = ["MagPro R30", "MagPro R30 inclusive MagOption"]
+
+[sources]
+models = ["mv2024: pdf p. 15 (printed p. 28)", "mvweb-mcf-b65"]
+catalogue_numbers = ["mv2024: pdf p. 15 (printed p. 28)", "mvweb-mcf-b65"]
+status = ["mv2024: pdf p. 15 (printed p. 28)", "mvweb-mcf-b65"]
+shape = ["mv2024: pdf p. 15 (printed p. 28)", "mvweb-mcf-b65"]
+cooling = ["mv2024: pdf p. 15 (printed p. 28)", "mvweb-mcf-b65"]
+sham = ["mv2024: pdf p. 15 (printed p. 28)"]
+stimulators = ["mvweb-mcf-b65"]
+
+[drawing]
+source = "mv2011"
+reason = "MV2011 is the one document that states the casing's thickness together with the winding; the drawing takes no value from another edition"
+wing_spacing = { drawn = 75.0, convention = "not stated; the wings drawn side by side, touching: their centres one outer winding diameter apart (DECISIONS.md, D17)" }
+winding_depth = { drawn = 6.0, convention = "not stated; the winding's head-side face drawn in the casing's head-side surface, so its mid-plane lies half the winding height deep (DECISIONS.md, D18)" }
+
+[[values]]
+key = "casing.weight"
+value = 1.5
+class = "manufacturer"
+source = "mv2011"
+where = "p. 22"
+quote = "Weight of transducer head 1.5kg"
+
+[[values]]
+key = "casing.cable_length"
+value = 2.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 22"
+quote = "Cable length 2m"
+
+[[values]]
+key = "casing.outline"
+value = "174 x 94 x 53 mm"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 22"
+quote = "Dimensions of transducer head 174 x 94 x 53 mm"
+
+[[values]]
+key = "casing.length"
+value = 174.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 22"
+quote = "Dimensions of transducer head 174 x 94 x 53 mm"
+
+[[values]]
+key = "casing.width"
+value = 94.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 22"
+quote = "Dimensions of transducer head 174 x 94 x 53 mm"
+
+[[values]]
+key = "casing.thickness"
+value = 53.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 22"
+quote = "Dimensions of transducer head 174 x 94 x 53 mm"
+
+[[values]]
+key = "winding.inner_diameter"
+value = 35.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 22"
+quote = "Inner diameter 35mm"
+
+[[values]]
+key = "winding.outer_diameter"
+value = 75.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 22"
+quote = "Outer diameter 75mm"
+
+[[values]]
+key = "winding.height"
+value = 12.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 22"
+quote = "Winding height 12mm"
+
+[[values]]
+key = "winding.turns"
+value = "2x (2 x 5)"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 22"
+quote = "Number of windings 2x (2 x 5)"
+
+[[values]]
+key = "performance.dbdt_near_surface"
+value = 32.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 22"
+quote = "Max initial dB/dt 32 kT/s near the coil surface"
+
+[[values]]
+key = "performance.pulse_width"
+value = 280.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 22"
+quote = "Active pulse width 280μs (Biphasic)"
+note = "biphasic"
+
+[[values]]
+key = "casing.outline"
+value = "172 x 92 mm / 6.9 x 3.7 in."
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 15 (printed p. 28)"
+quote = "Outer dimensions 172 x 92 mm / 6.9 x 3.7 in."
+
+[[values]]
+key = "casing.length"
+value = 172.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 15 (printed p. 28)"
+quote = "Outer dimensions 172 x 92 mm / 6.9 x 3.7 in."
+
+[[values]]
+key = "casing.width"
+value = 92.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 15 (printed p. 28)"
+quote = "Outer dimensions 172 x 92 mm / 6.9 x 3.7 in."
+
+[[values]]
+key = "performance.penetration_depth"
+value = 31.5
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 15 (printed p. 28)"
+quote = "Penetration depth (70 V/m) 31.5 mm / 1.24 in."
+
+[[values]]
+key = "performance.gradient_20mm"
+value = 9.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 15 (printed p. 28)"
+quote = "Gradient at 20 mm: 9 kT/s"
+
+[[values]]
+key = "performance.pulse_width"
+value = 302.5
+class = "measured"
+source = "drakaki2022"
+where = "Table 2, row 4"
+quote = "(SN: 227) 302.5 147.9 151 61.0"
+note = "one unit, SN 227"
+
+[[values]]
+key = "performance.didt_max"
+value = 147.9
+class = "measured"
+source = "drakaki2022"
+where = "Table 2, row 4"
+quote = "(SN: 227) 302.5 147.9 151 61.0"
+note = "one unit, SN 227; calculated dI/dtmax at 100 % output of the stimulator used"
+
+[[values]]
+key = "performance.pulse_width"
+value = 297.0
+class = "measured"
+source = "drakaki2022"
+where = "Table 2, row 5"
+quote = "(new litz wire; SN: 2434) 297 153.7 158 52.4"
+note = "one unit, SN 2434 (new litz wire)"
+
+[[values]]
+key = "performance.didt_max"
+value = 153.7
+class = "measured"
+source = "drakaki2022"
+where = "Table 2, row 5"
+quote = "(new litz wire; SN: 2434) 297 153.7 158 52.4"
+note = "one unit, SN 2434 (new litz wire); calculated dI/dtmax at 100 % output of the stimulator used"
+
+[[field_models]]
+project = "SimNIBS coil models of Drakaki et al. 2022 (dipole expansion fitted to field measurements)"
+format = "ccd"
+licence = "GPL-3.0 (the repository's licence; the file states none of its own)"
+repository = "https://github.com/simnibs/simnibs"
+commit = "fde509f6f8de38a4b03947944cf7ee93b8bebabe"
+path = "simnibs/resources/coil_models/Drakaki_BrainStim_2022/MagVenture_MCF-B65.ccd"
+sha256 = "a07fd175baf9b59d774e6c946c2ef1ba99fb408c66f12647adaa2ca2fe40e44b"
+reference = "doi:10.1016/j.brs.2022.04.017"
+unit = "SN 227"
+
+[[field_models]]
+project = "SimNIBS coil models of Drakaki et al. 2022 (dipole expansion fitted to field measurements)"
+format = "ccd"
+licence = "GPL-3.0 (the repository's licence; the file states none of its own)"
+repository = "https://github.com/simnibs/simnibs"
+commit = "fde509f6f8de38a4b03947944cf7ee93b8bebabe"
+path = "simnibs/resources/coil_models/Drakaki_BrainStim_2022/MagVenture_MCF-B65_new.ccd"
+sha256 = "2119ad26905ced06af33a10f20feebf168e108564c8672f20e07adc32c5e37b0"
+reference = "doi:10.1016/j.brs.2022.04.017"
+unit = "SN 2434"
+note = "the paper's 'new litz wire' unit"

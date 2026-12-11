@@ -1,0 +1,215 @@
+{
+ "README": [
+  "The shape keys (segment_arc, marker, marker_source) of the directional leads as the lead",
+  "files held them on 30 Nov 2026. Never edited: a deliberate change is listed in",
+  "tests/test_golden_leaddbs4.py (SHAPE_CHANGES) and in docs/data-changes.md. Each marker piece",
+  "is its table in the lead file; an open-ended z1 (TOML's inf) is the string \"inf\"."
+ ],
+ "leads": {
+  "abbott_directed_05": {
+   "segment_arc": 90.0,
+   "marker": [
+    {
+     "z": [
+      10.0,
+      10.25
+     ]
+    },
+    {
+     "z": [
+      10.25,
+      11.25
+     ],
+     "facing": 2,
+     "arc": 150.0
+    },
+    {
+     "z": [
+      11.25,
+      11.5
+     ]
+    }
+   ],
+   "marker_source": "End rings and a strip facing contact 2 (2A) per Abbott's clinician's manual ARTEN600237278 A (Table 1 X-ray views, the same in St. Jude's ARTEN600001033 A; Table 13 drawing); the 0.25 mm ring widths, the marker's position and the 150 deg solid arc (210 deg window) measured from the Lead-DBS 3.2.1 mesh"
+  },
+  "abbott_directed_15": {
+   "segment_arc": 90.0,
+   "marker": [
+    {
+     "z": [
+      13.0,
+      13.25
+     ]
+    },
+    {
+     "z": [
+      13.25,
+      14.25
+     ],
+     "facing": 2,
+     "arc": 150.0
+    },
+    {
+     "z": [
+      14.25,
+      14.5
+     ]
+    }
+   ],
+   "marker_source": "End rings and a strip facing contact 2 (2A) per Abbott's clinician's manual ARTEN600237278 A (Table 1 X-ray views, the same in St. Jude's ARTEN600001033 A; Table 13 drawing); the 0.25 mm ring widths, the marker's position and the 150 deg solid arc (210 deg window) measured from the Lead-DBS 3.2.1 mesh"
+  },
+  "aleva_directstim_directed": {
+   "segment_arc": 81.9,
+   "marker": [
+    {
+     "z": [
+      8.82,
+      "inf"
+     ],
+     "facing": 2,
+     "arc": 30.0,
+     "stripe": true
+    }
+   ],
+   "marker_source": "A printed stripe facing contact 2 per Aleva's lead manual PR-11506 Rev E (section 2, p. 3: the orientation marker aligns with electrodes 2, 5, 8 and 11); its start (8.82 mm) and 30 deg width measured from the Lead-DBS 3.2.1 mesh (its 30 deg insulation piece), consistent with the manual's drawing, which is not to scale"
+  },
+  "boston_vercise_cartesia_hx": {
+   "segment_arc": 90.0,
+   "marker": [
+    {
+     "z": [
+      18.5,
+      18.7
+     ]
+    },
+    {
+     "z": [
+      18.7,
+      21.3
+     ],
+     "facing": 2,
+     "arc": 120.0
+    },
+    {
+     "z": [
+      21.3,
+      21.5
+     ]
+    }
+   ],
+   "marker_source": "End rings and a band whose solid part faces contact 2 (1A) per Boston's implant manual 92328632-09 Rev B (Table 24 drawing; Fig. 11; p. 11); the 0.2 mm ring widths, the 3.0 mm length and the 120 deg solid arc (240 deg window) measured from the Lead-DBS 3.2.1 mesh; Boston's to-scale drawings show the band about 6 mm long, an open question"
+  },
+  "boston_vercise_cartesia_x": {
+   "segment_arc": 90.0,
+   "marker": [
+    {
+     "z": [
+      14.5,
+      14.7
+     ]
+    },
+    {
+     "z": [
+      14.7,
+      17.3
+     ],
+     "facing": 2,
+     "arc": 120.0
+    },
+    {
+     "z": [
+      17.3,
+      17.5
+     ]
+    }
+   ],
+   "marker_source": "End rings and a band whose solid part faces contact 2 (1A) per Boston's implant manual 92328632-09 Rev B (Table 23 drawing; Fig. 11; p. 11); the 0.2 mm ring widths, the 3.0 mm length and the 120 deg solid arc (240 deg window) measured from the Lead-DBS 3.2.1 mesh; Boston's to-scale drawings show the band about 6 mm long, an open question"
+  },
+  "boston_vercise_directed": {
+   "segment_arc": 90.0,
+   "marker": [
+    {
+     "z": [
+      9.5,
+      10.0
+     ]
+    },
+    {
+     "z": [
+      10.0,
+      12.0
+     ],
+     "facing": 2,
+     "arc": 150.0
+    },
+    {
+     "z": [
+      12.0,
+      12.5
+     ]
+    }
+   ],
+   "marker_source": "End rings and a band whose solid part faces contact 2 (2A) per Boston's implant manual 92328632-09 Rev B (Table 22 drawing; Fig. 11; p. 11: the solid portion aligns with Contact 2) and US 10,525,257 B2 (FIG. 3); the band's position agrees with the to-scale Table 22 drawing; the 0.5 mm ring widths and the 150 deg solid arc (210 deg window) measured from the Lead-DBS 3.2.1 mesh"
+  },
+  "medtronic_b33005": {
+   "segment_arc": 90.0,
+   "marker": [
+    {
+     "z": [
+      12.1,
+      14.4
+     ],
+     "facing": 3,
+     "arc": [
+      90.0,
+      0.0
+     ],
+     "edge": 45.0
+    },
+    {
+     "z": [
+      14.6,
+      16.9
+     ],
+     "facing": 2,
+     "arc": [
+      0.0,
+      89.1
+     ],
+     "edge": -45.0
+    }
+   ],
+   "marker_source": "Shape per Medtronic's implant manual M982097A013 Rev A (Figs. 1, 2, 3 and 7; p. 7: the proximal marker aligns with 1a, the distal with 1b) and its orientation tip card UC202118585EC: two tapered markers, each full width at the end away from the other; dimensions measured from the Lead-DBS 3.2.1 mesh, 0.1 mm higher with the corrected tip, its curved free edge drawn straight"
+  },
+  "medtronic_b33015": {
+   "segment_arc": 90.0,
+   "marker": [
+    {
+     "z": [
+      15.1,
+      17.4
+     ],
+     "facing": 3,
+     "arc": [
+      90.0,
+      0.0
+     ],
+     "edge": 45.0
+    },
+    {
+     "z": [
+      17.6,
+      19.9
+     ],
+     "facing": 2,
+     "arc": [
+      0.0,
+      89.1
+     ],
+     "edge": -45.0
+    }
+   ],
+   "marker_source": "Shape per Medtronic's implant manual M982097A013 Rev A (Figs. 1, 2, 3 and 7; p. 7: the proximal marker aligns with 1a, the distal with 1b) and its orientation tip card UC202118585EC: two tapered markers, each full width at the end away from the other; dimensions measured from the Lead-DBS 3.2.1 mesh, 0.1 mm higher with the corrected tip, its curved free edge drawn straight"
+  }
+ }
+}

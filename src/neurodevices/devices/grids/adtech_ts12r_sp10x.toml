@@ -1,0 +1,40 @@
+# Ad-Tech TS12R-SP10X-000: catalogue MKTG-3006 Rev. M (2008), p. 6, read on the PDF itself.
+schema_version = 1
+family = "grid"
+name = "Ad-Tech TS12R-SP10X-000"
+vendor = "Ad-Tech Medical"
+kind = "strip"
+models = ["TS12R-SP10X-000"]
+note = "Ad-Tech calls every dimension in the catalogue approximate. Stated outline: 8 mm wide, 130 mm from the tip to the tail."
+
+[layout]
+rows = 1
+cols = 12
+pitch = 10.0
+order = "rows"
+
+[contact]
+exposed_diameter = 2.3
+diameter = 4.0
+material = "platinum"
+thickness = { drawn = 0.1, convention = "not stated; a 0.1 mm disc (DECISIONS.md, D8)" }
+cover = { drawn = 0.1, convention = "not stated; one 0.1 mm silicone layer over the disc's rim (DECISIONS.md, D8)" }
+
+[sheet]
+thickness = 0.7
+material = "silicone"
+margin = { drawn = 4.0, convention = "not stated; half the stated 8 mm width on every side (DECISIONS.md, D6); the stated 130 mm length includes the taper into the tail, not drawn" }
+corner_radius = { drawn = 4.0, convention = "not stated; a strip is drawn with round ends, half circles of its width (DECISIONS.md, D7)" }
+
+[[tails]]
+edge = "+x"
+contacts = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+diameter = 1.5
+length = 375.0
+
+[sources]
+layout = ["Ad-Tech catalogue MKTG-3006 Rev. M (2008), p. 6", "https://web.archive.org/web/20081009002818/http://www.adtechmedical.com:80/MKTG-3006_Rev_M.pdf"]
+contact = ["Ad-Tech catalogue MKTG-3006 Rev. M (2008), p. 6"]
+"sheet.thickness" = ["Ad-Tech catalogue MKTG-3006 Rev. M (2008), p. 6"]
+"sheet.material" = ["FDA 510(k) summary K191186 (Ad-Tech Subdural Electrode, 2020), PDF p. 7", "510k:K191186"]
+tails = ["Ad-Tech catalogue MKTG-3006 Rev. M (2008), p. 6"]

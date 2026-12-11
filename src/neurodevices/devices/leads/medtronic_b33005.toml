@@ -1,0 +1,46 @@
+# NOTE: corrected from 3.2.1 per Medtronic's manual (consumers/leads/leaddbs3.toml): 1.36 mm, not
+# 1.3, and a 1.0 mm tip, not 0.9, so every contact, marker point and the marker position sit
+# 0.1 mm higher.
+schema_version   = 1
+family           = "lead"
+name             = "Medtronic B33005"
+vendor           = "Medtronic"
+group            = "Medtronic SenSight (directional)"
+source           = [
+  "gudid:00763000426378",
+  "pma:P960009",
+  "Medtronic SenSight B33005/B33015 implant manual M982097A013 Rev A (2021)",
+]
+num_contacts     = 8
+contact_spacing  = 0.5
+contact_length   = 1.5
+lead_diameter    = 1.36
+tip_length       = 1.0
+directional      = true
+tip_is_contact   = false
+marker_position  = 14.5
+levels           = [[1], [2, 3, 4], [5, 6, 7], [8]]
+coords_mm        = [
+  [0.0, 0.0, 1.75],
+  [0.0, 0.68, 3.75],
+  [-0.588897274573, -0.34, 3.75],
+  [0.588897274573, -0.34, 3.75],
+  [0.0, 0.68, 5.75],
+  [-0.588897274573, -0.34, 5.75],
+  [0.588897274573, -0.34, 5.75],
+  [0.0, 0.0, 7.75],
+]
+head_position    = [0.0, 0.0, 1.75]
+tail_position    = [0.0, 0.0, 7.75]
+x_position       = [0.68, 0.0, 1.75]
+y_position       = [0.0, 0.68, 1.75]
+segment_arc      = 90.0
+# Each marker narrows from full width to a point, one edge straight, the other cut by a plane
+# through the lead as in Lead-DBS 3.2.1's mesh: the distal one 90 deg wide at its distal end, its
+# straight edge 45 deg past 1b (contact 3); the proximal one 89.1 deg wide at its proximal end, its
+# straight edge 45 deg short of 1a (contact 2).
+marker           = [
+  { z = [12.1, 14.4], facing = 3, arc = [90.0, 0.0], edge = 45.0, taper = "plane" },
+  { z = [14.6, 16.9], facing = 2, arc = [0.0, 89.1], edge = -45.0, taper = "plane" },
+]
+marker_source    = "Shape per Medtronic's implant manual M982097A013 Rev A (Figs. 1, 2, 3 and 7; p. 7: the proximal marker aligns with 1a, the distal with 1b) and its orientation tip card UC202118585EC: two tapered markers, each full width at the end away from the other; dimensions measured from the Lead-DBS 3.2.1 mesh, 0.1 mm higher with the corrected tip, the free edge a plane cut as that mesh draws it"

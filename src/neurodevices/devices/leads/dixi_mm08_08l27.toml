@@ -1,0 +1,37 @@
+schema_version   = 1
+family           = "lead"
+name             = "DIXI MM08-08L27"
+vendor           = "DIXI Medical"
+group            = "DIXI Medical (sEEG)"
+source           = [
+  "gudid:03664539004174",
+  "gudid:03664539004181",
+  "gudid:03664539004198",
+  "gudid:03664539004204",
+  "gudid:03664539004211",
+  "gudid:03664539004228",
+  "gudid:03664539004235",
+  "510k:K202087",
+]
+note             = "Macro contacts only, no micro wires (covers MM08-08L27D08 to -P08, every micro-wire exit), with the same contacts as the D08-08AM."
+num_contacts     = 8
+contact_spacing  = 1.5
+contact_length   = 2.0
+lead_diameter    = 0.8
+tip_length       = 2.0
+directional      = false
+tip_is_contact   = true
+coords_mm        = [
+  [0.0, 0.0, 1.0],
+  [0.0, 0.0, 4.5],
+  [0.0, 0.0, 8.0],
+  [0.0, 0.0, 11.5],
+  [0.0, 0.0, 15.0],
+  [0.0, 0.0, 18.5],
+  [0.0, 0.0, 22.0],
+  [0.0, 0.0, 25.5],
+]
+head_position    = [0.0, 0.0, 1.0]
+tail_position    = [0.0, 0.0, 11.5]
+x_position       = [0.4, 0.0, 1.0]
+y_position       = [0.0, 0.4, 1.0]

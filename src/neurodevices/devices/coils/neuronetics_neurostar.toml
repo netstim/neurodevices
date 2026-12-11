@@ -1,0 +1,159 @@
+# Neuronetics NeuroStar treatment coil: values read on the documents in _documents.toml.
+schema_version = 1
+family = "coil"
+name = "Neuronetics NeuroStar treatment coil"
+vendor = "Neuronetics"
+models = ["NeuroStar treatment coil"]
+status = "unknown"
+shape = "figure-of-eight"
+cooling = "air"
+core = "ferromagnetic"
+note = "An iron-core coil. The winding values from FDA documents are Magstim's statements in its own 510(k) about this predicate, not Neuronetics'."
+
+[sources]
+models = ["k083538: p. 1"]
+status = ["k083538: p. 1"]
+shape = ["k143531: p. 5"]
+core = ["k083538: p. 2", "k143531: p. 5"]
+cooling = ["farah2026: section 3.3"]
+
+[drawing]
+none = "No Neuronetics document states the casing or the winding."
+
+[[values]]
+key = "performance.field_strength"
+value = 1.5
+class = "regulatory"
+source = "k083538"
+where = "p. 1"
+quote = "peak magnetic field strength achieved with each pulse is approximately 1.5 Tesla"
+note = "approximately"
+
+[[values]]
+key = "winding.area"
+value = 13000.0
+class = "regulatory"
+source = "k143531"
+where = "p. 5, comparison table, NeuroStar column"
+quote = "Area = 13000mm"
+
+[[values]]
+key = "winding.conductor"
+value = "stranded rectangular windings, wire wrapped around cross-section of the core"
+class = "regulatory"
+source = "k143531"
+where = "p. 5, comparison table, NeuroStar column"
+quote = "Stranded rectangular windings Wire wrapped around cross-section of the core"
+
+[[values]]
+key = "winding.turns_per_wing"
+value = 5
+class = "regulatory"
+source = "k143531"
+where = "p. 5, comparison table, NeuroStar column"
+quote = "N = 5 turns/wing (stranded)"
+
+[[values]]
+key = "performance.pulse_width"
+value = 185.0
+class = "regulatory"
+source = "k143531"
+where = "p. 5, comparison table, NeuroStar column"
+quote = "185"
+note = "row 'Pulse width (usec)'"
+
+[[values]]
+key = "face.angle"
+value = 140.0
+class = "measured"
+source = "farah2026"
+where = "section 3.3"
+quote = "angled contact face (∼140"
+note = "printed '∼140°'"
+
+[[values]]
+key = "winding.outer_loop"
+value = "48×75"
+class = "measured"
+source = "farah2026"
+where = "Table 1, row 16"
+quote = "16 Neuronetics NeuroStar Figure-of-Eight 48×75 36×63 0 3"
+note = "mm"
+
+[[values]]
+key = "winding.inner_loop"
+value = "36×63"
+class = "measured"
+source = "farah2026"
+where = "Table 1, row 16"
+quote = "16 Neuronetics NeuroStar Figure-of-Eight 48×75 36×63 0 3"
+note = "mm"
+
+[[values]]
+key = "winding.overlap"
+value = 0.0
+class = "measured"
+source = "farah2026"
+where = "Table 1, row 16"
+quote = "16 Neuronetics NeuroStar Figure-of-Eight 48×75 36×63 0 3"
+
+[[values]]
+key = "winding.surface_gap"
+value = 3.0
+class = "measured"
+source = "farah2026"
+where = "Table 1, row 16"
+quote = "16 Neuronetics NeuroStar Figure-of-Eight 48×75 36×63 0 3"
+note = "the paper's text defines this column as the coil-casing gap: 'the distance between the outer surface of the winding pack and the outer surface of the coil on the stimulation side'"
+
+[[values]]
+key = "winding.conductor"
+value = "Litz wire"
+class = "measured"
+source = "farah2026"
+where = "Table 2, row 16"
+quote = "16 Neuronetics NeuroStar Litz wire 2×5 18.0 12.2 2.2"
+
+[[values]]
+key = "winding.turns"
+value = "2×5"
+class = "measured"
+source = "farah2026"
+where = "Table 2, row 16"
+quote = "16 Neuronetics NeuroStar Litz wire 2×5 18.0 12.2 2.2"
+
+[[values]]
+key = "winding.conductor_area"
+value = 18.0
+class = "measured"
+source = "farah2026"
+where = "Table 2, row 16"
+quote = "16 Neuronetics NeuroStar Litz wire 2×5 18.0 12.2 2.2"
+
+[[values]]
+key = "winding.height"
+value = 12.2
+class = "measured"
+source = "farah2026"
+where = "Table 2, row 16"
+quote = "16 Neuronetics NeuroStar Litz wire 2×5 18.0 12.2 2.2"
+
+[[values]]
+key = "winding.inductance"
+value = 12.7
+class = "measured"
+source = "farah2026"
+where = "Table 3, row 16"
+quote = "16 Neuronetics NeuroStar 12.7 21.0 11.0"
+note = "series inductance at 5 kHz"
+
+[[field_models]]
+project = "simnibs-coils: SimNIBS conversions of the coil models of Deng et al. 2013 (vector potential on a 2.5 mm grid)"
+format = "nifti"
+licence = "GPL-3.0 (the repository's licence; the file states none of its own, and the permission for the original CAD files is not documented)"
+repository = "https://github.com/simnibs/simnibs-coils"
+commit = "d269fc2a6bc40571ea813a4690af689418122094"
+path = "Deng_Brain_Stimul_2013/No34_Neuronetics.nii.gz"
+sha256 = "12523c557e93dc571376748a2352964f5cbf19a3aec243389afe537d28ba2af0"
+bytes = 22729014
+reference = "doi:10.1016/j.brs.2012.02.005"

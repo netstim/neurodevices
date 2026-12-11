@@ -1,0 +1,315 @@
+# Lead-DBS 3.2.1: how each lead is named and drawn there, and where 3.2.1 differs from the device
+# file. A lead without a table here has every default; a table states only what differs.
+#
+# matfname       -- 3.2.1's file stem for the model (<matfname>.mat, <matfname>_vol.mat).
+#                   Default: the lead's id. Unique across leads.
+# name_3_2_1     -- the display name 3.2.1 uses, where it differs from the device's `name`.
+# in_3_2_1       -- whether ea_resolve_elspec.m defines the model (default false). 3.2.1 can open
+#                   a subject with a lead it lacks but cannot localize, show or simulate it.
+#                   3.2.1 reads an old vendor name as the new one (ea_load_reconstruction.m,
+#                   ea_get_first_notempty_elmodel); the renames are in devices/vendors.toml.
+# correction     -- the model's 3.2.1 template is wrong, and the device file holds the corrected
+#                   lead. In the template's frame (axis on x = y = 0, tip at z = 0) 3.2.1's
+#                   template is scaled across the axis from v3_lead_diameter to lead_diameter
+#                   (from v3_mesh_diameter for the mesh, where 3.2.1 drew it at another
+#                   diameter), its inactive tip lengthened by shift_mm (every contact, marker
+#                   point and marker_position move shift_mm proximal), its contacts and mesh
+#                   turned roll_deg about the axis (counterclockwise seen from the proximal end;
+#                   x and y stay), or its contacts renumbered: contact k of the device is where
+#                   3.2.1 has contact contact_from[k - 1]. A correction either turns or
+#                   renumbers, not both. roll_deg and shift_mm default to 0, contact_from to
+#                   3.2.1's numbering. v3_tip_diameter is 3.2.1's elspec tip_diameter where
+#                   the device file's tip (tip_diameter, or lead_diameter when unset) differs;
+#                   it is a stated value only, 3.2.1's mesh does not draw it.
+#
+# Lead-DBS 3.3's ea_resolve_elspec.m also has a generic 'SEEG' case that reuses the files of
+# sde_08_s10_legacy. It is no device and has no entry here.
+
+table_version = 1
+
+[medtronic_3389]
+in_3_2_1 = true
+
+[medtronic_3387]
+in_3_2_1 = true
+
+[medtronic_3391]
+in_3_2_1 = true
+
+[medtronic_b33005]
+in_3_2_1 = true
+
+[medtronic_b33005.correction]
+v3_lead_diameter = 1.3
+lead_diameter = 1.36
+shift_mm = 0.1
+reason = "Medtronic's implant manual (M982097A013 Rev A, Table 1): diameter 1.36 mm and 1.0 mm from the tip to the first contact; 3.2.1 has 1.3 mm and 0.9 mm"
+
+[medtronic_b33015]
+in_3_2_1 = true
+
+[medtronic_b33015.correction]
+v3_lead_diameter = 1.3
+lead_diameter = 1.36
+shift_mm = 0.1
+reason = "Medtronic's implant manual (M982097A013 Rev A, Table 1): diameter 1.36 mm and 1.0 mm from the tip to the first contact; 3.2.1 has 1.3 mm and 0.9 mm"
+
+[boston_vercise]
+in_3_2_1 = true
+
+[boston_vercise_directed]
+in_3_2_1 = true
+
+[boston_vercise_cartesia_hx]
+in_3_2_1 = true
+
+[boston_vercise_cartesia_hx.correction]
+v3_lead_diameter = 1.3
+lead_diameter = 1.3
+contact_from = [3, 1, 2, 6, 4, 5, 9, 7, 8, 12, 10, 11, 13, 14, 15, 16]
+reason = "Boston's implant manual (92328632-09 Rev B, p. 11 and Figure 11): contacts 2, 5, 8 and 11 (1A to 4A) face the solid part of the orientation marker; 3.2.1 has 1, 4, 7 and 10 there"
+
+[boston_vercise_cartesia_x]
+in_3_2_1 = true
+
+# 3.2.1's mesh and y point both put the marker's solid part at +90 deg, where it numbers the
+# first segment of each level (1/4/7/...), as on the Vercise Directed, whose levels start
+# with A. Cartesia levels start with C: 1C(1) 1A(2) 1B(3). So contact 2 takes contact 1's
+# segment at the marker, 3 contact 2's at 210 deg, and 1 contact 3's at 330 deg; the winding
+# (counterclockwise seen from the proximal end) stays.
+[boston_vercise_cartesia_x.correction]
+v3_lead_diameter = 1.3
+lead_diameter = 1.3
+contact_from = [3, 1, 2, 6, 4, 5, 9, 7, 8, 12, 10, 11, 15, 13, 14, 16]
+reason = "Boston's implant manual (92328632-09 Rev B, p. 11 and Figure 11): contacts 2, 5, 8, 11 and 14 (1A to 5A) face the solid part of the orientation marker; 3.2.1 has 1, 4, 7, 10 and 13 there"
+
+[abbott_activetip_2mm]
+in_3_2_1 = true
+
+[abbott_activetip_3mm]
+in_3_2_1 = true
+
+[abbott_directed_05]
+in_3_2_1 = true
+
+[abbott_directed_15]
+in_3_2_1 = true
+
+[pins_l301]
+in_3_2_1 = true
+
+[pins_l302]
+in_3_2_1 = true
+
+[pins_l303]
+in_3_2_1 = true
+
+[sceneray_sr1200]
+in_3_2_1 = true
+
+[sceneray_sr1202]
+in_3_2_1 = true
+
+[sceneray_sr1210]
+in_3_2_1 = true
+
+[sceneray_sr1211]
+in_3_2_1 = true
+
+[sceneray_sr1212]
+in_3_2_1 = true
+
+[sceneray_sr1242]
+in_3_2_1 = true
+
+[neuropace_dl_344_35]
+in_3_2_1 = true
+
+[neuropace_dl_344_10]
+in_3_2_1 = true
+
+[aleva_directstim_directed]
+in_3_2_1 = true
+
+# 3.2.1 puts its y point, and contacts 1/4/7/10, at +90 deg, but draws the marker stripe
+# (the 30 deg wide shaft piece from z = 8.8 mm) at -30 deg, by contacts 2/5/8/11. Turning
+# the lead and its mesh +120 deg brings the stripe and 2/5/8/11 to y, and 3/6/9/12 and
+# 1/4/7/10 to -30 and -150 deg. The winding (1 -> 2 -> 3 clockwise seen from the proximal
+# end) is 3.2.1's; the lead manual does not state it, but Aleva's programming manual
+# (PR-12200 Rev F, p. 20) and patent US 10,441,779 B2 (FIG. 11C) both read that way.
+# 3.2.1 states a 0.5 mm tip diameter without a source; its mesh draws the tip at the full 1.4 mm.
+[aleva_directstim_directed.correction]
+v3_lead_diameter = 1.35
+lead_diameter = 1.4
+roll_deg = 120.0
+v3_tip_diameter = 0.5
+reason = "Aleva's lead manual (PR-11506 Rev E, model 11500): outer diameter 1.4 mm, and electrodes 2, 5, 8 and 11 are aligned with the orientation marker"
+
+[numed_minilead]
+in_3_2_1 = true
+
+# 3.2.1 stores the radius as the diameter. Its mesh is drawn 0.625 mm wide already, so only
+# the arrays' x/y markers move out; the contacts are on the axis.
+[numed_minilead.correction]
+v3_lead_diameter = 0.3125
+lead_diameter = 0.625
+v3_mesh_diameter = 0.625
+reason = "the studies that use the lead give a diameter of 0.625 mm; 3.2.1 has its radius, 0.3125 mm"
+
+[dixi_d08_05am]
+in_3_2_1 = true
+
+[dixi_d08_08am]
+in_3_2_1 = true
+
+[dixi_d08_10am]
+in_3_2_1 = true
+
+[dixi_d08_12am]
+in_3_2_1 = true
+
+[dixi_d08_15am]
+in_3_2_1 = true
+
+[dixi_d08_18am]
+in_3_2_1 = true
+
+[pmt_2102_04_091]
+in_3_2_1 = true
+
+[pmt_2102_06_091]
+in_3_2_1 = true
+
+[pmt_2102_08_091]
+in_3_2_1 = true
+
+[pmt_2102_10_091]
+in_3_2_1 = true
+
+[pmt_2102_12_091]
+in_3_2_1 = true
+
+[pmt_2102_14_091]
+in_3_2_1 = true
+
+[pmt_2102_16_091]
+in_3_2_1 = true
+
+[pmt_2102_16_092]
+in_3_2_1 = true
+
+[pmt_2102_16_093]
+in_3_2_1 = true
+
+[pmt_2102_16_131]
+in_3_2_1 = true
+
+[pmt_2102_16_142]
+in_3_2_1 = true
+
+[sde_08_s8]
+in_3_2_1 = true
+
+[sde_08_s10]
+in_3_2_1 = true
+
+[sde_08_s12]
+in_3_2_1 = true
+
+[sde_08_s14]
+in_3_2_1 = true
+
+[sde_08_s16]
+in_3_2_1 = true
+
+[sde_08_s8_legacy]
+in_3_2_1 = true
+
+[sde_08_s10_legacy]
+in_3_2_1 = true
+
+[sde_08_s12_legacy]
+in_3_2_1 = true
+
+[sde_08_s16_legacy]
+in_3_2_1 = true
+
+[epc_05c]
+in_3_2_1 = true
+
+[epc_15c]
+in_3_2_1 = true
+
+[adtech_bf08r_sp05x]
+name_3_2_1 = "AdTech BF08R-SP05X"
+in_3_2_1 = true
+
+[adtech_bf08r_sp21x]
+name_3_2_1 = "AdTech BF08R-SP21X"
+in_3_2_1 = true
+
+[adtech_bf08r_sp61x]
+name_3_2_1 = "AdTech BF08R-SP61X"
+in_3_2_1 = true
+
+[adtech_bf09r_sp61x_0bb]
+name_3_2_1 = "AdTech BF09R-SP61X-0BB"
+in_3_2_1 = true
+
+[adtech_rd06r_sp05x]
+name_3_2_1 = "AdTech RD06R-SP05X"
+in_3_2_1 = true
+
+[adtech_rd08r_sp05x]
+name_3_2_1 = "AdTech RD08R-SP05X"
+in_3_2_1 = true
+
+[adtech_rd10r_sp03x]
+name_3_2_1 = "AdTech RD10R-SP03X"
+in_3_2_1 = true
+
+[adtech_rd10r_sp05x]
+name_3_2_1 = "AdTech RD10R-SP05X"
+in_3_2_1 = true
+
+[adtech_rd10r_sp06x]
+name_3_2_1 = "AdTech RD10R-SP06X"
+in_3_2_1 = true
+
+[adtech_rd10r_sp07x]
+name_3_2_1 = "AdTech RD10R-SP07X"
+in_3_2_1 = true
+
+[adtech_rd10r_sp08x]
+name_3_2_1 = "AdTech RD10R-SP08X"
+in_3_2_1 = true
+
+[adtech_sd06r_sp26x]
+name_3_2_1 = "AdTech SD06R-SP26X"
+in_3_2_1 = true
+
+[adtech_sd08r_sp05x]
+name_3_2_1 = "AdTech SD08R-SP05X"
+in_3_2_1 = true
+
+[adtech_sd10r_sp05x]
+name_3_2_1 = "AdTech SD10R-SP05X"
+in_3_2_1 = true
+
+[adtech_sd10r_sp05x_choi]
+name_3_2_1 = "AdTech SD10R-SP05X Choi"
+in_3_2_1 = true
+
+[adtech_sd14r_sp05x]
+name_3_2_1 = "AdTech SD14R-SP05X"
+in_3_2_1 = true
+
+[elaine_rat_electrode]
+in_3_2_1 = true
+
+[fhc_wu_rat_electrode]
+in_3_2_1 = true
+
+[smartflow_ngs_nc_06]
+matfname = "smartflow_ngs-nc-06"
+in_3_2_1 = true

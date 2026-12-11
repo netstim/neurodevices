@@ -1,0 +1,39 @@
+schema_version   = 1
+family           = "lead"
+name             = "PMT 2102-16-092"
+vendor           = "PMT"
+group            = "PMT (sEEG)"
+source           = [
+  "gudid:00650551041726",
+  "510k:K151790",
+  "https://web.archive.org/web/20160405161717/http://pmtcorp.com/pdfs/seeg_electrode_catalog.pdf",
+]
+num_contacts     = 16
+contact_spacing  = 1.97
+contact_length   = 2.0
+lead_diameter    = 0.8
+tip_length       = 2.0
+directional      = false
+tip_is_contact   = true
+coords_mm        = [
+  [0.0, 0.0, 1.0],
+  [0.0, 0.0, 4.97],
+  [0.0, 0.0, 8.94],
+  [0.0, 0.0, 12.91],
+  [0.0, 0.0, 16.88],
+  [0.0, 0.0, 20.849999999999998],
+  [0.0, 0.0, 24.82],
+  [0.0, 0.0, 28.79],
+  [0.0, 0.0, 32.76],
+  [0.0, 0.0, 36.73],
+  [0.0, 0.0, 40.699999999999996],
+  [0.0, 0.0, 44.669999999999995],
+  [0.0, 0.0, 48.64],
+  [0.0, 0.0, 52.61],
+  [0.0, 0.0, 56.58],
+  [0.0, 0.0, 60.55],
+]
+head_position    = [0.0, 0.0, 1.0]
+tail_position    = [0.0, 0.0, 12.91]
+x_position       = [0.4, 0.0, 1.0]
+y_position       = [0.0, 0.4, 1.0]

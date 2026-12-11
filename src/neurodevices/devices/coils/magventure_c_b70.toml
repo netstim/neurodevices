@@ -1,0 +1,104 @@
+# MagVenture C-B70: values read on the documents in _documents.toml.
+schema_version = 1
+family = "coil"
+name = "MagVenture C-B70"
+vendor = "MagVenture"
+models = ["C-B70"]
+catalogue_numbers = ["9016E0141"]
+status = "current"
+shape = "figure-of-eight"
+cooling = "none"
+sham = "none"
+face = "bent"
+stimulators = ["MagPro Compact", "MagPro R20", "MagPro R20+", "MagPro R20+ with Express Solution", "MagPro R30", "MagPro R30 inclusive MagOption", "MagPro X100", "MagPro X100 inclusive MagOption"]
+note = "No document found states its winding or its casing thickness."
+
+[sources]
+models = ["mv2024: pdf p. 14 (printed p. 27)", "mvweb-c-b70"]
+catalogue_numbers = ["mv2024: pdf p. 14 (printed p. 27)", "mvweb-c-b70"]
+status = ["mv2024: pdf p. 14 (printed p. 27)", "mvweb-c-b70"]
+shape = ["mv2024: pdf p. 14 (printed p. 27)", "mvweb-c-b70"]
+cooling = ["mv2024: pdf p. 14 (printed p. 27)", "mvweb-c-b70"]
+sham = ["mv2024: pdf p. 14 (printed p. 27)"]
+face = ["mv2024: pdf p. 14 (printed p. 27)"]
+stimulators = ["mvweb-c-b70"]
+
+[drawing]
+none = "No document states the winding or the casing's thickness."
+
+[[values]]
+key = "casing.outline"
+value = "170 x 113 mm /6.69 x 4.45 in."
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 27)"
+quote = "Outer dimensions 170 x 113 mm /6.69 x 4.45 in."
+
+[[values]]
+key = "casing.length"
+value = 170.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 27)"
+quote = "Outer dimensions 170 x 113 mm /6.69 x 4.45 in."
+
+[[values]]
+key = "casing.width"
+value = 113.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 27)"
+quote = "Outer dimensions 170 x 113 mm /6.69 x 4.45 in."
+
+[[values]]
+key = "face.angle"
+value = 150.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 27)"
+quote = "Angle 150°"
+
+[[values]]
+key = "performance.penetration_depth"
+value = 37.3
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 27)"
+quote = "Penetration depth (70 V/m) 37.3 mm / 1.47 in."
+
+[[values]]
+key = "performance.gradient_20mm"
+value = 15.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 27)"
+quote = "Gradient at 20 mm: 15 kT/s"
+
+[[values]]
+key = "performance.pulse_width"
+value = 304.0
+class = "measured"
+source = "drakaki2022"
+where = "Table 2, row 8"
+quote = "(SN: 1116) 304 145.8 152 39.0"
+note = "one unit, SN 1116"
+
+[[values]]
+key = "performance.didt_max"
+value = 145.8
+class = "measured"
+source = "drakaki2022"
+where = "Table 2, row 8"
+quote = "(SN: 1116) 304 145.8 152 39.0"
+note = "one unit, SN 1116; calculated dI/dtmax at 100 % output of the stimulator used"
+
+[[field_models]]
+project = "SimNIBS coil models of Drakaki et al. 2022 (dipole expansion fitted to field measurements)"
+format = "ccd"
+licence = "GPL-3.0 (the repository's licence; the file states none of its own)"
+repository = "https://github.com/simnibs/simnibs"
+commit = "fde509f6f8de38a4b03947944cf7ee93b8bebabe"
+path = "simnibs/resources/coil_models/Drakaki_BrainStim_2022/MagVenture_C-B70.ccd"
+sha256 = "9b94eb94fcbe2a2208e95bdd9908716514df5eb4121a742d550d29ecf04824a0"
+reference = "doi:10.1016/j.brs.2022.04.017"
+unit = "SN 1116"

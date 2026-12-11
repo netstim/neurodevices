@@ -1,0 +1,150 @@
+# Tests, lint and packaging. Every test job runs with NEURODEVICES_REQUIRE_ALL=1: a skip fails
+# unless NEURODEVICES_ALLOW_MISSING names what it lacks (tests/conftest.py). Blender and
+# Lead-DBS 3.2.1's meshes are never here; the light jobs also leave out the heavy extras. The
+# release gate on a machine with all of them is in docs/releasing.md.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PIP_DISABLE_PIP_VERSION_CHECK: "1"
+  PYTHONUTF8: "1"
+  NEURODEVICES_REQUIRE_ALL: "1"
+
+jobs:
+  linux:
+    name: Linux, Python ${{ matrix.python }} (core and light extras)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.12", "3.13", "3.14"]
+    env:
+      NEURODEVICES_ALLOW_MISSING: blender,leaddbs3-meshes,cad,fem,readers
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - run: python -m pip install -e ".[v3meshes,render,test]"
+      # Lint once; mypy runs in the job with every extra, where it sees their types.
+      - if: matrix.python == '3.12'
+        run: ruff check . && ruff format --check .
+      - run: pytest -p no:cacheprovider -n auto
+
+  heavy:
+    name: Linux, every extra (no Blender, no 3.2.1 meshes)
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      NEURODEVICES_ALLOW_MISSING: blender,leaddbs3-meshes
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      # The Gmsh, VTK and OpenCascade wheels link the X11 and OpenGL client libraries.
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            libgl1 libglu1-mesa libxrender1 libxcursor1 libxft2 libxinerama1 libxi6 libxkbcommon0
+      - run: python -m pip install -e ".[dev]"
+      - run: mypy
+      # The slow tests too: Gmsh meshes every lead.
+      - run: pytest -p no:cacheprovider -n auto -m "slow or not slow"
+
+  reference-build:
+    name: Linux reference build (for the platform comparison)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - run: python -m pip install -e ".[test]"
+      # Checked against the record by tests/test_determinism.py in the Linux jobs.
+      - run: python -m neurodevices.build reference-build --formats ply,stl,glb
+      - uses: actions/upload-artifact@v7
+        with:
+          name: reference-build
+          path: reference-build
+          retention-days: 7
+
+  platforms:
+    name: ${{ matrix.os }}, Python 3.12 (core and light extras)
+    needs: reference-build
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, windows-latest]
+    env:
+      NEURODEVICES_ALLOW_MISSING: blender,leaddbs3-meshes,cad,fem,readers
+      # Windows in its locale encoding (cp1252): non-ASCII text read or written without
+      # encoding="utf-8" fails here.
+      PYTHONUTF8: ${{ matrix.os == 'windows-latest' && '0' || '1' }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - run: python -m pip install -e ".[v3meshes,render,test]"
+      # tests/test_determinism.py checks this platform's build against the hashes recorded on
+      # Linux (tests/fixtures/build_hashes.json).
+      - run: pytest -p no:cacheprovider -n auto
+      # When the bytes differ, say by how much: rounding or a real difference.
+      - if: failure()
+        run: python -m neurodevices.build own-build --formats ply,stl,glb
+      - if: failure()
+        uses: actions/download-artifact@v8
+        with:
+          name: reference-build
+          path: reference-build
+      - if: failure()
+        run: python tools/build_hashes.py compare reference-build own-build
+
+  package:
+    name: sdist and wheel
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python -m pip install build twine
+      - run: python -m build
+      - run: twine check --strict dist/*
+      # The wheel alone, in a fresh environment, from outside the checkout.
+      - run: |
+          python -m venv "$RUNNER_TEMP/wheel-env"
+          "$RUNNER_TEMP/wheel-env/bin/python" -m pip install dist/*.whl
+          cd "$RUNNER_TEMP"
+          "$RUNNER_TEMP/wheel-env/bin/python" "$GITHUB_WORKSPACE/tools/smoke_test.py" --repo "$GITHUB_WORKSPACE"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: dist
+          path: dist
+          retention-days: 7

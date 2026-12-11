@@ -1,0 +1,39 @@
+schema_version   = 1
+family           = "lead"
+name             = "SDE-08 S16 Legacy"
+vendor           = "Sinovation"
+group            = "Sinovation SDE-08 (sEEG)"
+source           = [
+  "doi:10.3389/fneur.2018.00644",
+  "doi:10.3389/fneur.2019.01093",
+]
+note             = "The 1.5 mm tip is insulated; only Lead-DBS 3.2.1 separates this Legacy version from the model whose tip is a 2 mm contact."
+num_contacts     = 16
+contact_spacing  = 1.5
+contact_length   = 2.0
+lead_diameter    = 0.8
+tip_length       = 1.5
+directional      = false
+tip_is_contact   = false
+coords_mm        = [
+  [0.0, 0.0, 2.5],
+  [0.0, 0.0, 6.0],
+  [0.0, 0.0, 9.5],
+  [0.0, 0.0, 13.0],
+  [0.0, 0.0, 16.5],
+  [0.0, 0.0, 20.0],
+  [0.0, 0.0, 23.5],
+  [0.0, 0.0, 27.0],
+  [0.0, 0.0, 30.5],
+  [0.0, 0.0, 34.0],
+  [0.0, 0.0, 37.5],
+  [0.0, 0.0, 41.0],
+  [0.0, 0.0, 44.5],
+  [0.0, 0.0, 48.0],
+  [0.0, 0.0, 51.5],
+  [0.0, 0.0, 55.0],
+]
+head_position    = [0.0, 0.0, 2.5]
+tail_position    = [0.0, 0.0, 13.0]
+x_position       = [0.4, 0.0, 2.5]
+y_position       = [0.0, 0.4, 2.5]

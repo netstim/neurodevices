@@ -1,0 +1,451 @@
+# MagVenture MC-B70: values read on the documents in _documents.toml.
+schema_version = 1
+family = "coil"
+name = "MagVenture MC-B70"
+vendor = "MagVenture"
+models = ["MC-B70"]
+catalogue_numbers = ["9016E0564"]
+status = "current"
+shape = "figure-of-eight"
+cooling = "none"
+sham = "none"
+face = "bent"
+stimulators = ["MagPro R20", "MagPro R20+", "MagPro R20+ with Express Solution", "MagPro R30", "MagPro R30 inclusive MagOption", "MagPro X100", "MagPro X100 inclusive MagOption"]
+note = "The manufacturer's winding diameters changed between the 2008 and 2011 catalogues (20/100 mm, 25/97 mm). Thielscher and Kammer 2004: 'In the coil centre the windings of the two wings overlap.'"
+
+[sources]
+models = ["mv2024: pdf p. 14 (printed p. 27)", "mvweb-mc-b70"]
+catalogue_numbers = ["mv2024: pdf p. 14 (printed p. 27)", "mvweb-mc-b70"]
+status = ["mv2024: pdf p. 14 (printed p. 27)", "mvweb-mc-b70"]
+shape = ["mv2024: pdf p. 14 (printed p. 27)", "mvweb-mc-b70"]
+cooling = ["mv2024: pdf p. 14 (printed p. 27)", "mvweb-mc-b70"]
+sham = ["mv2024: pdf p. 14 (printed p. 27)"]
+face = ["mv2011: p. 14", "mv2024: pdf p. 14 (printed p. 27)"]
+stimulators = ["mvweb-mc-b70"]
+
+[drawing]
+none = "The stated winding (97 mm outer diameter, two wings) is wider than the stated casing (169 mm long): the wings overlap, by an amount no manufacturer document states."
+
+[[values]]
+key = "casing.weight"
+value = 1.1
+class = "manufacturer"
+source = "mv2011"
+where = "p. 14"
+quote = "Weight of transducer head 1.1kg"
+
+[[values]]
+key = "casing.cable_length"
+value = 1.7
+class = "manufacturer"
+source = "mv2011"
+where = "p. 14"
+quote = "Cable length 1.7m"
+
+[[values]]
+key = "casing.outline"
+value = "169 x 112 x 16/33 mm"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 14"
+quote = "Dimensions of transducer head 169 x 112 x 16/33 mm"
+
+[[values]]
+key = "casing.length"
+value = 169.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 14"
+quote = "Dimensions of transducer head 169 x 112 x 16/33 mm"
+
+[[values]]
+key = "casing.width"
+value = 112.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 14"
+quote = "Dimensions of transducer head 169 x 112 x 16/33 mm"
+
+[[values]]
+key = "casing.thickness_min"
+value = 16.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 14"
+quote = "Dimensions of transducer head 169 x 112 x 16/33 mm"
+
+[[values]]
+key = "casing.thickness_max"
+value = 33.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 14"
+quote = "Dimensions of transducer head 169 x 112 x 16/33 mm"
+
+[[values]]
+key = "face.angle"
+value = 150.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 14"
+quote = "Angle 150°"
+
+[[values]]
+key = "winding.inner_diameter"
+value = 25.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 14"
+quote = "Inner diameter 25mm"
+
+[[values]]
+key = "winding.outer_diameter"
+value = 97.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 14"
+quote = "Outer diameter 97mm"
+
+[[values]]
+key = "winding.height"
+value = 6.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 14"
+quote = "Winding height 6mm"
+
+[[values]]
+key = "winding.turns"
+value = "2 x 10"
+class = "manufacturer"
+source = "mv2011"
+where = "p. 14"
+quote = "Number of windings 2 x 10"
+
+[[values]]
+key = "performance.dbdt_near_surface"
+value = 31.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 14"
+quote = "Max initial dB/dt 31 kT/s near the coil surface"
+
+[[values]]
+key = "performance.pulse_width"
+value = 280.0
+class = "manufacturer"
+source = "mv2011"
+where = "p. 14"
+quote = "Active pulse width 280μs (Biphasic)"
+note = "biphasic"
+
+[[values]]
+key = "casing.weight"
+value = 0.9
+class = "manufacturer"
+source = "mv2008"
+where = "p. 11"
+quote = "Weight of transducer head 0.9kg"
+
+[[values]]
+key = "casing.cable_length"
+value = 1.3
+class = "manufacturer"
+source = "mv2008"
+where = "p. 11"
+quote = "Cable length 1.3m"
+
+[[values]]
+key = "casing.outline"
+value = "169 x 112 x 33 mm"
+class = "manufacturer"
+source = "mv2008"
+where = "p. 11"
+quote = "Dimensions of transducer head 169 x 112 x 33 mm"
+
+[[values]]
+key = "casing.thickness"
+value = 33.0
+class = "manufacturer"
+source = "mv2008"
+where = "p. 11"
+quote = "Dimensions of transducer head 169 x 112 x 33 mm"
+
+[[values]]
+key = "winding.inner_diameter"
+value = 20.0
+class = "manufacturer"
+source = "mv2008"
+where = "p. 11"
+quote = "Inner diameter 20mm"
+
+[[values]]
+key = "winding.outer_diameter"
+value = 100.0
+class = "manufacturer"
+source = "mv2008"
+where = "p. 11"
+quote = "Outer diameter 100mm"
+
+[[values]]
+key = "casing.outline"
+value = "169 x 112 mm / 6.65 x 4.40 in."
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 27)"
+quote = "Outer dimensions 169 x 112 mm / 6.65 x 4.40 in."
+
+[[values]]
+key = "casing.length"
+value = 169.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 27)"
+quote = "Outer dimensions 169 x 112 mm / 6.65 x 4.40 in."
+
+[[values]]
+key = "casing.width"
+value = 112.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 27)"
+quote = "Outer dimensions 169 x 112 mm / 6.65 x 4.40 in."
+
+[[values]]
+key = "face.angle"
+value = 150.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 27)"
+quote = "Angle 150°"
+
+[[values]]
+key = "performance.penetration_depth"
+value = 37.3
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 27)"
+quote = "Penetration depth (70 V/m) 37.3 mm / 1.47 in."
+
+[[values]]
+key = "performance.gradient_20mm"
+value = 15.0
+class = "manufacturer"
+source = "mv2024"
+where = "pdf p. 14 (printed p. 27)"
+quote = "Gradient at 20 mm: 15 kT/s"
+
+[[values]]
+key = "winding.turns_per_wing"
+value = 10
+class = "measured"
+source = "tk2004"
+where = "Appendix A.1"
+quote = "The MC-B70 double coil consists of two wings with 10 wire loops each"
+
+[[values]]
+key = "winding.inner_diameter"
+value = 24.0
+class = "measured"
+source = "tk2004"
+where = "Appendix A.1"
+quote = "The inner and outer radii of the loops are 1.2 and 5.4 cm, respectively."
+note = "twice the stated radius, 1.2 cm"
+
+[[values]]
+key = "winding.outer_diameter"
+value = 108.0
+class = "measured"
+source = "tk2004"
+where = "Appendix A.1"
+quote = "The inner and outer radii of the loops are 1.2 and 5.4 cm, respectively."
+note = "twice the stated radius, 5.4 cm"
+
+[[values]]
+key = "winding.conductor"
+value = "The wire is 3.5 mm thick"
+class = "measured"
+source = "tk2004"
+where = "Appendix A.1"
+quote = "The wire is 3.5 mm thick."
+
+[[values]]
+key = "winding.wing_angle"
+value = "18.5 and 16"
+class = "measured"
+source = "tk2004"
+where = "Appendix A.1"
+quote = "the windings of the left and right wings are bent by an angle of 18.5 and 16"
+note = "degrees; left wing 18.5, right wing 16"
+
+[[values]]
+key = "casing.head_side_wall"
+value = 2.0
+class = "measured"
+source = "tk2004"
+where = "Appendix A.1"
+quote = "The thickness of the plastic chassis is 2 mm on the side attached to the head."
+
+[[values]]
+key = "winding.outer_diameter"
+value = 96.5
+class = "measured"
+source = "farah2026"
+where = "Table 1, row 2"
+quote = "2 MagVenture MCB70 Figure-of-Eight 96.5 24.3 26 3.5"
+
+[[values]]
+key = "winding.inner_diameter"
+value = 24.3
+class = "measured"
+source = "farah2026"
+where = "Table 1, row 2"
+quote = "2 MagVenture MCB70 Figure-of-Eight 96.5 24.3 26 3.5"
+
+[[values]]
+key = "winding.overlap"
+value = 26.0
+class = "measured"
+source = "farah2026"
+where = "Table 1, row 2"
+quote = "2 MagVenture MCB70 Figure-of-Eight 96.5 24.3 26 3.5"
+
+[[values]]
+key = "winding.surface_gap"
+value = 3.5
+class = "measured"
+source = "farah2026"
+where = "Table 1, row 2"
+quote = "2 MagVenture MCB70 Figure-of-Eight 96.5 24.3 26 3.5"
+note = "the paper's text defines this column as the coil-casing gap: 'the distance between the outer surface of the winding pack and the outer surface of the coil on the stimulation side'"
+
+[[values]]
+key = "winding.conductor"
+value = "Solid bar"
+class = "measured"
+source = "farah2026"
+where = "Table 2, row 2"
+quote = "2 MagVenture MCB70 Solid bar 2×10 14.7 5.6 4.1"
+
+[[values]]
+key = "winding.turns"
+value = "2×10"
+class = "measured"
+source = "farah2026"
+where = "Table 2, row 2"
+quote = "2 MagVenture MCB70 Solid bar 2×10 14.7 5.6 4.1"
+
+[[values]]
+key = "winding.conductor_area"
+value = 14.7
+class = "measured"
+source = "farah2026"
+where = "Table 2, row 2"
+quote = "2 MagVenture MCB70 Solid bar 2×10 14.7 5.6 4.1"
+
+[[values]]
+key = "winding.height"
+value = 5.6
+class = "measured"
+source = "farah2026"
+where = "Table 2, row 2"
+quote = "2 MagVenture MCB70 Solid bar 2×10 14.7 5.6 4.1"
+
+[[values]]
+key = "winding.inductance"
+value = 11.7
+class = "measured"
+source = "farah2026"
+where = "Table 3, row 2"
+quote = "2 MagVenture MCB70 11.7 13.9 10.0"
+note = "series inductance at 5 kHz"
+
+[[values]]
+key = "face.angle"
+value = 150.0
+class = "measured"
+source = "farah2026"
+where = "section 3.3"
+quote = "the MagVenture figure-of-eight design (MCB70-type) uses a well-known angled surface and a head angle of 150"
+
+[[values]]
+key = "winding.outer_diameter"
+value = 108.0
+class = "compiled"
+source = "deng2013-simnibs"
+where = "table, row 30 (MC-B70 butterfly/MagVenture)"
+quote = "OD = 108 mm"
+
+[[values]]
+key = "winding.inner_diameter"
+value = 24.0
+class = "compiled"
+source = "deng2013-simnibs"
+where = "table, row 30"
+quote = "ID = 24 mm"
+
+[[values]]
+key = "winding.conductor"
+value = "3.5 mm × 6 mm (stranded)"
+class = "compiled"
+source = "deng2013-simnibs"
+where = "table, row 30"
+quote = "WC = 3.5 mm × 6 mm (stranded)"
+
+[[values]]
+key = "winding.turns_per_wing"
+value = 10
+class = "compiled"
+source = "deng2013-simnibs"
+where = "table, row 30"
+quote = "N = 10 turns/wing × 2 wings"
+
+[[values]]
+key = "performance.pulse_width"
+value = 303.0
+class = "measured"
+source = "drakaki2022"
+where = "Table 2, row 7"
+quote = "(SN: 1087) 303 155.3 151 34.5"
+note = "one unit, SN 1087"
+
+[[values]]
+key = "performance.didt_max"
+value = 155.3
+class = "measured"
+source = "drakaki2022"
+where = "Table 2, row 7"
+quote = "(SN: 1087) 303 155.3 151 34.5"
+note = "one unit, SN 1087; calculated dI/dtmax at 100 % output of the stimulator used"
+
+[[field_models]]
+project = "SimNIBS coil models of Drakaki et al. 2022 (dipole expansion fitted to field measurements)"
+format = "ccd"
+licence = "GPL-3.0 (the repository's licence; the file states none of its own)"
+repository = "https://github.com/simnibs/simnibs"
+commit = "fde509f6f8de38a4b03947944cf7ee93b8bebabe"
+path = "simnibs/resources/coil_models/Drakaki_BrainStim_2022/MagVenture_MC-B70.ccd"
+sha256 = "1d2242109834874330819fb89359007757b837da1a4941ecd2a1206e57d0d8c0"
+reference = "doi:10.1016/j.brs.2022.04.017"
+unit = "SN 1087"
+
+[[field_models]]
+project = "SimNIBS legacy coil model of the MC-B70 (dipoles from X-ray images, Thielscher and Kammer 2004)"
+format = "ccd"
+licence = "GPL-3.0 (the repository's licence; the file states none of its own)"
+repository = "https://github.com/simnibs/simnibs"
+commit = "fde509f6f8de38a4b03947944cf7ee93b8bebabe"
+path = "simnibs/resources/coil_models/legacy_and_other/MagVenture_MC_B70.ccd"
+sha256 = "81f35093627bad089d3bbe077ff0c5801b07585e7eddfd279da1ee6215db6fce"
+reference = "doi:10.1016/j.clinph.2004.02.019"
+
+[[field_models]]
+project = "simnibs-coils: SimNIBS conversions of the coil models of Deng et al. 2013 (vector potential on a 2.5 mm grid)"
+format = "nifti"
+licence = "GPL-3.0 (the repository's licence; the file states none of its own, and the permission for the original CAD files is not documented)"
+repository = "https://github.com/simnibs/simnibs-coils"
+commit = "d269fc2a6bc40571ea813a4690af689418122094"
+path = "Deng_Brain_Stimul_2013/No30_MagVenture_B70_Litz.nii.gz"
+sha256 = "540068ecdcb4c9bcbb58d3deaa7d0c3e8e357669bc8441e58effa02c6f4b5e7a"
+bytes = 22883637
+reference = "doi:10.1016/j.brs.2012.02.005"

@@ -1,0 +1,27 @@
+schema_version   = 1
+family           = "lead"
+name             = "SceneRay SR1242"
+vendor           = "SceneRay"
+group            = "SceneRay"
+source           = [
+  "doi:10.21037/atm.2017.07.13",
+  "SceneRay patent US 9,700,715 B2 (second embodiment)",
+]
+note             = "The 1.5 mm tip is Lead-DBS 3.2.1's; Zhang et al. 2017 give 0.5 mm."
+num_contacts     = 4
+contact_spacing  = [2.0, 4.0, 4.0]
+contact_length   = 3.0
+lead_diameter    = 1.27
+tip_length       = 1.5
+directional      = false
+tip_is_contact   = false
+coords_mm        = [
+  [0.0, 0.0, 3.0],
+  [0.0, 0.0, 8.0],
+  [0.0, 0.0, 15.0],
+  [0.0, 0.0, 22.0],
+]
+head_position    = [0.0, 0.0, 3.0]
+tail_position    = [0.0, 0.0, 22.0]
+x_position       = [0.635, 0.0, 3.0]
+y_position       = [0.0, 0.635, 3.0]
